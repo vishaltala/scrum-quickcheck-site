@@ -1,0 +1,688 @@
+{
+  "quiz_id": "TOPIC-3",
+  "topic": "The Three Pillars",
+  "topic_de": "Die drei Säulen",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T3-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie heißen die drei empirischen Säulen von Scrum?",
+        "en": "What are the three empirical pillars of Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Planung, Ausführung, Kontrolle",
+          "en": "Planning, execution, control",
+          "correct": false,
+          "explanation": {
+            "de": "Das sind Phasen des klassischen Projektmanagements.",
+            "en": "These are phases of classic project management."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Transparenz, Überprüfung, Anpassung",
+          "en": "Transparency, inspection, adaptation",
+          "correct": true,
+          "explanation": {
+            "de": "Die Scrum Events funktionieren, weil sie diese drei Säulen umsetzen.",
+            "en": "Scrum's events work because they implement these three pillars."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Commitment, Fokus, Mut",
+          "en": "Commitment, focus, courage",
+          "correct": false,
+          "explanation": {
+            "de": "Das sind drei der fünf Scrum-Werte.",
+            "en": "These are three of the five Scrum values."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Product Backlog, Sprint Backlog, Increment",
+          "en": "Product Backlog, Sprint Backlog, Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Das sind die drei Artefakte.",
+            "en": "These are the three artifacts."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T3-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Welche Kette ist richtig?",
+        "en": "Which chain is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Transparenz ermöglicht Überprüfung, und Überprüfung ermöglicht Anpassung.",
+          "en": "Transparency enables inspection, and inspection enables adaptation.",
+          "correct": true,
+          "explanation": {
+            "de": "Jede Säule ist die Grundlage der nächsten.",
+            "en": "Each pillar is the basis for the next one."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Überprüfung ermöglicht Transparenz, und Transparenz ermöglicht Anpassung.",
+          "en": "Inspection enables transparency, and transparency enables adaptation.",
+          "correct": false,
+          "explanation": {
+            "de": "Nur was bereits transparent ist, lässt sich sinnvoll überprüfen.",
+            "en": "You can only inspect properly what is already transparent."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Anpassung ermöglicht Überprüfung, und Überprüfung ermöglicht Transparenz.",
+          "en": "Adaptation enables inspection, and inspection enables transparency.",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist die umgekehrte Kette.",
+            "en": "This is the chain in reverse."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die drei Säulen sind voneinander unabhängig.",
+          "en": "The three pillars are independent of each other.",
+          "correct": false,
+          "explanation": {
+            "de": "Ohne Transparenz funktionieren die anderen beiden Säulen nicht.",
+            "en": "Without transparency, the other two pillars do not work."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T3-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie beschreibt der Scrum Guide Überprüfung ohne Transparenz?",
+        "en": "How does the Scrum Guide describe inspection without transparency?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Als sinnlos",
+          "en": "As pointless",
+          "correct": false,
+          "explanation": {
+            "de": "Das gilt für Überprüfung ohne Anpassung.",
+            "en": "That is said about inspection without adaptation."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Als im Notfall akzeptabel",
+          "en": "As acceptable in an emergency",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Ausnahme nennt der Guide nicht.",
+            "en": "The guide does not name such an exception."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Als ersten Schritt",
+          "en": "As a first step",
+          "correct": false,
+          "explanation": {
+            "de": "Zuerst kommt Transparenz, nicht die Überprüfung.",
+            "en": "Transparency comes first, not inspection."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Als irreführend und verschwenderisch",
+          "en": "As misleading and wasteful",
+          "correct": true,
+          "explanation": {
+            "de": "Schlüsse aus einem falschen Bild führen in die falsche Richtung.",
+            "en": "Conclusions drawn from a wrong picture lead in the wrong direction."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "T3-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Team bespricht in jeder Sprint Retrospective dasselbe Problem, ändert aber nie etwas. Was sagt der Scrum Guide zu dieser Art der Überprüfung?",
+        "en": "A team discusses the same problem at every Sprint Retrospective but never changes anything. What does the Scrum Guide say about this kind of inspection?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie reicht aus, weil das Problem transparent ist.",
+          "en": "It is sufficient because the problem is transparent.",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz allein löst kein Problem.",
+            "en": "Transparency alone does not solve a problem."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie ist irreführend.",
+          "en": "It is misleading.",
+          "correct": false,
+          "explanation": {
+            "de": "Das gilt für Überprüfung ohne Transparenz.",
+            "en": "That is said about inspection without transparency."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Überprüfung ohne Anpassung gilt als sinnlos.",
+          "en": "Inspection without adaptation is considered pointless.",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum Events sind darauf ausgelegt, Veränderung zu bewirken.",
+            "en": "Scrum events are designed to provoke change."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie zeigt, dass das Team genug Fokus hat.",
+          "en": "It shows that the team has enough focus.",
+          "correct": false,
+          "explanation": {
+            "de": "Reden ohne Handeln sagt nichts über Fokus aus.",
+            "en": "Talking without acting says nothing about focus."
+          }
+        }
+      ],
+      "source_section": "Inspection"
+    },
+    {
+      "id": "T3-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Auf dem Board steht „Bluetooth-Entsperren“ auf fertig, es wurde aber nie auf Android getestet. Das Management kündigt den Release-Termin an. Welche Säule hat zuerst gefehlt?",
+        "en": "The board shows \"Bluetooth unlock\" as done, but it was never tested on Android. Management announces the release date. Which pillar was missing first?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": true,
+          "explanation": {
+            "de": "Der sichtbare Status entsprach nicht dem tatsächlichen Stand der Arbeit.",
+            "en": "The visible status did not match the real state of the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Anpassung",
+          "en": "Adaptation",
+          "correct": false,
+          "explanation": {
+            "de": "Niemand konnte anpassen, weil niemand den echten Stand kannte.",
+            "en": "Nobody could adapt because nobody saw the real state."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Respekt",
+          "en": "Respect",
+          "correct": false,
+          "explanation": {
+            "de": "Respekt ist ein Scrum-Wert, keine Säule.",
+            "en": "Respect is a Scrum value, not a pillar."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Vorhersagbarkeit",
+          "en": "Predictability",
+          "correct": false,
+          "explanation": {
+            "de": "Vorhersagbarkeit ist keine der Säulen.",
+            "en": "Predictability is not one of the pillars."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "T3-06",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Artefakte mit geringer Transparenz können zu Entscheidungen führen, die welche zwei Folgen haben?",
+        "en": "Artifacts with low transparency can lead to decisions that have which two effects?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie mindern den Wert.",
+          "en": "They diminish value.",
+          "correct": true,
+          "explanation": {
+            "de": "Der Guide nennt geringeren Wert als eine von zwei Folgen.",
+            "en": "The guide names lower value as one of two consequences."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie beschleunigen die Anpassung.",
+          "en": "They speed up adaptation.",
+          "correct": false,
+          "explanation": {
+            "de": "Geringe Transparenz erschwert sinnvolle Anpassung.",
+            "en": "Poor transparency makes useful adaptation harder."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sie erhöhen das Risiko.",
+          "en": "They increase risk.",
+          "correct": true,
+          "explanation": {
+            "de": "Der Guide nennt höheres Risiko als zweite Folge.",
+            "en": "The guide names higher risk as the second consequence."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie stärken das Selbstmanagement.",
+          "en": "They strengthen self-management.",
+          "correct": false,
+          "explanation": {
+            "de": "Teams brauchen ein klares Bild, um sich selbst zu managen.",
+            "en": "Teams need a clear picture to manage themselves."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "T3-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Was muss häufig und sorgfältig überprüft werden?",
+        "en": "What must be inspected frequently and diligently?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Arbeitszeiten jedes Developers",
+          "en": "The working hours of each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum überprüft keine individuellen Arbeitszeiten.",
+            "en": "Scrum does not inspect individual working hours."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die persönliche Leistung des Scrum Masters",
+          "en": "The personal performance of the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Überprüfung in Scrum betrifft Arbeit und Ziele, nicht die Bewertung von Personen.",
+            "en": "Inspection in Scrum looks at work and goals, not at ranking people."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Scrum-Artefakte und der Fortschritt in Richtung vereinbarter Ziele",
+          "en": "The Scrum artifacts and the progress toward agreed goals",
+          "correct": true,
+          "explanation": {
+            "de": "So lassen sich unerwünschte Abweichungen oder Probleme erkennen.",
+            "en": "This helps to detect undesirable variances or problems."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur das fertige Produkt vor dem Release",
+          "en": "Only the finished product before its release",
+          "correct": false,
+          "explanation": {
+            "de": "So lange zu warten würde Probleme zu spät zeigen.",
+            "en": "Waiting that long would reveal problems too late."
+          }
+        }
+      ],
+      "source_section": "Inspection"
+    },
+    {
+      "id": "T3-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Wann wird Anpassung schwieriger?",
+        "en": "When does adaptation become more difficult?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Wenn das Team sich jeden Tag trifft",
+          "en": "When the team meets every day",
+          "correct": false,
+          "explanation": {
+            "de": "Tägliche Überprüfung erleichtert die Anpassung.",
+            "en": "Daily inspection makes adaptation easier."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Wenn die beteiligten Menschen nicht befähigt oder selbstmanagend sind",
+          "en": "When the people involved are not empowered or self-managing",
+          "correct": true,
+          "explanation": {
+            "de": "Wer nicht entscheiden darf, kann nicht schnell reagieren.",
+            "en": "People who may not decide cannot react quickly."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wenn das Produkt ein Product Goal hat",
+          "en": "When the product has a Product Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Ein klares Ziel gibt der Anpassung eine Richtung.",
+            "en": "A clear goal gives direction for adaptation."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Wenn die Artefakte transparent sind",
+          "en": "When the artifacts are transparent",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz ist eine Voraussetzung für gute Anpassung.",
+            "en": "Transparency is a condition for good adaptation."
+          }
+        }
+      ],
+      "source_section": "Adaptation"
+    },
+    {
+      "id": "T3-09",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Entdecken die Developers an Tag drei ein ernstes Problem, sollten sie mit der Anpassung bis zur Sprint Retrospective warten.",
+        "en": "True or false: If the Developers discover a serious problem on day three, they should wait for the Sprint Retrospective to adapt."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Die Anpassung muss so schnell wie möglich erfolgen, um weitere Abweichungen zu minimieren.",
+            "en": "The adjustment must be made as soon as possible to minimize further deviation."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Die Anpassung muss so schnell wie möglich erfolgen, um weitere Abweichungen zu minimieren.",
+            "en": "The adjustment must be made as soon as possible to minimize further deviation."
+          }
+        }
+      ],
+      "source_section": "Adaptation"
+    },
+    {
+      "id": "T3-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Was gibt den Rhythmus vor, der in Scrum bei der Überprüfung hilft?",
+        "en": "What provides the cadence that helps with inspection in Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der monatliche Managementbericht",
+          "en": "The monthly management report",
+          "correct": false,
+          "explanation": {
+            "de": "Berichte sind kein Teil des Scrum-Rahmenwerks.",
+            "en": "Reports are not part of the Scrum framework."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Release-Kalender",
+          "en": "The release calendar",
+          "correct": false,
+          "explanation": {
+            "de": "Releases können jederzeit stattfinden und geben den Überprüfungsrhythmus nicht vor.",
+            "en": "Releases can happen at any time and do not set the rhythm for inspection."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die drei Artefakte",
+          "en": "The three artifacts",
+          "correct": false,
+          "explanation": {
+            "de": "Artefakte schaffen Transparenz, nicht den Rhythmus.",
+            "en": "Artifacts provide transparency, not the rhythm."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die fünf Events",
+          "en": "The five events",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum bietet Kadenz in Form seiner fünf Events.",
+            "en": "Scrum provides cadence in the form of its five events."
+          }
+        }
+      ],
+      "source_section": "Inspection"
+    },
+    {
+      "id": "T3-11",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Weil Developers selbstmanagend sind, dürfen sie das Product Backlog ohne den Product Owner umordnen.",
+        "en": "True or false: Because Developers are self-managing, they may reorder the Product Backlog without the Product Owner."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ist für die Reihenfolge des Product Backlogs verantwortlich. Die Developers entscheiden, wie sie die Arbeit erledigen.",
+            "en": "The Product Owner is accountable for ordering the Product Backlog. The Developers decide how to do the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Product Owner ist für die Reihenfolge des Product Backlogs verantwortlich. Die Developers entscheiden, wie sie die Arbeit erledigen.",
+            "en": "The Product Owner is accountable for ordering the Product Backlog. The Developers decide how to do the work."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T3-12",
+      "type": "single_choice",
+      "question": {
+        "de": "Für wen müssen der sich entwickelnde Prozess und die Arbeit sichtbar sein?",
+        "en": "To whom must the emergent process and work be visible?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Für diejenigen, die die Arbeit ausführen, und diejenigen, die sie empfangen",
+          "en": "To those performing the work and those receiving it",
+          "correct": true,
+          "explanation": {
+            "de": "Transparenz gilt für beide Seiten.",
+            "en": "Transparency applies to both sides."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur für das Scrum Team",
+          "en": "Only to the Scrum Team",
+          "correct": false,
+          "explanation": {
+            "de": "Auch Stakeholder brauchen ein echtes Bild der Arbeit.",
+            "en": "Stakeholders also need a true picture of the work."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur für das Management",
+          "en": "Only to management",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz ist keine Berichtspflicht gegenüber dem Management.",
+            "en": "Transparency is not a reporting duty toward management."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur für Product Owner und Scrum Master",
+          "en": "Only to the Product Owner and the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Die Developers und die Empfänger der Arbeit würden fehlen.",
+            "en": "The Developers and the recipients of the work would be left out."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "T3-13",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Team erkennt, dass eine Bibliothek schlecht ist. Es braucht die Freigabe eines Architektur-Boards, die fünf Wochen dauert. Bis dahin baut das Team weiter auf der Bibliothek auf. Welche Säule ist am direktesten blockiert?",
+        "en": "A team sees that a library is bad. It needs approval from an architecture board, which takes five weeks. Meanwhile, the team keeps building on the library. Which pillar is blocked most directly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": false,
+          "explanation": {
+            "de": "Das Problem ist für das Team sichtbar.",
+            "en": "The problem is visible to the team."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Überprüfung",
+          "en": "Inspection",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team hat seine Arbeit bereits überprüft und das Problem gefunden.",
+            "en": "The team has already inspected its work and found the problem."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Anpassung",
+          "en": "Adaptation",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team kennt das Problem, ist aber nicht befähigt zu handeln.",
+            "en": "The team knows about the problem but is not empowered to act."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Keine von ihnen",
+          "en": "None of them",
+          "correct": false,
+          "explanation": {
+            "de": "Fünf Wochen Wartezeit verzögern die nötige Änderung deutlich.",
+            "en": "Five weeks of waiting clearly delays the necessary change."
+          }
+        }
+      ],
+      "source_section": "Adaptation"
+    },
+    {
+      "id": "T3-14",
+      "type": "single_choice",
+      "question": {
+        "de": "Worauf beruhen wichtige Entscheidungen in Scrum?",
+        "en": "In Scrum, what are important decisions based on?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Auf der Meinung der ranghöchsten Person",
+          "en": "The opinion of the most senior person",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum stützt sich auf Belege statt auf Rang.",
+            "en": "Scrum relies on evidence rather than rank."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Auf dem wahrgenommenen Zustand der drei formalen Artefakte",
+          "en": "The perceived state of the three formal artifacts",
+          "correct": true,
+          "explanation": {
+            "de": "Deshalb müssen die Artefakte transparent sein.",
+            "en": "That is why the artifacts must be transparent."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Auf dem ursprünglichen Projektplan",
+          "en": "The original project plan",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Plan vom Anfang kann schnell veraltet sein.",
+            "en": "A plan made at the start can be outdated quickly."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Auf der Anzahl erledigter Aufgaben",
+          "en": "The number of completed tasks",
+          "correct": false,
+          "explanation": {
+            "de": "Erledigte Aufgaben allein zeigen weder Wert noch Fortschritt zum Ziel.",
+            "en": "Finished tasks alone do not show value or progress toward a goal."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    }
+  ]
+}

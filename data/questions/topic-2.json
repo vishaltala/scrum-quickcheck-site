@@ -1,0 +1,678 @@
+{
+  "quiz_id": "TOPIC-2",
+  "topic": "Scrum Theory",
+  "topic_de": "Scrum-Theorie",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T2-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was besagt Empirie?",
+        "en": "What does empiricism assert?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Wissen entsteht durch Fachleute, die vorausplanen.",
+          "en": "Knowledge comes from experts who plan ahead.",
+          "correct": false,
+          "explanation": {
+            "de": "Das beschreibt einen vorhersagenden Ansatz.",
+            "en": "That describes a predictive approach."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Wissen entsteht aus Erfahrung, und Entscheidungen beruhen auf Beobachtungen.",
+          "en": "Knowledge comes from experience, and decisions are based on what is observed.",
+          "correct": true,
+          "explanation": {
+            "de": "So beschreibt der Scrum Guide Empirie.",
+            "en": "This is how the Scrum Guide describes empiricism."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wissen entsteht durch Dokumentation, die aktuell gehalten wird.",
+          "en": "Knowledge comes from documentation that is kept up to date.",
+          "correct": false,
+          "explanation": {
+            "de": "Dokumentation kann helfen, ist aber nicht die Quelle empirischen Wissens.",
+            "en": "Documentation can help, but it is not the source of empirical knowledge."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Wissen entsteht durch den Vergleich mit anderen Unternehmen.",
+          "en": "Knowledge comes from comparing yourself with other companies.",
+          "correct": false,
+          "explanation": {
+            "de": "Entscheidend ist, was man in der eigenen Arbeit beobachtet.",
+            "en": "What counts is what you observe in your own work."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Was bewirkt Lean Thinking?",
+        "en": "What is the effect of lean thinking?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es senkt Kosten durch kleinere Teams.",
+          "en": "It lowers costs by making teams smaller.",
+          "correct": false,
+          "explanation": {
+            "de": "Bei Lean Thinking geht es um Verschwendung, nicht um Personalabbau.",
+            "en": "Lean thinking is about waste, not about cutting people."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es macht Planung überflüssig.",
+          "en": "It removes the need for planning.",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum Teams planen sehr wohl, zum Beispiel im Sprint Planning.",
+            "en": "Scrum teams do plan, for example in Sprint Planning."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es beschleunigt die Arbeit durch Überstunden.",
+          "en": "It speeds up work through overtime.",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum Teams arbeiten in einem nachhaltigen Tempo.",
+            "en": "Scrum Teams work at a sustainable pace."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es reduziert Verschwendung und konzentriert sich auf das Wesentliche.",
+          "en": "It reduces waste and focuses on the essentials.",
+          "correct": true,
+          "explanation": {
+            "de": "So steht es im Scrum Guide.",
+            "en": "This is the description in the Scrum Guide."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-03",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Empirie bedeutet, Entscheidungen anhand eines detaillierten Vorabplans zu treffen.",
+        "en": "True or false: Empiricism means making decisions based on a detailed plan created upfront."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist der vorhersagende Ansatz. Empirische Entscheidungen beruhen auf Beobachtung und Erfahrung.",
+            "en": "That is the predictive approach. Empirical decisions are based on observation and experience."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Das ist der vorhersagende Ansatz. Empirische Entscheidungen beruhen auf Beobachtung und Erfahrung.",
+            "en": "That is the predictive approach. Empirical decisions are based on observation and experience."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen beschreiben einen iterativen, inkrementellen Ansatz richtig?",
+        "en": "Which two statements describe an iterative, incremental approach correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Iterativ: Das Team arbeitet in wiederholten Zyklen und lernt aus jedem.",
+          "en": "Iterative: the team works in repeated cycles and learns from each one.",
+          "correct": true,
+          "explanation": {
+            "de": "Jeder Sprint ist ein Zyklus, der auf dem zuvor Gelernten aufbaut.",
+            "en": "Every Sprint is a cycle that builds on what was learned before."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Iterativ: Dieselbe Arbeit wird wiederholt, bis niemand einen Fehler findet.",
+          "en": "Iterative: the same work is repeated until nobody finds an error.",
+          "correct": false,
+          "explanation": {
+            "de": "Iterieren heißt schrittweise verbessern, nicht ohne Lerneffekt wiederholen.",
+            "en": "Iterating means improving step by step, not repeating without learning."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Inkrementell: Kleine nutzbare Teile ergeben zusammen das Produkt.",
+          "en": "Incremental: small usable pieces add up to the product.",
+          "correct": true,
+          "explanation": {
+            "de": "Jedes Increment baut auf allen vorherigen Increments auf.",
+            "en": "Each Increment is additive to all prior Increments."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Inkrementell: Alle Teile werden einmal am Ende integriert.",
+          "en": "Incremental: all parts are integrated once at the end.",
+          "correct": false,
+          "explanation": {
+            "de": "Eine einzige Integration am Ende ist das Gegenteil von inkrementellem Arbeiten.",
+            "en": "A single integration at the end is the opposite of working incrementally."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Welches Event ist der Container für alle anderen Scrum Events?",
+        "en": "Which event is the container for all other Scrum events?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Sprint",
+          "en": "The Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Sprint Planning, Daily Scrum, Sprint Review und Sprint Retrospective finden innerhalb des Sprints statt.",
+            "en": "Sprint Planning, Daily Scrum, Sprint Review and Sprint Retrospective happen within the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sprint Planning",
+          "en": "Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Planning leitet den Sprint ein und findet innerhalb des Sprints statt.",
+            "en": "Sprint Planning starts the Sprint and takes place within it."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Sprint Review",
+          "en": "The Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Review ist das vorletzte Event des Sprints.",
+            "en": "The Sprint Review is the second to last event of the Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Daily Scrum",
+          "en": "The Daily Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Der Daily Scrum ist ein 15-minütiges Event an jedem Arbeitstag des Sprints.",
+            "en": "The Daily Scrum is a 15-minute event on every working day of the Sprint."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T2-06",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche drei sind die Artefakte von Scrum?",
+        "en": "Which three are the artifacts of Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Product Backlog",
+          "en": "Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist die geordnete Liste dessen, was zur Verbesserung des Produkts nötig ist.",
+            "en": "It is the ordered list of what is needed to improve the product."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sprint Backlog",
+          "en": "Sprint Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Es enthält das Sprint Goal, die ausgewählten Einträge und den Plan zur Lieferung des Increments.",
+            "en": "It contains the Sprint Goal, the selected items and the plan for delivering the Increment."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Increment",
+          "en": "Increment",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist ein konkreter Schritt in Richtung des Product Goals.",
+            "en": "It is a concrete stepping stone toward the Product Goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Burndown-Chart",
+          "en": "Burndown chart",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist eine optionale Praxis, um Fortschritt zu prognostizieren.",
+            "en": "It is an optional practice for forecasting progress."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Definition of Done",
+          "en": "Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Sie ist das Commitment zum Increment, kein Artefakt.",
+            "en": "It is the commitment for the Increment, not an artifact."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T2-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Welche Menschen bringt Scrum zusammen?",
+        "en": "Which people does Scrum bring together?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Spezialisten, die jeweils zu einer eigenen Abteilung gehören",
+          "en": "Specialists who each belong to a separate department",
+          "correct": false,
+          "explanation": {
+            "de": "Entscheidend ist, dass die Gruppe als Ganzes die Arbeit erledigen kann.",
+            "en": "What matters is that the group as a whole can do the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur Menschen, die jeweils jede Fähigkeit beherrschen",
+          "en": "Only people who each master every skill",
+          "correct": false,
+          "explanation": {
+            "de": "Niemand muss alles können. Die Fähigkeiten werden gemeinsam gebraucht.",
+            "en": "Nobody has to be able to do everything. The skills are needed collectively."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Menschen, die gemeinsam über alle nötigen Fähigkeiten verfügen",
+          "en": "People who collectively have all the skills needed to do the work",
+          "correct": true,
+          "explanation": {
+            "de": "Sie teilen oder erwerben solche Fähigkeiten zudem bei Bedarf.",
+            "en": "They also share or acquire such skills as needed."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Führungskräfte, die Aufgaben an die richtigen Fachleute verteilen",
+          "en": "Managers who assign tasks to the right experts",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum Teams sind selbstmanagend und entscheiden intern, wer was macht.",
+            "en": "Scrum Teams are self-managing and decide internally who does what."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-08",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Ein Scrum Team darf fehlende Fähigkeiten während der Arbeit erwerben.",
+        "en": "True or false: A Scrum Team may acquire missing skills while it is working."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Laut Guide teilen oder erwerben die Menschen solche Fähigkeiten im Bedarfsfall.",
+            "en": "The guide says that people share or acquire such skills as needed."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Laut Guide teilen oder erwerben die Menschen solche Fähigkeiten im Bedarfsfall.",
+            "en": "The guide says that people share or acquire such skills as needed."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-09",
+      "type": "single_choice",
+      "question": {
+        "de": "Warum hilft das Arbeiten in kurzen Sprints, Risiken zu kontrollieren?",
+        "en": "Why does working in short Sprints help to control risk?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Weil in kurzen Sprints keine Fehler passieren",
+          "en": "Because no errors occur in short Sprints",
+          "correct": false,
+          "explanation": {
+            "de": "Fehler passieren weiterhin, werden aber früher sichtbar.",
+            "en": "Errors still happen, but they become visible earlier."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Weil eine falsche Richtung nach kurzer Zeit sichtbar wird",
+          "en": "Because a wrong direction becomes visible after a short time",
+          "correct": true,
+          "explanation": {
+            "de": "Das Risiko bleibt auf einen kurzen Zeitraum und weniger Aufwand begrenzt.",
+            "en": "The risk is limited to a small time frame and less effort."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Weil der Umfang für das gesamte Produkt feststeht",
+          "en": "Because the scope is fixed for the whole product",
+          "correct": false,
+          "explanation": {
+            "de": "Der Produktumfang kann sich mit neuen Erkenntnissen ändern.",
+            "en": "The scope of the product can change as more is learned."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Weil Stakeholder nur das fertige Produkt sehen",
+          "en": "Because stakeholders only see the finished product",
+          "correct": false,
+          "explanation": {
+            "de": "Spätes Feedback würde das Risiko erhöhen.",
+            "en": "Late feedback would increase the risk."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T2-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Team hat 15 Einstellungsseiten geplant, aber die Nutzer brauchen nur zwei. Was legt Lean Thinking nahe?",
+        "en": "A team planned 15 settings screens, but users need only two. What would lean thinking suggest?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Alle 15 bauen, weil sie im Plan stehen.",
+          "en": "Build all 15 because they are in the plan.",
+          "correct": false,
+          "explanation": {
+            "de": "Einem Plan zu folgen, der keinen Wert schafft, ist Verschwendung.",
+            "en": "Following a plan that creates no value is waste."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Alle 15 bauen und 13 davon ausblenden.",
+          "en": "Build all 15 and hide 13 of them.",
+          "correct": false,
+          "explanation": {
+            "de": "Der Aufwand für 13 ungenutzte Seiten wäre trotzdem verschwendet.",
+            "en": "The effort for 13 unused screens would still be wasted."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Warten, bis die Nutzer mehr Seiten brauchen.",
+          "en": "Wait until users need more screens.",
+          "correct": false,
+          "explanation": {
+            "de": "Warten verzögert den Nutzen der zwei sinnvollen Seiten.",
+            "en": "Waiting delays the value of the two useful screens."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die zwei bauen, die die Nutzer brauchen.",
+          "en": "Build the two that users need.",
+          "correct": true,
+          "explanation": {
+            "de": "Das konzentriert sich auf das Wesentliche und reduziert Verschwendung.",
+            "en": "This focuses on the essentials and reduces waste."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-11",
+      "type": "single_choice",
+      "question": {
+        "de": "Welches Verhalten ist ein Beispiel für Empirie?",
+        "en": "Which behavior is an example of empiricism?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Developer führt einen Test durch, betrachtet die echten Signale und entscheidet dann.",
+          "en": "A Developer runs a test, looks at the real signals and then decides.",
+          "correct": true,
+          "explanation": {
+            "de": "Die Entscheidung beruht auf einem beobachteten Ergebnis.",
+            "en": "The decision is based on an observed result."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ein Developer nimmt an, dass das Gerät funktioniert, weil das Design richtig aussieht.",
+          "en": "A Developer assumes the unit works because the design looks right.",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Annahme ist keine Beobachtung.",
+            "en": "An assumption is not an observation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eine Führungskraft entscheidet aufgrund langer Erfahrung in einer anderen Branche.",
+          "en": "A manager decides because of long experience in another industry.",
+          "correct": false,
+          "explanation": {
+            "de": "Das tatsächliche Ergebnis dieser Arbeit wurde nicht beobachtet.",
+            "en": "The actual result of this work has not been observed."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Team stimmt ab, welche Meinung am besten klingt.",
+          "en": "The team votes on which opinion sounds best.",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Abstimmung über Meinungen ersetzt keine Belege.",
+            "en": "A vote on opinions does not replace evidence."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-12",
+      "type": "single_choice",
+      "question": {
+        "de": "Was davon ist KEINES der fünf Scrum Events?",
+        "en": "Which of these is NOT one of the five Scrum events?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Daily Scrum",
+          "en": "Daily Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Der Daily Scrum ist eines der fünf Events.",
+            "en": "The Daily Scrum is one of the five events."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Product Backlog Refinement",
+          "en": "Product Backlog refinement",
+          "correct": true,
+          "explanation": {
+            "de": "Refinement ist eine fortlaufende Aktivität, kein Event.",
+            "en": "Refinement is an ongoing activity, not an event."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sprint Review",
+          "en": "Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Review ist eines der fünf Events.",
+            "en": "The Sprint Review is one of the five events."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Sprint",
+          "en": "The Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Der Sprint selbst zählt als Event und enthält die anderen.",
+            "en": "The Sprint itself counts as an event and contains the others."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T2-13",
+      "type": "single_choice",
+      "question": {
+        "de": "Warum werden Prognosen nach einigen Sprints meist besser?",
+        "en": "Why do forecasts usually get better after a few Sprints?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Weil das Team in jedem Sprint schneller arbeitet",
+          "en": "Because the team works faster in every Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum verspricht keine ständig steigende Geschwindigkeit.",
+            "en": "Scrum does not promise a constant increase in speed."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Weil sich Anforderungen nicht mehr ändern",
+          "en": "Because requirements stop changing",
+          "correct": false,
+          "explanation": {
+            "de": "Bei komplexer Arbeit können sich Anforderungen immer ändern.",
+            "en": "In complex work, requirements can always change."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Weil es echte Daten darüber gibt, was das Team liefern kann",
+          "en": "Because there is real data about what the team can deliver",
+          "correct": true,
+          "explanation": {
+            "de": "Prognosen auf Basis von Erfahrung sind verlässlicher als Vermutungen.",
+            "en": "Forecasts based on experience are more reliable than guesses."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Weil der Scrum Master die Ziele vorgibt",
+          "en": "Because the Scrum Master sets the targets",
+          "correct": false,
+          "explanation": {
+            "de": "Ziele vorzugeben ist nicht Aufgabe des Scrum Masters und verbessert keine Prognose.",
+            "en": "Setting targets is not the Scrum Master's job and would not improve a forecast."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-14",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Scrum kombiniert vier formale Events zur Überprüfung und Anpassung innerhalb eines umspannenden Events, des Sprints.",
+        "en": "True or false: Scrum combines four formal events for inspection and adaptation within a containing event, the Sprint."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Vier Events plus der Sprint als Container ergeben insgesamt fünf Events.",
+            "en": "Four events plus the Sprint as the container make five events in total."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Vier Events plus der Sprint als Container ergeben insgesamt fünf Events.",
+            "en": "Four events plus the Sprint as the container make five events in total."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    }
+  ]
+}

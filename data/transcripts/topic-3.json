@@ -1,0 +1,463 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    2.62,
+    "You drive from Ingolstadt to Munich."
+   ],
+   [
+    2.62,
+    6.05,
+    "Your navigation shows the real traffic on the A9."
+   ],
+   [
+    6.05,
+    9.29,
+    "Five kilometers ahead, there is a traffic jam."
+   ],
+   [
+    9.29,
+    12.72,
+    "You take the next exit now, not after you arrive."
+   ],
+   [
+    12.72,
+    17.08,
+    "Without noticing, you just used the three pillars of empiricism."
+   ]
+  ],
+  [
+   [
+    17.43,
+    19.58,
+    "Empiricism is the idea."
+   ],
+   [
+    19.58,
+    26.4,
+    "The three pillars are how you actually do it: transparency, inspection and adaptation."
+   ],
+   [
+    26.4,
+    31.06,
+    "Scrum's events work because they implement these pillars."
+   ]
+  ],
+  [
+   [
+    31.41,
+    33.68,
+    "Pillar one: transparency."
+   ],
+   [
+    33.68,
+    42.25,
+    "The emergent process and work must be visible to those performing the work as well as those receiving the work."
+   ],
+   [
+    42.25,
+    48.26,
+    "Important decisions are based on the perceived state of the three artifacts."
+   ],
+   [
+    48.26,
+    53.46,
+    "Here is what goes wrong: the board says Bluetooth unlock is done."
+   ],
+   [
+    53.46,
+    57.05,
+    "In reality, it was never tested on Android."
+   ],
+   [
+    57.05,
+    60.27,
+    "Management announces the release date."
+   ],
+   [
+    60.27,
+    64.22,
+    "At launch, Android users cannot open their cars."
+   ],
+   [
+    64.22,
+    70.3,
+    "Low transparency can lead to decisions that diminish value and increase risk."
+   ]
+  ],
+  [
+   [
+    70.65,
+    72.61,
+    "Pillar two: inspection."
+   ],
+   [
+    72.61,
+    83.6,
+    "The Scrum artifacts and the progress toward agreed goals must be inspected frequently and diligently to detect potentially undesirable variances or problems."
+   ],
+   [
+    83.6,
+    87.78,
+    "The five events give the team a regular rhythm for this."
+   ],
+   [
+    87.78,
+    93.38,
+    "At the Daily Scrum, the team asks: are we still on track for the Sprint Goal?"
+   ],
+   [
+    93.38,
+    98.84,
+    "They find a bug in the Bluetooth library on day three, not on day fourteen."
+   ]
+  ],
+  [
+   [
+    99.19,
+    101.62,
+    "Pillar three: adaptation."
+   ],
+   [
+    101.62,
+    112.29,
+    "If a process or product deviates outside acceptable limits, it must be adjusted as soon as possible to minimize further deviation."
+   ],
+   [
+    112.29,
+    119.59,
+    "Good: the same day, the team switches to another library and informs the Product Owner."
+   ],
+   [
+    119.59,
+    124.22,
+    "Wrong: let's wait for the Retrospective in two weeks."
+   ]
+  ],
+  [
+   [
+    124.57,
+    130.27,
+    "Adaptation becomes more difficult when people are not empowered or self-managing."
+   ],
+   [
+    130.27,
+    136.3,
+    "In Company A, the team sees the problem but needs approval from an architecture board."
+   ],
+   [
+    136.3,
+    142.53,
+    "The approval takes five weeks, and the team keeps building on a library they know is bad."
+   ],
+   [
+    142.53,
+    149.15,
+    "In Company B, the Developers decide together at the Daily Scrum and start the fix the same day."
+   ],
+   [
+    149.15,
+    153.21,
+    "But self-managing does not mean doing anything you want."
+   ],
+   [
+    153.21,
+    156.94,
+    "The Product Owner still orders the Product Backlog."
+   ],
+   [
+    156.94,
+    160.48,
+    "The Product Owner decides what is most valuable."
+   ],
+   [
+    160.48,
+    163.37,
+    "The Developers decide how to build it."
+   ]
+  ],
+  [
+   [
+    163.72,
+    165.36,
+    "Remember the chain."
+   ],
+   [
+    165.36,
+    167.86,
+    "Transparency enables inspection."
+   ],
+   [
+    167.86,
+    170.23,
+    "Inspection enables adaptation."
+   ],
+   [
+    170.23,
+    174.51,
+    "Inspection without transparency is misleading and wasteful."
+   ],
+   [
+    174.51,
+    177.73,
+    "Inspection without adaptation is pointless."
+   ],
+   [
+    177.73,
+    180.3,
+    "The exam loves to swap these two."
+   ]
+  ],
+  [
+   [
+    180.65,
+    183.63,
+    "The three artifacts create transparency."
+   ],
+   [
+    183.63,
+    187.98,
+    "The five events create moments for inspection and adaptation."
+   ],
+   [
+    187.98,
+    193.23,
+    "Together, Scrum is a machine for learning from experience, again and again."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    2.64,
+    "Du fährst von Ingolstadt nach München."
+   ],
+   [
+    2.64,
+    5.75,
+    "Dein Navi zeigt den echten Verkehr auf der A9."
+   ],
+   [
+    5.75,
+    8.21,
+    "Fünf Kilometer voraus ist ein Stau."
+   ],
+   [
+    8.21,
+    12.53,
+    "Du nimmst jetzt die nächste Ausfahrt, nicht erst nach der Ankunft."
+   ],
+   [
+    12.53,
+    17.08,
+    "Ohne es zu merken, hast du gerade die drei Säulen der Empirie benutzt."
+   ]
+  ],
+  [
+   [
+    17.43,
+    18.92,
+    "Empirie ist die Idee."
+   ],
+   [
+    18.92,
+    24.14,
+    "Die drei Säulen sind, wie du es tatsächlich tust: Transparenz, Überprüfung und Anpassung."
+   ],
+   [
+    24.14,
+    31.06,
+    "Diese Events funktionieren, weil sie die empirischen Scrum-Säulen Transparenz, Überprüfung und Anpassung implementieren."
+   ]
+  ],
+  [
+   [
+    31.41,
+    33.09,
+    "Säule eins: Transparenz."
+   ],
+   [
+    33.09,
+    43.31,
+    "Der sich entwickelnde Prozess und die entstehende Arbeit müssen sowohl für diejenigen sichtbar sein, die die Arbeit ausführen, als auch für diejenigen, die die Arbeit empfangen."
+   ],
+   [
+    43.31,
+    49.52,
+    "Bei Scrum basieren wichtige Entscheidungen auf dem wahrgenommenen Zustand seiner drei formalen Artefakte."
+   ],
+   [
+    49.52,
+    53.99,
+    "Hier geht es schief: Auf dem Board steht, Bluetooth-Entsperren ist fertig."
+   ],
+   [
+    53.99,
+    57.12,
+    "In Wirklichkeit wurde es nie auf Android getestet."
+   ],
+   [
+    57.12,
+    59.91,
+    "Das Management kündigt das Release-Datum an."
+   ],
+   [
+    59.91,
+    63.49,
+    "Beim Launch können Android-Nutzer ihre Autos nicht öffnen."
+   ],
+   [
+    63.49,
+    70.3,
+    "Artefakte, die wenig transparent sind, können zu Entscheidungen führen, die den Wert mindern und das Risiko erhöhen."
+   ]
+  ],
+  [
+   [
+    70.65,
+    72.4,
+    "Säule zwei: Überprüfung."
+   ],
+   [
+    72.4,
+    83.7,
+    "Die Scrum-Artefakte und der Fortschritt in Richtung der vereinbarten Ziele müssen häufig und sorgfältig überprüft werden, um potenziell unerwünschte Abweichungen oder Probleme aufzudecken."
+   ],
+   [
+    83.7,
+    89.05,
+    "Um bei der Überprüfung zu helfen, bietet Scrum eine Kadenz in Form seiner fünf Events."
+   ],
+   [
+    89.05,
+    93.6,
+    "Beim Daily Scrum fragt das Team: Sind wir noch auf Kurs zum Sprint Goal?"
+   ],
+   [
+    93.6,
+    98.84,
+    "Sie finden einen Bug in der Bluetooth-Bibliothek an Tag drei, nicht an Tag vierzehn."
+   ]
+  ],
+  [
+   [
+    99.19,
+    100.76,
+    "Säule drei: Anpassung."
+   ],
+   [
+    100.76,
+    109.44,
+    "Wenn Aspekte eines Prozesses außerhalb akzeptabler Grenzen abweichen, muss der angewandte Prozess oder die produzierten Materialien angepasst werden."
+   ],
+   [
+    109.44,
+    114.81,
+    "Die Anpassung muss so schnell wie möglich erfolgen, um weitere Abweichungen zu minimieren."
+   ],
+   [
+    114.81,
+    120.75,
+    "Gut: Am selben Tag wechselt das Team zu einer anderen Bibliothek und informiert Lena, Product Owner."
+   ],
+   [
+    120.75,
+    124.22,
+    "Falsch: Warten wir auf die Retrospective in zwei Wochen."
+   ]
+  ],
+  [
+   [
+    124.57,
+    130.79,
+    "Anpassung wird schwieriger, wenn die beteiligten Personen nicht befähigt oder selbstorganisiert sind."
+   ],
+   [
+    130.79,
+    136.59,
+    "In Firma A sieht das Team das Problem, braucht aber die Genehmigung eines Architecture Boards."
+   ],
+   [
+    136.59,
+    144.03,
+    "Die Genehmigung dauert fünf Wochen, und das Team baut weiter auf einer Bibliothek, von der es weiß, dass sie schlecht ist."
+   ],
+   [
+    144.03,
+    150.13,
+    "In Firma B entscheiden die Developers gemeinsam beim Daily Scrum und starten den Fix am selben Tag."
+   ],
+   [
+    150.13,
+    153.96,
+    "Aber selbstorganisiert bedeutet nicht, zu tun, was man will."
+   ],
+   [
+    153.96,
+    157.67,
+    "Lena, Product Owner, ordnet weiterhin das Product Backlog."
+   ],
+   [
+    157.67,
+    160.4,
+    "Sie entscheidet, was am wertvollsten ist."
+   ],
+   [
+    160.4,
+    163.37,
+    "Die Developers entscheiden, wie sie es bauen."
+   ]
+  ],
+  [
+   [
+    163.72,
+    165.15,
+    "Merke dir die Kette."
+   ],
+   [
+    165.15,
+    167.41,
+    "Transparenz ermöglicht Überprüfung."
+   ],
+   [
+    167.41,
+    169.56,
+    "Überprüfung ermöglicht Anpassung."
+   ],
+   [
+    169.56,
+    173.8,
+    "Eine Überprüfung ohne Transparenz ist irreführend und verschwenderisch."
+   ],
+   [
+    173.8,
+    177.21,
+    "Überprüfung ohne Anpassung wird als unsinnig betrachtet."
+   ],
+   [
+    177.21,
+    180.3,
+    "Die Prüfung liebt es, diese beiden zu vertauschen."
+   ]
+  ],
+  [
+   [
+    180.65,
+    183.6,
+    "Die drei Artefakte schaffen Transparenz."
+   ],
+   [
+    183.6,
+    188.03,
+    "Die fünf Events schaffen Momente für Überprüfung und Anpassung."
+   ],
+   [
+    188.03,
+    193.23,
+    "Zusammen ist Scrum eine Maschine, um aus Erfahrung zu lernen, immer wieder."
+   ]
+  ]
+ ]
+}

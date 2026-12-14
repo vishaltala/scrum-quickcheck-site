@@ -1,0 +1,512 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    2.15,
+    "You know the five values."
+   ],
+   [
+    2.15,
+    5.69,
+    "But why does the Scrum Guide care about them?"
+   ],
+   [
+    5.69,
+    9.98,
+    "Because the rules of Scrum cannot cover every situation."
+   ],
+   [
+    9.98,
+    15.12,
+    "When the rules do not say what to do, the values guide the decision."
+   ]
+  ],
+  [
+   [
+    15.47,
+    23.6,
+    "First: these values give direction to the Scrum Team with regard to their work, actions, and behavior."
+   ],
+   [
+    23.6,
+    26.54,
+    "Think of the values as a compass."
+   ]
+  ],
+  [
+   [
+    26.89,
+    37.63,
+    "Second: the decisions that are made, the steps taken, and the way Scrum is used should reinforce these values, not diminish or undermine them."
+   ],
+   [
+    37.63,
+    41.05,
+    "Example: a company introduces a new rule."
+   ],
+   [
+    41.05,
+    46.64,
+    "Every bug found at the Sprint Review counts against the tester's bonus."
+   ],
+   [
+    46.64,
+    48.02,
+    "What happens?"
+   ],
+   [
+    48.02,
+    50.34,
+    "Testers start hiding bugs."
+   ],
+   [
+    50.34,
+    52.88,
+    "The rule undermines openness."
+   ],
+   [
+    52.88,
+    56.01,
+    "A Scrum Master should point this out."
+   ]
+  ],
+  [
+   [
+    56.36,
+    64.62,
+    "Third: the Scrum Team members learn and explore the values as they work with the Scrum events and artifacts."
+   ],
+   [
+    64.62,
+    67.74,
+    "You do not learn them in a classroom."
+   ],
+   [
+    67.74,
+    76.08,
+    "You learn openness by speaking honestly at the Daily Scrum, and courage by refusing to call undone work done."
+   ]
+  ],
+  [
+   [
+    76.43,
+    93.2,
+    "Fourth, and very important for the exam: when these values are embodied by the Scrum Team and the people they work with, the empirical Scrum pillars of transparency, inspection, and adaptation come to life, building trust."
+   ],
+   [
+    93.2,
+    95.25,
+    "Think of three layers."
+   ],
+   [
+    95.25,
+    98.12,
+    "The values are people's behavior."
+   ],
+   [
+    98.12,
+    101.29,
+    "The pillars are empiricism in action."
+   ],
+   [
+    101.29,
+    103.2,
+    "Trust is the result."
+   ],
+   [
+    103.2,
+    108.79,
+    "Without openness, nobody shares problems, so there is no transparency."
+   ],
+   [
+    108.79,
+    114.89,
+    "Without courage, nobody acts on what they inspect, so there is no adaptation."
+   ]
+  ],
+  [
+   [
+    115.24,
+    117.67,
+    "And who must live the values?"
+   ],
+   [
+    117.67,
+    119.76,
+    "Not only the Scrum Team."
+   ],
+   [
+    119.76,
+    124.42,
+    "The Guide says: the Scrum Team and the people they work with."
+   ],
+   [
+    124.42,
+    127.75,
+    "That includes stakeholders and management."
+   ]
+  ],
+  [
+   [
+    128.1,
+    130.0,
+    "Now the exam traps."
+   ],
+   [
+    130.0,
+    140.41,
+    "These are not Scrum values: transparency, trust, collaboration, communication, honesty, simplicity, feedback and self-organization."
+   ],
+   [
+    140.41,
+    142.76,
+    "Transparency is a pillar."
+   ],
+   [
+    142.76,
+    144.73,
+    "Trust is the result."
+   ],
+   [
+    144.73,
+    150.43,
+    "Simplicity and feedback are values of Extreme Programming, not Scrum."
+   ]
+  ],
+  [
+   [
+    150.78,
+    152.3,
+    "Let's practice."
+   ],
+   [
+    152.3,
+    158.89,
+    "A line manager keeps pulling Developers out of the Sprint for unrelated urgent tasks."
+   ],
+   [
+    158.89,
+    161.93,
+    "Which value is harmed most directly?"
+   ],
+   [
+    161.93,
+    162.8,
+    "Focus."
+   ],
+   [
+    162.8,
+    167.94,
+    "A manager tells Developers exactly how to do each technical task."
+   ],
+   [
+    167.94,
+    170.04,
+    "Which value is missing?"
+   ],
+   [
+    170.04,
+    171.05,
+    "Respect."
+   ],
+   [
+    171.05,
+    178.29,
+    "The day before a release, a Developer says the feature is not done and should not be released."
+   ],
+   [
+    178.29,
+    179.6,
+    "Which value?"
+   ],
+   [
+    179.6,
+    180.61,
+    "Courage."
+   ],
+   [
+    180.61,
+    188.94,
+    "A Developer reports at the Daily Scrum that the Sprint Goal is at risk, although it will disappoint the team."
+   ],
+   [
+    188.94,
+    190.31,
+    "Which values?"
+   ],
+   [
+    190.31,
+    192.27,
+    "Openness and courage."
+   ]
+  ],
+  [
+   [
+    192.62,
+    201.64,
+    "Values give direction, they must be reinforced, they are learned by doing, and together with the pillars they build trust."
+   ],
+   [
+    201.64,
+    203.97,
+    "Next topic: the Scrum Team."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    1.99,
+    "Du kennst die fünf Werte."
+   ],
+   [
+    1.99,
+    5.21,
+    "Aber warum sind sie dem Scrum Guide wichtig?"
+   ],
+   [
+    5.21,
+    9.65,
+    "Weil die Regeln von Scrum nicht jede Situation abdecken können."
+   ],
+   [
+    9.65,
+    15.12,
+    "Wenn die Regeln nicht sagen, was zu tun ist, leiten die Werte die Entscheidung."
+   ]
+  ],
+  [
+   [
+    15.47,
+    23.82,
+    "Erstens: Diese Werte geben dem Scrum Team die Richtung vor, was seine Arbeit, seine Handlungen und sein Verhalten betrifft."
+   ],
+   [
+    23.82,
+    26.54,
+    "Stell dir die Werte als Kompass vor."
+   ]
+  ],
+  [
+   [
+    26.89,
+    39.08,
+    "Zweitens: Die Entscheidungen, die getroffen werden, die Schritte, die unternommen werden, und die Art und Weise, wie Scrum angewendet wird, sollten diese Werte stärken und nicht schmälern oder untergraben."
+   ],
+   [
+    39.08,
+    42.43,
+    "Beispiel: Ein Unternehmen führt eine neue Regel ein."
+   ],
+   [
+    42.43,
+    47.63,
+    "Jeder Bug, der beim Sprint Review gefunden wird, zählt gegen den Bonus der Testerin."
+   ],
+   [
+    47.63,
+    48.73,
+    "Was passiert?"
+   ],
+   [
+    48.73,
+    51.15,
+    "Tester beginnen, Bugs zu verstecken."
+   ],
+   [
+    51.15,
+    53.29,
+    "Die Regel untergräbt Offenheit."
+   ],
+   [
+    53.29,
+    56.01,
+    "Ein Scrum Master sollte darauf hinweisen."
+   ]
+  ],
+  [
+   [
+    56.36,
+    64.97,
+    "Drittens: Die Mitglieder des Scrum Teams lernen und erforschen die Werte, während sie in den Events und mit den Artefakten von Scrum arbeiten."
+   ],
+   [
+    64.97,
+    67.82,
+    "Man lernt sie nicht in einem Klassenzimmer."
+   ],
+   [
+    67.82,
+    76.08,
+    "Man lernt Offenheit, indem man beim Daily Scrum ehrlich spricht, und Mut, indem man sich weigert, nicht fertige Arbeit fertig zu nennen."
+   ]
+  ],
+  [
+   [
+    76.43,
+    93.52,
+    "Viertens, und sehr wichtig für die Prüfung: Wenn diese Werte durch das Scrum Team und die Menschen, mit denen es arbeitet, verkörpert werden, werden die empirischen Scrum-Säulen Transparenz, Überprüfung und Anpassung lebendig und bauen Vertrauen auf."
+   ],
+   [
+    93.52,
+    95.66,
+    "Stell dir drei Ebenen vor."
+   ],
+   [
+    95.66,
+    98.86,
+    "Die Werte sind das Verhalten der Menschen."
+   ],
+   [
+    98.86,
+    101.54,
+    "Die Säulen sind Empirie in Aktion."
+   ],
+   [
+    101.54,
+    103.74,
+    "Vertrauen ist das Ergebnis."
+   ],
+   [
+    103.74,
+    108.82,
+    "Ohne Offenheit teilt niemand Probleme, also gibt es keine Transparenz."
+   ],
+   [
+    108.82,
+    114.89,
+    "Ohne Mut handelt niemand nach dem, was überprüft wurde, also gibt es keine Anpassung."
+   ]
+  ],
+  [
+   [
+    115.24,
+    117.51,
+    "Und wer muss die Werte leben?"
+   ],
+   [
+    117.51,
+    119.52,
+    "Nicht nur das Scrum Team."
+   ],
+   [
+    119.52,
+    124.51,
+    "Der Guide sagt: das Scrum Team und die Menschen, mit denen es arbeitet."
+   ],
+   [
+    124.51,
+    127.75,
+    "Das schließt Stakeholder und Management ein."
+   ]
+  ],
+  [
+   [
+    128.1,
+    130.22,
+    "Jetzt die Prüfungsfallen."
+   ],
+   [
+    130.22,
+    140.26,
+    "Das sind keine Scrum-Werte: Transparenz, Vertrauen, Zusammenarbeit, Kommunikation, Ehrlichkeit, Einfachheit, Feedback und Selbstorganisation."
+   ],
+   [
+    140.26,
+    142.51,
+    "Transparenz ist eine Säule."
+   ],
+   [
+    142.51,
+    144.76,
+    "Vertrauen ist das Ergebnis."
+   ],
+   [
+    144.76,
+    150.43,
+    "Einfachheit und Feedback sind Werte von Extreme Programming, nicht von Scrum."
+   ]
+  ],
+  [
+   [
+    150.78,
+    151.74,
+    "Üben wir."
+   ],
+   [
+    151.74,
+    159.88,
+    "Eine Linienmanagerin zieht Developers immer wieder für dringende Aufgaben, die nichts damit zu tun haben, aus dem Sprint."
+   ],
+   [
+    159.88,
+    163.09,
+    "Welcher Wert wird am direktesten geschädigt?"
+   ],
+   [
+    163.09,
+    163.86,
+    "Fokus."
+   ],
+   [
+    163.86,
+    169.82,
+    "Eine Managerin sagt Developers genau, wie sie jede technische Aufgabe ausführen sollen."
+   ],
+   [
+    169.82,
+    171.43,
+    "Welcher Wert fehlt?"
+   ],
+   [
+    171.43,
+    172.33,
+    "Respekt."
+   ],
+   [
+    172.33,
+    179.96,
+    "Am Tag vor einem Release sagt ein Developer, das Feature ist nicht fertig und sollte nicht veröffentlicht werden."
+   ],
+   [
+    179.96,
+    181.17,
+    "Welcher Wert?"
+   ],
+   [
+    181.17,
+    181.82,
+    "Mut."
+   ],
+   [
+    181.82,
+    189.51,
+    "Ein Developer berichtet beim Daily Scrum, dass das Sprint Goal in Gefahr ist, obwohl es das Team enttäuschen wird."
+   ],
+   [
+    189.51,
+    190.73,
+    "Welche Werte?"
+   ],
+   [
+    190.73,
+    192.27,
+    "Offenheit und Mut."
+   ]
+  ],
+  [
+   [
+    192.62,
+    201.57,
+    "Werte geben Richtung, sie müssen gestärkt werden, sie werden durch Tun gelernt, und zusammen mit den Säulen bauen sie Vertrauen auf."
+   ],
+   [
+    201.57,
+    203.97,
+    "Nächstes Thema: das Scrum Team."
+   ]
+  ]
+ ]
+}

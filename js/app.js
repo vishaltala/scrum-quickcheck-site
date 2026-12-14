@@ -1,0 +1,301 @@
+/* Shared code for all pages: language, progress, header, footer */
+
+const LANG_KEY = "sqc-lang";
+const PROGRESS_KEY = "sqc-progress";
+
+/* Storage that keeps working if the browser blocks localStorage */
+
+const memory = {};
+
+export const store = {
+    get(key, fallback) {
+        try {
+            const raw = localStorage.getItem(key);
+            return raw === null ? (memory[key] ?? fallback) : JSON.parse(raw);
+        } catch {
+            return memory[key] ?? fallback;
+        }
+    },
+    set(key, value) {
+        memory[key] = value;
+        try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* private mode */ }
+    },
+    remove(key) {
+        delete memory[key];
+        try { localStorage.removeItem(key); } catch { /* private mode */ }
+    }
+};
+
+/* Texts of the user interface */
+
+const TEXT = {
+    de: {
+        home: "Kurs", learning: "Lernen", training: "Üben", exam: "Prüfungsmodus",
+        siteLanguage: "Sprache der Website", skip: "Zum Inhalt springen", mainNav: "Hauptnavigation",
+        heroTitle: "Bereite dich auf die PSM I vor",
+        heroText: "Fünf kurze Comic-Videos, Lesetexte und 80 Übungsfragen zu Scrum-Theorie und Scrum-Werten. Alles auf Deutsch und Englisch.",
+        start: "Kurs starten", resume: "Weiterlernen", toExam: "Zum Prüfungsmodus",
+        courseContent: "Kursinhalt", chapter: "Kapitel", chapters: "Kapitel", videos: "Videos", comingSoon: "In Vorbereitung", video: "Video", questions: "Fragen", minutes: "Minuten",
+        of: "von", videosDone: "Videos abgeschlossen", done: "Abgeschlossen",
+        watched: "Video angesehen", read: "Text gelesen", practiced: "Fragen geübt", open: "offen",
+        examTitle: "Prüfungsmodus",
+        examIntro: "Mit derselben Fragenzahl, Zeit und Bestehensgrenze wie in der echten PSM I. Die Fragen kommen aus allen fünf Videos.",
+        timeLimit: "Minuten Zeit", toPass: "zum Bestehen",
+        scopeTitle: "Was dieser Kurs abdeckt",
+        scopeText: "Der Kurs behandelt die Scrum-Definition, die Scrum-Theorie und die Scrum-Werte. Die echte PSM I fragt außerdem Scrum Team, Events, Artefakte und mehr ab. Lies dafür auch den vollständigen Scrum Guide.",
+        readGuide: "Scrum Guide öffnen",
+        audio: "Sprache im Video", captions: "Untertitel", transcript: "Transkript",
+        transcriptHint: "Klicke auf einen Satz, um zur Stelle im Video zu springen.",
+        screenEnglish: "Die Texte im Bild sind in beiden Fassungen auf Englisch.",
+        tabRead: "Lesen", tabQuestions: "Fragen", lessonTabs: "Lerninhalte",
+        markRead: "Als gelesen markieren", markedRead: "Gelesen", example: "Beispiel", examTip: "Prüfungstipp",
+        videoEnded: "Video beendet. Teste jetzt, was du behalten hast.", answerNow: "Fragen beantworten",
+        previousVideo: "Vorheriges Video", nextVideo: "Nächstes Video", videoError: "Das Video konnte nicht geladen werden. Prüfe, ob der Ordner „videos“ vorhanden ist.",
+        quizIntro: "Wie viele Fragen möchtest du beantworten? Nach jeder Antwort siehst du die Begründungen.",
+        quick: "Kurztest mit {n} Fragen", all: "Alle {n} Fragen", best: "Bestes Ergebnis",
+        question: "Frage", chooseOne: "Wähle eine Antwort.", chooseN: "Wähle {n} Antworten.",
+        confirm: "Antwort bestätigen", next: "Nächste Frage", result: "Ergebnis anzeigen",
+        correct: "Richtig", incorrect: "Leider falsch", yourAnswer: "Deine Antwort", correctAnswer: "Richtige Antwort",
+        quizDone: "{a} von {b} richtig", quizGreat: "Sehr gut. Dieses Thema sitzt.", quizOk: "Guter Anfang. Wiederhole die Fragen, die noch nicht saßen.", quizLow: "Lies den Text noch einmal und versuche es dann erneut.",
+        again: "Neue Runde", repeatWrong: "Falsche Fragen wiederholen", backToVideo: "Zum Video",
+        trainingTitle: "Üben nach Kapiteln", trainingText: "Wähle ein Video. Du bekommst nach jeder Antwort sofort eine Rückmeldung.", practice: "Üben", notYet: "Noch nicht geübt",
+        examRules: "So funktioniert es",
+        rule1: "{n} Fragen in {m} Minuten. Die Zeit läuft weiter, auch wenn du die Seite schließt.",
+        rule2: "Zum Bestehen brauchst du {p} %. Das sind {x} richtige Antworten.",
+        rule3: "Du kannst Fragen überspringen, markieren und später ändern.",
+        rule4: "Bei mehreren richtigen Antworten zählt die Frage nur, wenn alle stimmen.",
+        rule5: "Die Auswertung mit Begründungen siehst du nach der Abgabe.",
+        startExam: "Prüfung starten", examLanguageNote: "Die echte PSM I gibt es auf Englisch, nicht auf Deutsch. Übe deshalb auch einmal mit englischen Fragen.",
+        timeLeft: "Verbleibende Zeit", answered: "beantwortet", submit: "Abgeben", flag: "Markieren", flagged: "Markiert",
+        previous: "Zurück", nextShort: "Weiter", overview: "Fragenübersicht", submitTitle: "Prüfung abgeben?",
+        submitOpen: "{n} Fragen sind noch offen. Offene Fragen zählen als falsch.", submitOpen1: "Eine Frage ist noch offen. Offene Fragen zählen als falsch.", submitAll: "Du hast alle Fragen beantwortet.",
+        submitYes: "Jetzt abgeben", submitNo: "Weiter bearbeiten", minutesLeft: "Noch {n} Minuten", timeUp: "Die Zeit ist abgelaufen. Deine Antworten wurden automatisch abgegeben.",
+        passed: "Bestanden", failed: "Nicht bestanden", needed: "Zum Bestehen nötig: {p} %", byVideo: "Ergebnis nach Videos", review: "Antworten durchsehen",
+        onlyWrong: "Nur falsche", showAll: "Alle", newExam: "Neue Prüfung starten", notAnswered: "Nicht beantwortet", noneWrong: "Keine falschen Antworten.", repeatVideo: "Video wiederholen",
+        history: "Deine letzten Versuche", stateAnswered: "beantwortet", stateOpen: "offen", stateFlagged: "markiert",
+        source: "Fachliche Grundlage", authors: "von Ken Schwaber und Jeff Sutherland, Lizenz",
+        adapted: "Inhalte gekürzt und mit eigenen Beispielen ergänzt.",
+        disclaimer: "Unabhängiges Lernprojekt. Nicht mit Scrum.org verbunden. Die Übungsfragen sind keine echten Prüfungsfragen.",
+        loadError: "Die Kursdaten konnten nicht geladen werden. Öffne die Website über einen lokalen Server, zum Beispiel Live Server."
+    },
+    en: {
+        home: "Course", learning: "Learn", training: "Practice", exam: "Exam mode",
+        siteLanguage: "Website language", skip: "Skip to content", mainNav: "Main navigation",
+        heroTitle: "Get ready for the PSM I",
+        heroText: "Five short comic videos, reading passages and 80 practice questions on Scrum theory and the Scrum values. Everything in English and German.",
+        start: "Start course", resume: "Continue learning", toExam: "Go to exam mode",
+        courseContent: "Course content", chapter: "Chapter", chapters: "chapters", videos: "videos", comingSoon: "Coming soon", video: "Video", questions: "questions", minutes: "minutes",
+        of: "of", videosDone: "videos completed", done: "Completed",
+        watched: "Video watched", read: "Text read", practiced: "Questions practiced", open: "open",
+        examTitle: "Exam mode",
+        examIntro: "With the same number of questions, time limit and pass mark as the real PSM I. The questions come from all five videos.",
+        timeLimit: "minutes", toPass: "to pass",
+        scopeTitle: "What this course covers",
+        scopeText: "The course covers the Scrum definition, Scrum theory and the Scrum values. The real PSM I also asks about the Scrum Team, events, artifacts and more. Read the full Scrum Guide for those.",
+        readGuide: "Open the Scrum Guide",
+        audio: "Video language", captions: "Subtitles", transcript: "Transcript",
+        transcriptHint: "Click a sentence to jump to that point in the video.",
+        screenEnglish: "The text shown in the picture is in English in both versions.",
+        tabRead: "Read", tabQuestions: "Questions", lessonTabs: "Learning content",
+        markRead: "Mark as read", markedRead: "Read", example: "Example", examTip: "Exam tip",
+        videoEnded: "Video finished. Now test what you remember.", answerNow: "Answer questions",
+        previousVideo: "Previous video", nextVideo: "Next video", videoError: "The video could not be loaded. Check that the \"videos\" folder exists.",
+        quizIntro: "How many questions would you like to answer? You will see the explanations after each answer.",
+        quick: "Quick check with {n} questions", all: "All {n} questions", best: "Best result",
+        question: "Question", chooseOne: "Choose one answer.", chooseN: "Choose {n} answers.",
+        confirm: "Confirm answer", next: "Next question", result: "Show result",
+        correct: "Correct", incorrect: "Not correct", yourAnswer: "Your answer", correctAnswer: "Correct answer",
+        quizDone: "{a} of {b} correct", quizGreat: "Very good. You know this topic.", quizOk: "Good start. Repeat the questions you missed.", quizLow: "Read the text once more, then try again.",
+        again: "New round", repeatWrong: "Repeat missed questions", backToVideo: "Go to video",
+        trainingTitle: "Practice by chapter", trainingText: "Choose a video. You get feedback right after each answer.", practice: "Practice", notYet: "Not practiced yet",
+        examRules: "How it works",
+        rule1: "{n} questions in {m} minutes. The clock keeps running even if you close the page.",
+        rule2: "You need {p}% to pass. That is {x} correct answers.",
+        rule3: "You can skip questions, flag them and change them later.",
+        rule4: "If a question has several correct answers, it only counts if all of them are right.",
+        rule5: "You will see the results and explanations after you submit.",
+        startExam: "Start exam", examLanguageNote: "The real PSM I is available in English but not in German, so practicing in English is a good idea.",
+        timeLeft: "Time left", answered: "answered", submit: "Submit", flag: "Flag", flagged: "Flagged",
+        previous: "Back", nextShort: "Next", overview: "Question overview", submitTitle: "Submit the exam?",
+        submitOpen: "{n} questions are still open. Open questions count as wrong.", submitOpen1: "One question is still open. Open questions count as wrong.", submitAll: "You have answered all questions.",
+        submitYes: "Submit now", submitNo: "Keep working", minutesLeft: "{n} minutes left", timeUp: "Time is up. Your answers were submitted automatically.",
+        passed: "Passed", failed: "Not passed", needed: "Needed to pass: {p}%", byVideo: "Result by video", review: "Review answers",
+        onlyWrong: "Only wrong", showAll: "All", newExam: "Start a new exam", notAnswered: "Not answered", noneWrong: "No wrong answers.", repeatVideo: "Repeat video",
+        history: "Your last attempts", stateAnswered: "answered", stateOpen: "open", stateFlagged: "flagged",
+        source: "Based on the", authors: "by Ken Schwaber and Jeff Sutherland, license",
+        adapted: "Content shortened, with examples added.",
+        disclaimer: "Independent learning project. Not affiliated with Scrum.org. The practice questions are not real exam questions.",
+        loadError: "The course data could not be loaded. Open the website through a local server, for example Live Server."
+    }
+};
+
+/* Language */
+
+let lang = store.get(LANG_KEY, "de") === "en" ? "en" : "de";
+
+export const getLang = () => lang;
+export const tx = object => object[lang];
+
+export function t(key, values = {}) {
+    let text = TEXT[lang][key] ?? key;
+    for (const [name, value] of Object.entries(values)) text = text.replace(`{${name}}`, value);
+    return text.replaceAll("PSM I", "PSM\u00a0I");
+}
+
+/* Small helper that creates elements without innerHTML */
+
+export function h(tag, attributes = {}, ...children) {
+    const node = document.createElement(tag);
+    for (const [name, value] of Object.entries(attributes)) {
+        if (value === false || value === null || value === undefined) continue;
+        if (name.startsWith("on")) node.addEventListener(name.slice(2), value);
+        else if (name === "class") node.className = value;
+        else if (value === true) node.setAttribute(name, "");
+        else node.setAttribute(name, value);
+    }
+    node.append(...children.flat(Infinity).filter(child => child !== null && child !== undefined && child !== false));
+    return node;
+}
+
+const ICONS = {
+    play: "M8 5v14l11-7z",
+    check: "M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z",
+    cross: "M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z",
+    flag: "M6 3h12l-3 5 3 5H8v8H6z",
+    down: "M12 15.4 5.3 8.7l1.4-1.4 5.3 5.3 5.3-5.3 1.4 1.4z"
+};
+
+export function icon(name) {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("aria-hidden", "true");
+    svg.classList.add("icon");
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("d", ICONS[name]);
+    svg.append(path);
+    return svg;
+}
+
+/* Turns **text** into bold text */
+
+export const rich = text => text.split("**").map((part, i) => i % 2 ? h("strong", {}, part) : part);
+
+export const clock = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
+
+export function shuffle(list) {
+    const copy = [...list];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+/* Learning progress, stored only in this browser */
+
+export function progress(topic) {
+    const all = store.get(PROGRESS_KEY, {});
+    return { video: false, read: false, best: null, ...all[topic] };
+}
+
+export function saveProgress(topic, change) {
+    const all = store.get(PROGRESS_KEY, {});
+    all[topic] = { ...progress(topic), ...change };
+    store.set(PROGRESS_KEY, all);
+}
+
+export const videoDone = topic => {
+    const p = progress(topic);
+    return p.video && p.read && p.best !== null;
+};
+
+/* Data */
+
+const cache = {};
+
+export function loadJSON(url) {
+    cache[url] ??= fetch(url).then(response => {
+        if (!response.ok) throw new Error(`${url}: ${response.status}`);
+        return response.json();
+    });
+    return cache[url];
+}
+
+export async function loadQuestions(lesson) {
+    const own = (await loadJSON(lesson.questions)).questions;
+    let shared = [];
+    if (lesson.sharedQuestions) {
+        const file = await loadJSON(lesson.sharedQuestions.file);
+        shared = file.questions.filter(q => lesson.sharedQuestions.ids.includes(q.id));
+    }
+    return [...shared, ...own].map(q => ({ ...q, topic: lesson.id }));
+}
+
+/* Options in random order, but True always before False */
+
+export const optionOrder = question => {
+    const ids = question.options.map(option => option.id);
+    return question.type === "true_false" ? ids : shuffle(ids);
+};
+
+export const isCorrect = (question, chosen) =>
+    question.options.every(option => option.correct === chosen.includes(option.id));
+
+/* Page frame */
+
+const PAGES = [["index.html", "home"], ["learning.html", "learning"], ["training.html", "training"], ["exam.html", "exam"]];
+
+function header() {
+    const here = location.pathname.split("/").pop() || "index.html";
+    return h("header", { class: "site-header" },
+        h("a", { class: "skip", href: "#main" }, t("skip")),
+        h("a", { class: "brand", href: "index.html" }, "Scrum QuickCheck"),
+        h("nav", { "aria-label": t("mainNav") }, PAGES.map(([href, key]) =>
+            h("a", { href, "aria-current": href === here ? "page" : null }, t(key)))),
+        languageSwitch());
+}
+
+function languageSwitch() {
+    return h("div", { class: "segmented", role: "group", "aria-label": t("siteLanguage") },
+        [["de", "Deutsch"], ["en", "English"]].map(([code, name]) =>
+            h("button", { type: "button", lang: code, "aria-pressed": String(lang === code), onclick: () => setLang(code) }, name)));
+}
+
+function footer(course) {
+    const link = (href, text) => h("a", { href, target: "_blank", rel: "noopener noreferrer" }, text);
+    return h("footer", { class: "site-footer" },
+        h("p", {}, t("source"), lang === "de" ? ": " : " ", link(course.source, `Scrum Guide ${course.guideVersion}`), " ", t("authors"), " ",
+            link("https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 4.0"), ". ", t("adapted")),
+        h("p", {}, t("disclaimer")));
+}
+
+let rerender = () => {};
+
+export function setLang(code) {
+    if (code === lang) return;
+    lang = code;
+    store.set(LANG_KEY, code);
+    rerender();
+    document.querySelector(`.site-header .segmented [lang="${code}"]`)?.focus();
+}
+
+/* Every page calls start() with a function that returns the content of <main> */
+
+export async function start(titleKey, view) {
+    try {
+        const course = await loadJSON("data/course.json");
+        const draw = await view(course);
+        rerender = () => {
+            document.documentElement.lang = lang;
+            document.title = `${t(titleKey)} | Scrum QuickCheck`;
+            const main = h("main", { id: "main", tabindex: "-1" });
+            const content = draw();
+            main.append(...[content].flat(Infinity).filter(Boolean));
+            document.body.replaceChildren(header(), main, footer(course));
+        };
+        rerender();
+    } catch (error) {
+        console.error(error);
+        document.body.replaceChildren(h("p", { class: "load-error", role: "alert" }, t("loadError")));
+    }
+}

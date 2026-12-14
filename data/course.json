@@ -1,0 +1,540 @@
+{
+  "title": {
+    "en": "Scrum PSM I",
+    "de": "Scrum PSM I"
+  },
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "guideVersion": "2020",
+  "exam": {
+    "questions": 80,
+    "minutes": 60,
+    "passPercent": 85
+  },
+  "quickCheckQuestions": 5,
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Scrum Definition & Theory",
+        "de": "Scrum-Definition und Theorie"
+      },
+      "lessons": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Scrum Values",
+        "de": "Scrum-Werte"
+      },
+      "lessons": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Scrum Team",
+        "de": "Das Scrum Team"
+      },
+      "lessons": []
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "Scrum Events",
+        "de": "Scrum Events"
+      },
+      "lessons": []
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Scrum Artifacts",
+        "de": "Scrum-Artefakte"
+      },
+      "lessons": []
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "title": {
+        "en": "What is Scrum?",
+        "de": "Was ist Scrum?"
+      },
+      "summary": {
+        "en": "The definition of Scrum, how it works, and why skipping a part means it is no longer Scrum.",
+        "de": "Die Definition von Scrum, wie es funktioniert und warum es ohne einen seiner Teile kein Scrum mehr ist."
+      },
+      "seconds": 224,
+      "video": {
+        "en": "videos/t1_v1_en.mp4",
+        "de": "videos/t1_v1_de.mp4"
+      },
+      "poster": "images/t1_v1.jpg",
+      "transcript": "data/transcripts/topic-1.json",
+      "questions": "data/questions/topic-1.json",
+      "sharedQuestions": {
+        "file": "data/quiz-01.json",
+        "ids": [
+          "SDT-001"
+        ]
+      },
+      "reading": [
+        {
+          "type": "p",
+          "en": "Some work can be planned from start to finish. Producing the 500th identical brake disc is a good example, because every step is known. Other work is different: you only find out what customers need, and how to build it, while you are doing it. Scrum was made for this second kind of work.",
+          "de": "Manche Arbeit lässt sich von Anfang bis Ende planen. Die 500. identische Bremsscheibe ist ein gutes Beispiel, denn jeder Schritt ist bekannt. Andere Arbeit ist anders: Was Kunden brauchen und wie man es baut, findet man erst unterwegs heraus. Für diese zweite Art von Arbeit wurde Scrum gemacht."
+        },
+        {
+          "type": "h",
+          "en": "The definition",
+          "de": "Die Definition"
+        },
+        {
+          "type": "quote",
+          "en": "Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.",
+          "de": "Scrum ist ein leichtgewichtiges Rahmenwerk, welches Menschen, Teams und Organisationen hilft, Wert durch adaptive Lösungen für komplexe Probleme zu generieren."
+        },
+        {
+          "type": "p",
+          "en": "It is worth knowing every part of this sentence:",
+          "de": "Es lohnt sich, jeden Teil dieses Satzes zu kennen:"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Lightweight:** there are only a few rules.",
+            "**Framework:** Scrum is a skeleton. You add your own practices.",
+            "**Value:** the result helps customers. Being busy is not enough.",
+            "**Adaptive solutions:** the solution changes as you learn.",
+            "**Complex problems:** requirements and technology can change, so not everything can be planned upfront."
+          ],
+          "de": [
+            "**Leichtgewichtig:** Es gibt nur wenige Regeln.",
+            "**Rahmenwerk:** Scrum ist ein Skelett. Eigene Praktiken kommen dazu.",
+            "**Wert:** Das Ergebnis hilft Kunden. Beschäftigt zu sein reicht nicht.",
+            "**Adaptive Lösungen:** Die Lösung ändert sich mit dem, was man lernt.",
+            "**Komplexe Probleme:** Anforderungen und Technologie können sich ändern, daher lässt sich nicht alles vorab planen."
+          ]
+        },
+        {
+          "type": "h",
+          "en": "How Scrum works in four steps",
+          "de": "So funktioniert Scrum in vier Schritten"
+        },
+        {
+          "type": "steps",
+          "en": [
+            "The Product Owner orders the work for a complex problem into a Product Backlog.",
+            "The Scrum Team turns a selection of this work into an Increment of value during a Sprint.",
+            "The Scrum Team and its stakeholders inspect the results and adjust for the next Sprint.",
+            "Repeat."
+          ],
+          "de": [
+            "Der Product Owner ordnet die Arbeit für ein komplexes Problem in einem Product Backlog.",
+            "Das Scrum Team macht aus einer Auswahl dieser Arbeit während eines Sprints ein wertvolles Increment.",
+            "Das Scrum Team und seine Stakeholder überprüfen die Ergebnisse und passen sie für den nächsten Sprint an.",
+            "Wiederholen."
+          ]
+        },
+        {
+          "type": "p",
+          "en": "The Scrum Master fosters the environment in which these four steps can happen.",
+          "de": "Der Scrum Master fördert das Umfeld, in dem diese vier Schritte stattfinden können."
+        },
+        {
+          "type": "h",
+          "en": "Incomplete on purpose, but not optional",
+          "de": "Absichtlich unvollständig, aber nicht optional"
+        },
+        {
+          "type": "p",
+          "en": "Scrum only defines the parts needed to put its theory into practice. How you do your daily work is up to you. User Stories, Story Points, burndown charts and Kanban boards are allowed, but they are not part of Scrum.",
+          "de": "Scrum definiert nur die Teile, die nötig sind, um seine Theorie umzusetzen. Wie die tägliche Arbeit aussieht, entscheidet ihr selbst. User Stories, Story Points, Burndown-Charts und Kanban-Boards sind erlaubt, aber kein Teil von Scrum."
+        },
+        {
+          "type": "p",
+          "en": "The parts that Scrum does define belong together. A team that skips the Sprint Retrospective may work well, but it is not doing Scrum. Scrum exists only in its entirety.",
+          "de": "Die Teile, die Scrum definiert, gehören zusammen. Ein Team ohne Sprint Retrospective kann gut arbeiten, aber es macht kein Scrum. Scrum existiert nur in seiner Gesamtheit."
+        },
+        {
+          "type": "tip",
+          "en": "If a question says that Scrum \"requires\" User Stories, Story Points or a burndown chart, the statement is false.",
+          "de": "Behauptet eine Frage, Scrum „verlange“ User Stories, Story Points oder ein Burndown-Chart, ist die Aussage falsch."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "en": "Scrum Theory",
+        "de": "Scrum-Theorie"
+      },
+      "summary": {
+        "en": "Empiricism, lean thinking, and why working in small steps lowers risk.",
+        "de": "Empirie, Lean Thinking und warum das Arbeiten in kleinen Schritten Risiken senkt."
+      },
+      "seconds": 164,
+      "video": {
+        "en": "videos/t1_v2_en.mp4",
+        "de": "videos/t1_v2_de.mp4"
+      },
+      "poster": "images/t1_v2.jpg",
+      "transcript": "data/transcripts/topic-2.json",
+      "questions": "data/questions/topic-2.json",
+      "sharedQuestions": {
+        "file": "data/quiz-01.json",
+        "ids": [
+          "SDT-002",
+          "SDT-003"
+        ]
+      },
+      "reading": [
+        {
+          "type": "p",
+          "en": "A team plans for a month, builds for a year and shows the product in month thirteen. The customer says: \"This is not what we wanted.\" A whole year is lost. Scrum avoids this by checking real results early and often.",
+          "de": "Ein Team plant einen Monat, baut ein Jahr und zeigt das Produkt in Monat dreizehn. Der Kunde sagt: „Das ist nicht, was wir wollten.“ Ein ganzes Jahr ist verloren. Scrum vermeidet das, indem echte Ergebnisse früh und häufig überprüft werden."
+        },
+        {
+          "type": "h",
+          "en": "Two foundations",
+          "de": "Zwei Grundlagen"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Empiricism:** knowledge comes from experience, and decisions are based on what is observed.",
+            "**Lean thinking:** reduce waste and focus on the essentials."
+          ],
+          "de": [
+            "**Empirie:** Wissen entsteht aus Erfahrung, und Entscheidungen beruhen auf Beobachtungen.",
+            "**Lean Thinking:** Verschwendung reduzieren und sich auf das Wesentliche konzentrieren."
+          ]
+        },
+        {
+          "type": "example",
+          "en": "Aylin does not assume that the control unit works because the design looks right. She runs a test, reads the real signals and then decides. That is empiricism. Her team planned 15 settings screens, but users need two. Building only those two is lean thinking.",
+          "de": "Aylin nimmt nicht an, dass das Steuergerät funktioniert, weil das Design richtig aussieht. Sie führt einen Test durch, liest die echten Signale und entscheidet dann. Das ist Empirie. Ihr Team hatte 15 Einstellungsseiten geplant, die Nutzer brauchen aber nur zwei. Nur diese zwei zu bauen ist Lean Thinking."
+        },
+        {
+          "type": "h",
+          "en": "Iterative and incremental",
+          "de": "Iterativ und inkrementell"
+        },
+        {
+          "type": "p",
+          "en": "**Iterative** means working in repeated cycles and learning from each one. **Incremental** means building small usable pieces that add up: first unlock the car, then share the key, then lock automatically.",
+          "de": "**Iterativ** heißt, in wiederholten Zyklen zu arbeiten und aus jedem zu lernen. **Inkrementell** heißt, kleine nutzbare Teile zu bauen, die sich ergänzen: erst das Auto entsperren, dann den Schlüssel teilen, dann automatisch verriegeln."
+        },
+        {
+          "type": "p",
+          "en": "Scrum uses this approach for two reasons. It controls risk, because a wrong direction shows up after one Sprint and not after a year. It also optimizes predictability, because after a few Sprints there is real data about what the team can deliver.",
+          "de": "Scrum nutzt diesen Ansatz aus zwei Gründen. Er kontrolliert Risiken, weil sich eine falsche Richtung nach einem Sprint zeigt und nicht erst nach einem Jahr. Und er optimiert die Vorhersagbarkeit, weil es nach einigen Sprints echte Daten darüber gibt, was das Team liefern kann."
+        },
+        {
+          "type": "h",
+          "en": "The right people",
+          "de": "Die richtigen Menschen"
+        },
+        {
+          "type": "p",
+          "en": "Scrum brings together people who collectively have all the skills to do the work. Nobody has to be able to do everything. Missing skills are shared or acquired as needed.",
+          "de": "Scrum bringt Menschen zusammen, die gemeinsam über alle Fähigkeiten für die Arbeit verfügen. Niemand muss alles können. Fehlende Fähigkeiten werden bei Bedarf geteilt oder erworben."
+        },
+        {
+          "type": "h",
+          "en": "Five events and three artifacts",
+          "de": "Fünf Events und drei Artefakte"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Events:** the Sprint as the container, and within it Sprint Planning, Daily Scrum, Sprint Review and Sprint Retrospective.",
+            "**Artifacts:** Product Backlog, Sprint Backlog and Increment."
+          ],
+          "de": [
+            "**Events:** der Sprint als Container und darin Sprint Planning, Daily Scrum, Sprint Review und Sprint Retrospective.",
+            "**Artefakte:** Product Backlog, Sprint Backlog und Increment."
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "The 2020 guide names both foundations: empiricism and lean thinking. Product Backlog refinement is an ongoing activity and does not count as an event.",
+          "de": "Der Guide 2020 nennt beide Grundlagen: Empirie und Lean Thinking. Das Product Backlog Refinement ist eine fortlaufende Aktivität und zählt nicht als Event."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "en": "The Three Pillars",
+        "de": "Die drei Säulen"
+      },
+      "summary": {
+        "en": "Transparency, inspection and adaptation, and why they only work together.",
+        "de": "Transparenz, Überprüfung und Anpassung und warum sie nur zusammen funktionieren."
+      },
+      "seconds": 197,
+      "video": {
+        "en": "videos/t1_v3_en.mp4",
+        "de": "videos/t1_v3_de.mp4"
+      },
+      "poster": "images/t1_v3.jpg",
+      "transcript": "data/transcripts/topic-3.json",
+      "questions": "data/questions/topic-3.json",
+      "sharedQuestions": {
+        "file": "data/quiz-01.json",
+        "ids": [
+          "SDT-004",
+          "SDT-005"
+        ]
+      },
+      "reading": [
+        {
+          "type": "p",
+          "en": "You are driving to Munich. Your navigation shows real traffic, you notice a jam five kilometers ahead, and you take the next exit. You have just used all three pillars: you saw the situation, checked it against your goal and changed your route in time.",
+          "de": "Du fährst nach München. Dein Navi zeigt den echten Verkehr, du bemerkst einen Stau in fünf Kilometern und nimmst die nächste Ausfahrt. Damit hast du alle drei Säulen genutzt: Du hast die Lage gesehen, sie mit deinem Ziel abgeglichen und deine Route rechtzeitig geändert."
+        },
+        {
+          "type": "h",
+          "en": "1. Transparency",
+          "de": "1. Transparenz"
+        },
+        {
+          "type": "p",
+          "en": "The process and the work must be visible to those who do the work and to those who receive it. Important decisions are based on how people perceive the three artifacts. If that picture is wrong, the decisions will be wrong too.",
+          "de": "Der Prozess und die Arbeit müssen für alle sichtbar sein, die die Arbeit ausführen oder empfangen. Wichtige Entscheidungen beruhen darauf, wie die drei Artefakte wahrgenommen werden. Ist dieses Bild falsch, sind es auch die Entscheidungen."
+        },
+        {
+          "type": "example",
+          "en": "The board says \"Bluetooth unlock: done\", but nobody tested it on Android. Management announces the release date. After the launch, Android users cannot open their cars. Low transparency lowered the value and increased the risk.",
+          "de": "Auf dem Board steht „Bluetooth-Entsperren: fertig“, aber niemand hat es auf Android getestet. Das Management kündigt den Release-Termin an. Nach dem Start können Android-Nutzer ihre Autos nicht öffnen. Geringe Transparenz hat den Wert gemindert und das Risiko erhöht."
+        },
+        {
+          "type": "h",
+          "en": "2. Inspection",
+          "de": "2. Überprüfung"
+        },
+        {
+          "type": "p",
+          "en": "The artifacts and the progress toward agreed goals are inspected frequently and diligently, so that problems are found early. The five events provide the rhythm. A team that asks at every Daily Scrum whether the Sprint Goal is still within reach finds a bug on day three and not on day fourteen.",
+          "de": "Die Artefakte und der Fortschritt in Richtung der vereinbarten Ziele werden häufig und sorgfältig überprüft, damit Probleme früh auffallen. Die fünf Events geben den Rhythmus vor. Ein Team, das in jedem Daily Scrum fragt, ob das Sprint Goal noch erreichbar ist, findet einen Bug an Tag drei und nicht erst an Tag vierzehn."
+        },
+        {
+          "type": "h",
+          "en": "3. Adaptation",
+          "de": "3. Anpassung"
+        },
+        {
+          "type": "p",
+          "en": "If something deviates too far or the result is not acceptable, it must be adjusted as soon as possible. Waiting for the next Sprint Retrospective only makes the problem bigger.",
+          "de": "Weicht etwas zu stark ab oder ist das Ergebnis nicht akzeptabel, muss es so schnell wie möglich angepasst werden. Auf die nächste Sprint Retrospective zu warten vergrößert das Problem nur."
+        },
+        {
+          "type": "p",
+          "en": "Adaptation becomes harder when people are not empowered or self-managing. Self-managing does not mean doing whatever you like, though: the Product Owner orders the Product Backlog, and the Developers decide how to do the work.",
+          "de": "Anpassung wird schwieriger, wenn Menschen nicht befähigt oder selbstmanagend sind. Selbstmanagend heißt aber nicht, zu tun, was man will: Der Product Owner ordnet das Product Backlog, und die Developers entscheiden, wie sie die Arbeit erledigen."
+        },
+        {
+          "type": "h",
+          "en": "The chain",
+          "de": "Die Kette"
+        },
+        {
+          "type": "steps",
+          "en": [
+            "Transparency enables inspection.",
+            "Inspection enables adaptation."
+          ],
+          "de": [
+            "Transparenz ermöglicht Überprüfung.",
+            "Überprüfung ermöglicht Anpassung."
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "Inspection without transparency is misleading and wasteful. Inspection without adaptation is pointless. These two are easy to mix up.",
+          "de": "Überprüfung ohne Transparenz ist irreführend und verschwenderisch. Überprüfung ohne Anpassung ist sinnlos. Diese beiden Aussagen verwechselt man leicht."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "en": "The Five Scrum Values",
+        "de": "Die fünf Scrum-Werte"
+      },
+      "summary": {
+        "en": "Commitment, focus, openness, respect and courage in everyday situations.",
+        "de": "Commitment, Fokus, Offenheit, Respekt und Mut in alltäglichen Situationen."
+      },
+      "seconds": 207,
+      "video": {
+        "en": "videos/t2_v1_en.mp4",
+        "de": "videos/t2_v1_de.mp4"
+      },
+      "poster": "images/t2_v1.jpg",
+      "transcript": "data/transcripts/topic-4.json",
+      "questions": "data/questions/topic-4.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Scrum Guide describes the Scrum values in just two paragraphs. Exam questions, however, often describe a situation and ask which value is shown or missing. So it helps to recognize each value in everyday work.",
+          "de": "Der Scrum Guide beschreibt die Scrum-Werte in nur zwei Absätzen. Prüfungsfragen schildern aber oft eine Situation und fragen, welcher Wert sich zeigt oder fehlt. Deshalb hilft es, jeden Wert im Arbeitsalltag zu erkennen."
+        },
+        {
+          "type": "p",
+          "en": "Memory aid: **C**an **F**red **O**rder **R**eal **C**offee?",
+          "de": "Merkhilfe mit den englischen Anfangsbuchstaben: **C**an **F**red **O**rder **R**eal **C**offee?"
+        },
+        {
+          "type": "h",
+          "en": "Commitment",
+          "de": "Commitment"
+        },
+        {
+          "type": "p",
+          "en": "The team commits to achieving its goals and to supporting each other. Jonas has finished his part and helps with the UI tests so that the team reaches the Sprint Goal. Commitment does not mean finishing every item at any cost.",
+          "de": "Das Team committet sich, seine Ziele zu erreichen und sich gegenseitig zu unterstützen. Jonas ist mit seinem Teil fertig und hilft bei den UI-Tests, damit das Team das Sprint Goal erreicht. Commitment heißt nicht, jeden Eintrag um jeden Preis fertigzustellen."
+        },
+        {
+          "type": "h",
+          "en": "Focus",
+          "de": "Fokus"
+        },
+        {
+          "type": "p",
+          "en": "The primary focus is on the work of the Sprint, to make the best possible progress toward the goals. New urgent requests go to the Product Owner, so that the Developers can keep working.",
+          "de": "Der primäre Fokus liegt auf der Arbeit des Sprints, um den bestmöglichen Fortschritt in Richtung der Ziele zu machen. Neue dringende Anfragen gehen an den Product Owner, damit die Developers weiterarbeiten können."
+        },
+        {
+          "type": "h",
+          "en": "Openness",
+          "de": "Offenheit"
+        },
+        {
+          "type": "p",
+          "en": "The Scrum Team and its stakeholders are open about the work and the challenges. This works in both directions: the team says that it is behind, and the stakeholder says that the budget will be cut.",
+          "de": "Das Scrum Team und seine Stakeholder sind offen in Bezug auf die Arbeit und die Herausforderungen. Das gilt in beide Richtungen: Das Team sagt, dass es im Rückstand ist, und der Stakeholder sagt, dass das Budget gekürzt wird."
+        },
+        {
+          "type": "h",
+          "en": "Respect",
+          "de": "Respekt"
+        },
+        {
+          "type": "p",
+          "en": "Team members respect each other as capable, independent people, and others respect them in the same way. A manager who checks every task each hour and dictates how to write the code does not show this respect.",
+          "de": "Teammitglieder respektieren sich als fähige, unabhängige Personen, und andere respektieren sie ebenso. Wer stündlich jede Aufgabe kontrolliert und vorschreibt, wie der Code auszusehen hat, zeigt diesen Respekt nicht."
+        },
+        {
+          "type": "h",
+          "en": "Courage",
+          "de": "Mut"
+        },
+        {
+          "type": "p",
+          "en": "Team members have the courage to do the right thing and to work on tough problems. Examples are saying \"not done\" the day before a release, or admitting a wrong decision.",
+          "de": "Teammitglieder haben den Mut, das Richtige zu tun und an schwierigen Problemen zu arbeiten. Beispiele sind, am Tag vor dem Release „nicht fertig“ zu sagen oder eine falsche Entscheidung zuzugeben."
+        },
+        {
+          "type": "tip",
+          "en": "The team commits to the Sprint Goal, not to a fixed list of Sprint Backlog items.",
+          "de": "Das Team committet sich zum Sprint Goal, nicht zu einer festen Liste von Einträgen im Sprint Backlog."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "en": "Why the Values Matter",
+        "de": "Warum die Werte wichtig sind"
+      },
+      "summary": {
+        "en": "How values, pillars and trust are connected, and which terms are exam traps.",
+        "de": "Wie Werte, Säulen und Vertrauen zusammenhängen und welche Begriffe Prüfungsfallen sind."
+      },
+      "seconds": 208,
+      "video": {
+        "en": "videos/t2_v2_en.mp4",
+        "de": "videos/t2_v2_de.mp4"
+      },
+      "poster": "images/t2_v2.jpg",
+      "transcript": "data/transcripts/topic-5.json",
+      "questions": "data/questions/topic-5.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The rules of Scrum cannot cover every situation. Where the rules are silent, the values help a team decide. They work like a compass for work, actions and behavior.",
+          "de": "Die Regeln von Scrum können nicht jede Situation abdecken. Wo die Regeln schweigen, helfen die Werte bei der Entscheidung. Sie wirken wie ein Kompass für Arbeit, Handlungen und Verhalten."
+        },
+        {
+          "type": "h",
+          "en": "Strengthen the values",
+          "de": "Die Werte stärken"
+        },
+        {
+          "type": "p",
+          "en": "Decisions, steps taken and the way Scrum is used should reinforce the values, not diminish or undermine them.",
+          "de": "Entscheidungen, unternommene Schritte und die Art, wie Scrum angewendet wird, sollten die Werte stärken und nicht schmälern oder untergraben."
+        },
+        {
+          "type": "example",
+          "en": "A company cuts the tester's bonus for every bug found at the Sprint Review. People start hiding bugs, so the rule undermines openness. A Scrum Master should point this out.",
+          "de": "Ein Unternehmen kürzt den Bonus der testenden Person für jeden Bug, der im Sprint Review gefunden wird. Bugs werden nun verschwiegen, also untergräbt die Regel die Offenheit. Ein Scrum Master sollte darauf hinweisen."
+        },
+        {
+          "type": "h",
+          "en": "Learn by doing",
+          "de": "Durch Anwenden lernen"
+        },
+        {
+          "type": "p",
+          "en": "Scrum Team members learn and explore the values while working with the events and artifacts. You learn openness by speaking honestly at the Daily Scrum, and courage by not calling unfinished work done.",
+          "de": "Mitglieder des Scrum Teams lernen und erforschen die Werte, während sie mit den Events und Artefakten arbeiten. Offenheit lernt man, indem man im Daily Scrum ehrlich spricht, und Mut, indem man Unfertiges nicht als fertig bezeichnet."
+        },
+        {
+          "type": "h",
+          "en": "Values, pillars, trust",
+          "de": "Werte, Säulen, Vertrauen"
+        },
+        {
+          "type": "p",
+          "en": "When the Scrum Team and the people they work with embody the values, the three pillars come to life and build trust:",
+          "de": "Wenn das Scrum Team und die Menschen, mit denen es arbeitet, die Werte verkörpern, werden die drei Säulen lebendig und bauen Vertrauen auf:"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Values** are the behavior of people.",
+            "**Pillars** are empiricism in action.",
+            "**Trust** is the result."
+          ],
+          "de": [
+            "**Werte** sind das Verhalten der Menschen.",
+            "**Säulen** sind Empirie in Aktion.",
+            "**Vertrauen** ist das Ergebnis."
+          ]
+        },
+        {
+          "type": "p",
+          "en": "Without openness, nobody shares problems, and transparency is lost. Without courage, nobody acts on what was inspected, and adaptation is lost. This applies to stakeholders and management as well as to the Scrum Team.",
+          "de": "Ohne Offenheit spricht niemand Probleme an, und die Transparenz geht verloren. Ohne Mut handelt niemand nach dem, was überprüft wurde, und die Anpassung geht verloren. Das gilt für Stakeholder und Management ebenso wie für das Scrum Team."
+        },
+        {
+          "type": "tip",
+          "en": "These are not Scrum values: transparency, trust, collaboration, communication, honesty, simplicity, feedback and self-organization.",
+          "de": "Das sind keine Scrum-Werte: Transparenz, Vertrauen, Zusammenarbeit, Kommunikation, Ehrlichkeit, Einfachheit, Feedback und Selbstorganisation."
+        }
+      ]
+    }
+  ]
+}

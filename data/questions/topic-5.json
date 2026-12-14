@@ -1,0 +1,800 @@
+{
+  "quiz_id": "TOPIC-5",
+  "topic": "Why the Values Matter",
+  "topic_de": "Warum die Werte wichtig sind",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T5-01",
+      "type": "single_choice",
+      "question": {
+        "de": "In welcher Hinsicht geben die Scrum-Werte dem Scrum Team eine Richtung?",
+        "en": "In which respect do the Scrum values give direction to the Scrum Team?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Budget, Zeit und Umfang",
+          "en": "Budget, time and scope",
+          "correct": false,
+          "explanation": {
+            "de": "Das sind Größen der klassischen Projektplanung.",
+            "en": "These are constraints of classic project planning."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Werkzeuge, Code und Architektur",
+          "en": "Tools, code and architecture",
+          "correct": false,
+          "explanation": {
+            "de": "Die Werte schreiben keine technischen Lösungen vor.",
+            "en": "The values do not prescribe technical solutions."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Rollen, Titel und Karriere",
+          "en": "Roles, titles and careers",
+          "correct": false,
+          "explanation": {
+            "de": "Bei den Werten geht es nicht um Hierarchie.",
+            "en": "The values are not about hierarchy."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Arbeit, Handlungen und Verhalten",
+          "en": "Work, actions and behavior",
+          "correct": true,
+          "explanation": {
+            "de": "Die Werte wirken wie ein Kompass für Entscheidungen im Alltag.",
+            "en": "The values work like a compass for everyday decisions."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie sollten Entscheidungen und die Anwendung von Scrum zu den Scrum-Werten stehen?",
+        "en": "How should decisions and the way Scrum is used relate to the Scrum values?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie sollten die Werte stärken, nicht schmälern oder untergraben.",
+          "en": "They should reinforce the values, not diminish or undermine them.",
+          "correct": true,
+          "explanation": {
+            "de": "Das gilt für Entscheidungen, unternommene Schritte und die Art der Anwendung von Scrum.",
+            "en": "This applies to decisions, steps taken and the way Scrum is used."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie sollten die Werte ersetzen, sobald es klare Regeln gibt.",
+          "en": "They should replace the values as soon as clear rules exist.",
+          "correct": false,
+          "explanation": {
+            "de": "Regeln decken nicht jede Situation ab, daher bleiben die Werte wichtig.",
+            "en": "Rules cannot cover every situation, so the values stay important."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sie dürfen die Werte ignorieren, wenn die Zeit knapp ist.",
+          "en": "They may ignore the values when time is short.",
+          "correct": false,
+          "explanation": {
+            "de": "Gerade unter Druck sind Werte besonders wichtig.",
+            "en": "Values matter most under pressure."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie betreffen nur den Scrum Master.",
+          "en": "They only concern the Scrum Master.",
+          "correct": false,
+          "explanation": {
+            "de": "Es geht um alle Entscheidungen und Schritte im Team.",
+            "en": "All decisions and steps in the team matter."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Was geschieht, wenn die Scrum-Werte durch das Scrum Team und die Menschen, mit denen es arbeitet, verkörpert werden?",
+        "en": "What happens when the Scrum values are embodied by the Scrum Team and the people they work with?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Events sind nicht mehr nötig.",
+          "en": "The events are no longer necessary.",
+          "correct": false,
+          "explanation": {
+            "de": "Die Events bleiben Teil von Scrum.",
+            "en": "The events remain part of Scrum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Jedes Sprint Goal wird erreicht.",
+          "en": "Every Sprint Goal is reached.",
+          "correct": false,
+          "explanation": {
+            "de": "Werte garantieren bei komplexer Arbeit keinen Erfolg.",
+            "en": "Values do not guarantee success in complex work."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die empirischen Säulen werden lebendig und bauen Vertrauen auf.",
+          "en": "The empirical pillars come to life and build trust.",
+          "correct": true,
+          "explanation": {
+            "de": "Das ist die Verbindung von Werten, Säulen und Vertrauen im Guide.",
+            "en": "This is the link between values, pillars and trust in the guide."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Team braucht keinen Product Owner mehr.",
+          "en": "The team no longer needs a Product Owner.",
+          "correct": false,
+          "explanation": {
+            "de": "Die Verantwortlichkeiten ändern sich nicht.",
+            "en": "The accountabilities do not change."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer sollte die Scrum-Werte verkörpern?",
+        "en": "Who should embody the Scrum values?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur die Developers",
+          "en": "Only the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Angesprochen sind das gesamte Scrum Team und weitere Menschen.",
+            "en": "The whole Scrum Team and others are addressed."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Scrum Team und die Menschen, mit denen es arbeitet",
+          "en": "The Scrum Team and the people they work with",
+          "correct": true,
+          "explanation": {
+            "de": "Dazu gehören auch Stakeholder und Management.",
+            "en": "This includes stakeholders and management."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur der Scrum Master als Vorbild",
+          "en": "Only the Scrum Master as a role model",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Vorbild hilft, reicht aber nicht aus.",
+            "en": "Being a role model helps, but it is not enough."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur Menschen mit mehreren Jahren Erfahrung",
+          "en": "Only people with several years of experience",
+          "correct": false,
+          "explanation": {
+            "de": "Alle lernen die Werte durch die Arbeit mit Scrum.",
+            "en": "Everyone learns the values by working with Scrum."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-05",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Transparenz ist einer der fünf Scrum-Werte.",
+        "en": "True or false: Transparency is one of the five Scrum values."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz ist eine der drei Säulen. Der verwandte Wert ist Offenheit.",
+            "en": "Transparency is one of the three pillars. The related value is openness."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Transparenz ist eine der drei Säulen. Der verwandte Wert ist Offenheit.",
+            "en": "Transparency is one of the three pillars. The related value is openness."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T5-06",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei der folgenden Begriffe sind Scrum-Werte?",
+        "en": "Which two of the following are Scrum values?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Vertrauen",
+          "en": "Trust",
+          "correct": false,
+          "explanation": {
+            "de": "Vertrauen ist ein Ergebnis gelebter Werte.",
+            "en": "Trust is a result of living the values."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": true,
+          "explanation": {
+            "de": "Offenheit ist einer der fünf Werte.",
+            "en": "Openness is one of the five values."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz ist eine Säule der Empirie.",
+            "en": "Transparency is a pillar of empiricism."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Mut",
+          "en": "Courage",
+          "correct": true,
+          "explanation": {
+            "de": "Mut ist einer der fünf Werte.",
+            "en": "Courage is one of the five values."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Einfachheit",
+          "en": "Simplicity",
+          "correct": false,
+          "explanation": {
+            "de": "Einfachheit ist ein Wert von Extreme Programming.",
+            "en": "Simplicity is a value of Extreme Programming."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie ist Vertrauen in Scrum einzuordnen?",
+        "en": "How does trust fit into Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist der sechste Scrum-Wert.",
+          "en": "It is the sixth Scrum value.",
+          "correct": false,
+          "explanation": {
+            "de": "Es gibt genau fünf Werte.",
+            "en": "There are exactly five values."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist eine Säule der Empirie.",
+          "en": "It is a pillar of empiricism.",
+          "correct": false,
+          "explanation": {
+            "de": "Die Säulen sind Transparenz, Überprüfung und Anpassung.",
+            "en": "The pillars are transparency, inspection and adaptation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es ist das Commitment zum Increment.",
+          "en": "It is a commitment for the Increment.",
+          "correct": false,
+          "explanation": {
+            "de": "Das Commitment zum Increment ist die Definition of Done.",
+            "en": "The commitment for the Increment is the Definition of Done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es wächst, wenn die Werte gelebt und die Säulen lebendig werden.",
+          "en": "It grows when the values are lived and the pillars come to life.",
+          "correct": true,
+          "explanation": {
+            "de": "Vertrauen ist das Ergebnis, nicht der Ausgangspunkt.",
+            "en": "Trust is the result, not the starting point."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Unternehmen führt eine Regel ein: Jeder im Sprint Review gefundene Bug kürzt den Bonus der testenden Person. Bugs werden nun verschwiegen. Welcher Wert wird am direktesten untergraben?",
+        "en": "A company introduces a rule: every bug found at the Sprint Review reduces the tester's bonus. Testers start hiding bugs. Which value is undermined most directly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Fokus",
+          "en": "Focus",
+          "correct": false,
+          "explanation": {
+            "de": "Die Regel lenkt nicht in erster Linie von der Sprint-Arbeit ab.",
+            "en": "The rule does not mainly distract from the work of the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": true,
+          "explanation": {
+            "de": "Die Regel bestraft Menschen dafür, Probleme offen anzusprechen.",
+            "en": "The rule punishes people for being open about problems."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Überprüfung",
+          "en": "Inspection",
+          "correct": false,
+          "explanation": {
+            "de": "Auch die Überprüfung leidet, sie ist aber eine Säule und kein Wert.",
+            "en": "Inspection also suffers, but it is a pillar and not a value."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ehrlichkeit",
+          "en": "Honesty",
+          "correct": false,
+          "explanation": {
+            "de": "Ehrlichkeit zählt nicht zu den fünf Scrum-Werten.",
+            "en": "Honesty is not listed as one of the five Scrum values."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-09",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie sollte ein Scrum Master auf eine Unternehmensregel reagieren, durch die Menschen Probleme verschweigen?",
+        "en": "How should a Scrum Master react to a company rule that makes people hide problems?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie hinnehmen, weil Unternehmensregeln über Scrum stehen.",
+          "en": "Accept it because company rules are above Scrum.",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master dient auch der Organisation und hilft ihr, sich zu verbessern.",
+            "en": "The Scrum Master also serves the organization and helps it to improve."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Team auffordern, die Regel heimlich zu brechen.",
+          "en": "Tell the team to break the rule in secret.",
+          "correct": false,
+          "explanation": {
+            "de": "Heimliches Handeln würde der Offenheit noch mehr schaden.",
+            "en": "Acting in secret would harm openness even more."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Auf die Wirkung auf die Werte hinweisen und auf eine bessere Lösung hinarbeiten.",
+          "en": "Point out how it affects the values and work toward a better solution.",
+          "correct": true,
+          "explanation": {
+            "de": "Die Wirkung transparent zu machen ist der erste Schritt zur Veränderung.",
+            "en": "Making the effect transparent is the first step toward change."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Personen ermitteln und melden, die Bugs verschweigen.",
+          "en": "Find the people who are hiding bugs and report them.",
+          "correct": false,
+          "explanation": {
+            "de": "Das würde die Angst vergrößern und das Problem verschärfen.",
+            "en": "That would increase fear and make the problem worse."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T5-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie lernen und erforschen Mitglieder des Scrum Teams die Werte?",
+        "en": "How do Scrum Team members learn and explore the values?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Durch die Arbeit mit den Scrum Events und Artefakten",
+          "en": "By working with the Scrum events and artifacts",
+          "correct": true,
+          "explanation": {
+            "de": "Die Werte lernt man durch Anwenden.",
+            "en": "The values are learned by doing."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Durch eine Prüfung vor dem ersten Sprint",
+          "en": "By passing a test before the first Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Die Begriffe zu kennen ist nicht dasselbe, wie sie zu leben.",
+            "en": "Knowing the words is not the same as living them."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Durch das Unterschreiben einer Wertevereinbarung",
+          "en": "By signing a values agreement",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Unterschrift allein ändert kein Verhalten.",
+            "en": "A signature alone does not change behavior."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Durch das Beobachten von Führungskräften",
+          "en": "By watching how managers behave",
+          "correct": false,
+          "explanation": {
+            "de": "Vorbilder können helfen, der Guide meint aber die eigene Arbeit des Teams.",
+            "en": "Role models can help, but the guide refers to the team's own work."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-11",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Team sieht seine Probleme deutlich, aber niemand traut sich zu handeln. Es fehlt an Mut. Welche Säule leidet am direktesten?",
+        "en": "A team sees its problems clearly, but nobody dares to act on them. Courage is missing. Which pillar suffers most directly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": false,
+          "explanation": {
+            "de": "Die Probleme sind sichtbar, also ist Transparenz vorhanden.",
+            "en": "The problems are visible, so transparency exists."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Überprüfung",
+          "en": "Inspection",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team hat die Probleme bereits erkannt.",
+            "en": "The team has already recognized the problems."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Commitment",
+          "en": "Commitment",
+          "correct": false,
+          "explanation": {
+            "de": "Commitment ist ein Wert, keine Säule.",
+            "en": "Commitment is a value, not a pillar."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Anpassung",
+          "en": "Adaptation",
+          "correct": true,
+          "explanation": {
+            "de": "Ohne Handeln nach der Überprüfung gibt es keine Anpassung.",
+            "en": "Without action after inspection, there is no adaptation."
+          }
+        }
+      ],
+      "source_section": "Adaptation"
+    },
+    {
+      "id": "T5-12",
+      "type": "single_choice",
+      "question": {
+        "de": "In einem Team spricht niemand Probleme an, weil Offenheit fehlt. Welche Säule wird zuerst beschädigt?",
+        "en": "Nobody in a team shares problems because openness is missing. Which pillar is damaged first?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Anpassung",
+          "en": "Adaptation",
+          "correct": false,
+          "explanation": {
+            "de": "Die Anpassung leidet erst später als Folge davon.",
+            "en": "Adaptation suffers later, as a consequence."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": true,
+          "explanation": {
+            "de": "Was niemand anspricht, bleibt unsichtbar.",
+            "en": "What nobody talks about stays invisible."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Fokus",
+          "en": "Focus",
+          "correct": false,
+          "explanation": {
+            "de": "Fokus ist ein Wert, keine Säule.",
+            "en": "Focus is a value, not a pillar."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Vorhersagbarkeit",
+          "en": "Predictability",
+          "correct": false,
+          "explanation": {
+            "de": "Vorhersagbarkeit ist keine Säule.",
+            "en": "Predictability is not a pillar."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "T5-13",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Ein Developer sagt im Daily Scrum, dass das Sprint Goal in Gefahr ist, obwohl das die anderen enttäuschen wird. Welche zwei Werte zeigt er am deutlichsten?",
+        "en": "At the Daily Scrum, a Developer says that the Sprint Goal is at risk, although this will disappoint the team. Which two values does the Developer show most clearly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": true,
+          "explanation": {
+            "de": "Der Developer ist offen in Bezug auf eine Herausforderung der Arbeit.",
+            "en": "The Developer is open about a challenge in the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Vertrauen",
+          "en": "Trust",
+          "correct": false,
+          "explanation": {
+            "de": "Daraus kann Vertrauen wachsen, es ist aber kein Scrum-Wert.",
+            "en": "Trust can grow from this, but it is not a Scrum value."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Mut",
+          "en": "Courage",
+          "correct": true,
+          "explanation": {
+            "de": "Eine schlechte Nachricht zu überbringen braucht Mut.",
+            "en": "Sharing bad news takes courage."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz ist eine Säule, kein Wert.",
+            "en": "Transparency is a pillar, not a value."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-14",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Die Scrum-Werte sind nur innerhalb des Scrum Teams wichtig. Das Management muss sie nicht leben.",
+        "en": "True or false: The Scrum values only matter inside the Scrum Team. Management does not need to live them."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Guide spricht vom Scrum Team und den Menschen, mit denen es arbeitet. Dazu gehören Management und Stakeholder.",
+            "en": "The guide speaks of the Scrum Team and the people they work with. That includes management and stakeholders."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Guide spricht vom Scrum Team und den Menschen, mit denen es arbeitet. Dazu gehören Management und Stakeholder.",
+            "en": "The guide speaks of the Scrum Team and the people they work with. That includes management and stakeholders."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-15",
+      "type": "single_choice",
+      "question": {
+        "de": "Einfachheit und Feedback klingen wie Scrum-Werte. Woher stammen sie tatsächlich?",
+        "en": "Simplicity and feedback sound like Scrum values. Where do they actually come from?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Aus dem Scrum Guide 2017",
+          "en": "From the Scrum Guide 2017",
+          "correct": false,
+          "explanation": {
+            "de": "Die Ausgabe von 2017 nennt dieselben fünf Werte wie die von 2020.",
+            "en": "The 2017 edition lists the same five values as the 2020 edition."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Aus den drei Säulen der Empirie",
+          "en": "From the three pillars of empiricism",
+          "correct": false,
+          "explanation": {
+            "de": "Die Säulen sind Transparenz, Überprüfung und Anpassung.",
+            "en": "The pillars are transparency, inspection and adaptation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Aus Extreme Programming",
+          "en": "From Extreme Programming",
+          "correct": true,
+          "explanation": {
+            "de": "Extreme Programming führt beide unter seinen eigenen Werten auf.",
+            "en": "Extreme Programming lists both among its own values."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Aus der Definition of Done",
+          "en": "From the Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Die Definition of Done beschreibt die geforderte Qualität des Increments.",
+            "en": "The Definition of Done describes the quality required of the Increment."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-16",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Scrum Team steht vor einer Situation, die die Scrum-Regeln nicht abdecken. Was hilft bei der Entscheidung am meisten?",
+        "en": "A Scrum Team faces a situation that the rules of Scrum do not cover. What helps most with the decision?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Zu fragen, welche Option die Scrum-Werte stärkt",
+          "en": "Asking which option strengthens the Scrum values",
+          "correct": true,
+          "explanation": {
+            "de": "Die Werte leiten Entscheidungen dort, wo Regeln schweigen.",
+            "en": "The values guide decisions where rules are silent."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Zu warten, bis eine neue Regel veröffentlicht wird",
+          "en": "Waiting until a new rule is published",
+          "correct": false,
+          "explanation": {
+            "de": "Das Rahmenwerk ist absichtlich unvollständig, daher müssen Teams selbst entscheiden.",
+            "en": "The framework is purposefully incomplete, so teams have to decide themselves."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Dem Scrum Master jede Entscheidung zu überlassen",
+          "en": "Leaving every decision to the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team ist selbstmanagend und trägt diese Verantwortung gemeinsam.",
+            "en": "The team is self-managing and shares this responsibility."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Immer die billigste Option zu wählen",
+          "en": "Always choosing the cheapest option",
+          "correct": false,
+          "explanation": {
+            "de": "Kosten allein sagen nichts über Wert oder Verhalten aus.",
+            "en": "Cost alone says nothing about value or behavior."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    }
+  ]
+}

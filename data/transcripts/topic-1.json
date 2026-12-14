@@ -1,0 +1,542 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    4.73,
+    "Imagine your team has to build something nobody has built before."
+   ],
+   [
+    4.73,
+    8.65,
+    "A Digital Car Key: you open your car with your phone."
+   ],
+   [
+    8.65,
+    11.85,
+    "Nobody knows the full answer at the start."
+   ],
+   [
+    11.85,
+    14.51,
+    "This is exactly where Scrum helps."
+   ]
+  ],
+  [
+   [
+    14.86,
+    27.23,
+    "The Scrum Guide defines Scrum like this: Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems."
+   ],
+   [
+    27.23,
+    29.9,
+    "Learn this sentence word for word."
+   ],
+   [
+    29.9,
+    34.35,
+    "Lightweight means very few rules, not a thick process manual."
+   ],
+   [
+    34.35,
+    36.48,
+    "A framework is a skeleton."
+   ],
+   [
+    36.48,
+    39.34,
+    "You add your own practices inside it."
+   ],
+   [
+    39.34,
+    47.06,
+    "Complex problems are problems where requirements and technology change, so you cannot plan everything upfront."
+   ],
+   [
+    47.06,
+    50.06,
+    "Adaptive solutions change as you learn."
+   ],
+   [
+    50.06,
+    54.85,
+    "And generate value means value for customers, not just being busy."
+   ]
+  ],
+  [
+   [
+    55.2,
+    56.81,
+    "How does it work?"
+   ],
+   [
+    56.81,
+    61.66,
+    "A Scrum Master fosters an environment where four things happen."
+   ],
+   [
+    61.66,
+    67.99,
+    "First, a Product Owner orders the work for a complex problem into a Product Backlog."
+   ],
+   [
+    67.99,
+    75.23,
+    "Second, the Scrum Team turns a selection of that work into an Increment of value during a Sprint."
+   ],
+   [
+    75.23,
+    82.25,
+    "Third, the Scrum Team and its stakeholders inspect the results and adjust for the next Sprint."
+   ],
+   [
+    82.25,
+    83.73,
+    "Fourth, repeat."
+   ]
+  ],
+  [
+   [
+    84.08,
+    85.85,
+    "Back to our car key."
+   ],
+   [
+    85.85,
+    95.98,
+    "Lena, the Product Owner, keeps an ordered list: unlock via Bluetooth, share the key with family, lock automatically when the driver walks away."
+   ],
+   [
+    95.98,
+    99.18,
+    "That ordered list is the Product Backlog."
+   ],
+   [
+    99.18,
+    105.1,
+    "In a two-week Sprint, the team builds unlock via Bluetooth until it really works."
+   ],
+   [
+    105.1,
+    107.95,
+    "That working piece is the Increment."
+   ],
+   [
+    107.95,
+    114.42,
+    "At the review, a test customer says: unlocking is too slow when my phone is in my pocket."
+   ],
+   [
+    114.42,
+    117.75,
+    "The team adjusts the backlog and continues."
+   ],
+   [
+    117.75,
+    120.74,
+    "Nobody wrote a 200-page specification."
+   ],
+   [
+    120.74,
+    122.85,
+    "They learned by building."
+   ]
+  ],
+  [
+   [
+    123.2,
+    125.85,
+    "Do you need Scrum for everything?"
+   ],
+   [
+    125.85,
+    126.46,
+    "No."
+   ],
+   [
+    126.46,
+    131.01,
+    "Producing the 500th identical brake disc is predictable work."
+   ],
+   [
+    131.01,
+    134.54,
+    "The steps are known, so a detailed plan works."
+   ],
+   [
+    134.54,
+    139.57,
+    "A new feature that customers have never used before is complex work."
+   ],
+   [
+    139.57,
+    141.54,
+    "Scrum is made for that."
+   ]
+  ],
+  [
+   [
+    141.89,
+    144.64,
+    "Scrum is purposefully incomplete."
+   ],
+   [
+    144.64,
+    149.37,
+    "It defines only the parts required to implement Scrum theory."
+   ],
+   [
+    149.37,
+    154.09,
+    "It tells you what must happen, not how to do your daily work."
+   ],
+   [
+    154.09,
+    161.99,
+    "User Stories, Story Points, burndown charts and Kanban boards are allowed, but they are not part of Scrum."
+   ],
+   [
+    161.99,
+    165.66,
+    "Exam trap: story points are required in Scrum?"
+   ],
+   [
+    165.66,
+    166.5,
+    "False."
+   ]
+  ],
+  [
+   [
+    166.85,
+    170.73,
+    "But the parts Scrum does define are not optional."
+   ],
+   [
+    170.73,
+    172.49,
+    "Scrum is immutable."
+   ],
+   [
+    172.49,
+    178.13,
+    "Implementing only parts of Scrum is possible, but the result is not Scrum."
+   ],
+   [
+    178.13,
+    180.95,
+    "Scrum exists only in its entirety."
+   ],
+   [
+    180.95,
+    187.23,
+    "A company that says: we do Scrum, but we skip the Retrospective, is doing ScrumBut."
+   ],
+   [
+    187.23,
+    195.13,
+    "And the skipped Retrospective was exactly where they would have found out why they keep missing deadlines."
+   ]
+  ],
+  [
+   [
+    195.48,
+    197.87,
+    "One more word: Developers."
+   ],
+   [
+    197.87,
+    205.67,
+    "In Scrum, everyone who does the work is a Developer: programmers, testers, designers and analysts."
+   ],
+   [
+    205.67,
+    208.59,
+    "There is no separate tester role."
+   ]
+  ],
+  [
+   [
+    208.94,
+    217.66,
+    "Remember: lightweight framework, complex problems, purposefully incomplete, and Scrum exists only in its entirety."
+   ],
+   [
+    217.66,
+    220.27,
+    "Next: the theory behind Scrum."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    5.15,
+    "Stell dir vor, dein Team muss etwas bauen, das noch niemand zuvor gebaut hat."
+   ],
+   [
+    5.15,
+    9.3,
+    "Einen Digital Car Key: Du öffnest dein Auto mit deinem Handy."
+   ],
+   [
+    9.3,
+    12.71,
+    "Niemand kennt am Anfang die vollständige Antwort."
+   ],
+   [
+    12.71,
+    14.51,
+    "Genau hier hilft Scrum."
+   ]
+  ],
+  [
+   [
+    14.86,
+    26.59,
+    "Der Scrum Guide definiert Scrum so: Scrum ist ein leichtgewichtiges Rahmenwerk, welches Menschen, Teams und Organisationen hilft, Wert durch adaptive Lösungen für komplexe Probleme zu generieren."
+   ],
+   [
+    26.59,
+    28.81,
+    "Lerne diesen Satz Wort für Wort."
+   ],
+   [
+    28.81,
+    33.48,
+    "Leichtgewichtig bedeutet: sehr wenige Regeln, kein dickes Prozesshandbuch."
+   ],
+   [
+    33.48,
+    35.64,
+    "Ein Rahmenwerk ist ein Skelett."
+   ],
+   [
+    35.64,
+    38.62,
+    "Du fügst deine eigenen Praktiken darin hinzu."
+   ],
+   [
+    38.62,
+    46.67,
+    "Komplexe Probleme sind Probleme, bei denen sich Anforderungen und Technologie ändern, sodass du nicht alles im Voraus planen kannst."
+   ],
+   [
+    46.67,
+    50.06,
+    "Adaptive Lösungen verändern sich, während du lernst."
+   ],
+   [
+    50.06,
+    54.85,
+    "Und Wert generieren bedeutet Wert für Kunden, nicht nur beschäftigt zu sein."
+   ]
+  ],
+  [
+   [
+    55.2,
+    56.84,
+    "Wie funktioniert das?"
+   ],
+   [
+    56.84,
+    61.16,
+    "Ein Scrum Master fördert ein Umfeld, in dem vier Dinge geschehen."
+   ],
+   [
+    61.16,
+    67.61,
+    "Erstens: Ein Product Owner sortiert die Arbeit für ein komplexes Problem in ein Product Backlog ein."
+   ],
+   [
+    67.61,
+    74.67,
+    "Zweitens: Das Scrum Team macht aus einer Auswahl dieser Arbeit während eines Sprints ein wertvolles Increment."
+   ],
+   [
+    74.67,
+    82.03,
+    "Drittens: Das Scrum Team und seine Stakeholder überprüfen die Ergebnisse und passen sie für den nächsten Sprint an."
+   ],
+   [
+    82.03,
+    83.73,
+    "Viertens: wiederholen."
+   ]
+  ],
+  [
+   [
+    84.08,
+    86.27,
+    "Zurück zu unserem Autoschlüssel."
+   ],
+   [
+    86.27,
+    95.87,
+    "Lena, Product Owner, führt eine geordnete Liste: per Bluetooth entsperren, den Schlüssel mit der Familie teilen, automatisch verriegeln, wenn der Fahrer weggeht."
+   ],
+   [
+    95.87,
+    98.86,
+    "Diese geordnete Liste ist das Product Backlog."
+   ],
+   [
+    98.86,
+    105.08,
+    "In einem zweiwöchigen Sprint baut das Team das Entsperren per Bluetooth, bis es wirklich funktioniert."
+   ],
+   [
+    105.08,
+    108.12,
+    "Dieses funktionierende Stück ist das Increment."
+   ],
+   [
+    108.12,
+    114.22,
+    "Beim Review sagt ein Testkunde: Das Entsperren ist zu langsam, wenn mein Handy in meiner Tasche ist."
+   ],
+   [
+    114.22,
+    117.27,
+    "Das Team passt das Backlog an und macht weiter."
+   ],
+   [
+    117.27,
+    120.78,
+    "Niemand hat eine 200-seitige Spezifikation geschrieben."
+   ],
+   [
+    120.78,
+    122.85,
+    "Sie haben durch Bauen gelernt."
+   ]
+  ],
+  [
+   [
+    123.2,
+    125.15,
+    "Brauchst du Scrum für alles?"
+   ],
+   [
+    125.15,
+    125.78,
+    "Nein."
+   ],
+   [
+    125.78,
+    130.94,
+    "Die fünfhundertste identische Bremsscheibe zu produzieren, ist vorhersehbare Arbeit."
+   ],
+   [
+    130.94,
+    135.18,
+    "Die Schritte sind bekannt, also funktioniert ein detaillierter Plan."
+   ],
+   [
+    135.18,
+    139.82,
+    "Eine neue Funktion, die Kunden noch nie benutzt haben, ist komplexe Arbeit."
+   ],
+   [
+    139.82,
+    141.54,
+    "Dafür ist Scrum gemacht."
+   ]
+  ],
+  [
+   [
+    141.89,
+    144.42,
+    "Scrum ist absichtlich unvollständig."
+   ],
+   [
+    144.42,
+    149.73,
+    "Es definiert nur die Teile, die zur Umsetzung der Scrum-Theorie erforderlich sind."
+   ],
+   [
+    149.73,
+    154.86,
+    "Es sagt dir, was geschehen muss, nicht, wie du deine tägliche Arbeit erledigst."
+   ],
+   [
+    154.86,
+    161.92,
+    "User Stories, Story Points, Burndown-Charts und Kanban-Boards sind erlaubt, aber sie sind nicht Teil von Scrum."
+   ],
+   [
+    161.92,
+    165.72,
+    "Prüfungsfalle: Story Points sind in Scrum vorgeschrieben?"
+   ],
+   [
+    165.72,
+    166.5,
+    "Falsch."
+   ]
+  ],
+  [
+   [
+    166.85,
+    170.56,
+    "Aber die Teile, die Scrum definiert, sind nicht optional."
+   ],
+   [
+    170.56,
+    172.38,
+    "Scrum ist unveränderlich."
+   ],
+   [
+    172.38,
+    177.32,
+    "Nur Teile von Scrum umzusetzen ist möglich, aber das Ergebnis ist nicht Scrum."
+   ],
+   [
+    177.32,
+    180.08,
+    "Scrum existiert nur in seiner Gesamtheit."
+   ],
+   [
+    180.08,
+    186.66,
+    "Ein Unternehmen, das sagt: Wir machen Scrum, aber wir lassen die Sprint Retrospective weg, macht ScrumBut."
+   ],
+   [
+    186.66,
+    195.13,
+    "Und die ausgelassene Sprint Retrospective war genau der Ort, an dem sie herausgefunden hätten, warum sie immer wieder Deadlines verpassen."
+   ]
+  ],
+  [
+   [
+    195.48,
+    197.65,
+    "Noch ein Wort: Developers."
+   ],
+   [
+    197.65,
+    205.74,
+    "In Scrum sind alle, die die Arbeit machen, Developers: alle, die programmieren, testen, designen und analysieren."
+   ],
+   [
+    205.74,
+    208.59,
+    "Es gibt keine separate Tester-Rolle."
+   ]
+  ],
+  [
+   [
+    208.94,
+    217.48,
+    "Merke dir: leichtgewichtiges Rahmenwerk, komplexe Probleme, absichtlich unvollständig, und Scrum existiert nur in seiner Gesamtheit."
+   ],
+   [
+    217.48,
+    220.27,
+    "Als Nächstes: die Theorie hinter Scrum."
+   ]
+  ]
+ ]
+}

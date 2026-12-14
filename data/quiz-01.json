@@ -1,0 +1,269 @@
+{
+  "quiz_id": "SDT-01",
+  "topic": "Scrum Definition & Theory",
+  "topic_de": "Scrum-Definition und Theorie",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "en",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "SDT-001",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Unternehmen möchte ein komplexes Problem lösen, dessen Anforderungen und Lösungswege noch nicht vollständig bekannt sind. Warum eignet sich Scrum dafür?",
+        "en": "An organization wants to solve a complex problem whose requirements and possible solutions are not yet fully understood. Why is Scrum suitable?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Scrum legt sämtliche Arbeitsschritte im Voraus fest.",
+          "en": "Scrum defines every work step in advance.",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum schreibt keinen detaillierten Arbeitsablauf vor.",
+            "en": "Scrum does not prescribe a detailed workflow."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Scrum ermöglicht Wertschöpfung durch anpassungsfähige Lösungen.",
+          "en": "Scrum enables value creation through adaptive solutions.",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum unterstützt die Wertschöpfung durch anpassungsfähige Lösungen für komplexe Probleme.",
+            "en": "Scrum supports value creation through adaptive solutions to complex problems."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Scrum beseitigt die Unsicherheit komplexer Probleme vollständig.",
+          "en": "Scrum completely eliminates uncertainty in complex problems.",
+          "correct": false,
+          "explanation": {
+            "de": "Unsicherheit bleibt bestehen. Scrum unterstützt den Umgang damit.",
+            "en": "Uncertainty remains. Scrum helps manage it."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Scrum schreibt für jedes Problem eine bestimmte Lösungsmethode vor.",
+          "en": "Scrum prescribes a specific solution method for every problem.",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum ist ein leichtgewichtiges Rahmenwerk, das unterschiedliche Methoden und Techniken zulässt.",
+            "en": "Scrum is a lightweight framework that accommodates different methods and techniques."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "SDT-002",
+      "type": "single_choice",
+      "question": {
+        "de": "Auf welchen beiden Grundlagen basiert Scrum?",
+        "en": "Which two foundations underpin Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Empirie und umfassende Vorausplanung",
+          "en": "Empiricism and comprehensive upfront planning",
+          "correct": false,
+          "explanation": {
+            "de": "Umfassende Vorausplanung ist keine theoretische Grundlage von Scrum.",
+            "en": "Comprehensive upfront planning is not a theoretical foundation of Scrum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Lean Thinking und hierarchische Steuerung",
+          "en": "Lean thinking and hierarchical control",
+          "correct": false,
+          "explanation": {
+            "de": "Hierarchische Steuerung gehört nicht zu den theoretischen Grundlagen von Scrum.",
+            "en": "Hierarchical control is not a theoretical foundation of Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Empirie und Lean Thinking",
+          "en": "Empiricism and lean thinking",
+          "correct": true,
+          "explanation": {
+            "de": "Empirie bedeutet, Wissen aus Erfahrung zu gewinnen und Entscheidungen auf Grundlage von Beobachtungen zu treffen. Lean Thinking reduziert Verschwendung und konzentriert sich auf das Wesentliche.",
+            "en": "Empiricism means gaining knowledge from experience and making decisions based on observations. Lean thinking reduces waste and focuses on essentials."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Risikovermeidung und Prozessstandardisierung",
+          "en": "Risk avoidance and process standardization",
+          "correct": false,
+          "explanation": {
+            "de": "Risikovermeidung und Prozessstandardisierung sind nicht die im Scrum Guide genannten theoretischen Grundlagen.",
+            "en": "Risk avoidance and process standardization are not the theoretical foundations stated in the Scrum Guide."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "SDT-003",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Scrum Team entwickelt sein Produkt schrittweise und nutzt die gewonnenen Erkenntnisse für die weitere Entwicklung. Welchem Zweck dient dieser iterative und inkrementelle Ansatz?",
+        "en": "A Scrum Team develops its product progressively and uses what it learns to guide further development. What is the purpose of this iterative and incremental approach?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Vorhersagbarkeit verbessern und Risiken kontrollieren.",
+          "en": "To improve predictability and control risk.",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum verwendet einen iterativen und inkrementellen Ansatz, um die Vorhersagbarkeit zu verbessern und Risiken zu kontrollieren.",
+            "en": "Scrum uses an iterative and incremental approach to improve predictability and control risk."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Änderungen während der Produktentwicklung verhindern.",
+          "en": "To prevent changes during product development.",
+          "correct": false,
+          "explanation": {
+            "de": "Anpassungen aufgrund neuer Erkenntnisse sind ausdrücklich vorgesehen.",
+            "en": "Adaptation based on new insights is explicitly supported."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die vollständige Fertigstellung des Produkts im ersten Sprint sicherstellen.",
+          "en": "To ensure the entire product is completed in the first Sprint.",
+          "correct": false,
+          "explanation": {
+            "de": "Das Produkt kann über mehrere Sprints hinweg weiterentwickelt werden.",
+            "en": "The product can evolve over multiple Sprints."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Notwendigkeit regelmäßiger Überprüfungen beseitigen.",
+          "en": "To eliminate the need for regular inspection.",
+          "correct": false,
+          "explanation": {
+            "de": "Regelmäßige Überprüfungen sind ein wesentlicher Bestandteil von Scrum.",
+            "en": "Regular inspection is an essential part of Scrum."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "SDT-004",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Scrum Team überprüft seinen Fortschritt. Die verfügbaren Informationen über den tatsächlichen Arbeitsstand sind jedoch unvollständig. Welche empirische Säule ist unmittelbar betroffen?",
+        "en": "A Scrum Team inspects its progress. However, the available information about the actual state of the work is incomplete. Which empirical pillar is most directly affected?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Adaptation – Anpassung",
+          "en": "Adaptation",
+          "correct": false,
+          "explanation": {
+            "de": "Anpassungen können dadurch beeinträchtigt werden, das unmittelbare Problem ist jedoch die fehlende Transparenz.",
+            "en": "Adaptation may be affected, but the immediate problem is insufficient transparency."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Inspection – Überprüfung",
+          "en": "Inspection",
+          "correct": false,
+          "explanation": {
+            "de": "Die Überprüfung findet statt, basiert jedoch auf unzureichend transparenten Informationen.",
+            "en": "Inspection takes place but relies on insufficiently transparent information."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Keine, solange eine Überprüfung stattfindet.",
+          "en": "None, as long as inspection takes place.",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Überprüfung ohne ausreichende Transparenz kann zu irreführenden Erkenntnissen führen.",
+            "en": "Inspection without sufficient transparency can produce misleading conclusions."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Transparency – Transparenz",
+          "en": "Transparency",
+          "correct": true,
+          "explanation": {
+            "de": "Der tatsächliche Arbeitsstand muss sichtbar sein. Transparenz ermöglicht eine zuverlässige Überprüfung.",
+            "en": "The actual state of the work must be visible. Transparency enables reliable inspection."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "SDT-005",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Scrum Team stellt bei einer Überprüfung fest, dass das entstehende Produkt nicht akzeptabel ist. Wann sollte eine notwendige Anpassung erfolgen?",
+        "en": "During inspection, a Scrum Team discovers that the emerging product is unacceptable. When should the necessary adaptation take place?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Erst zu Beginn des nächsten Sprints.",
+          "en": "Only at the beginning of the next Sprint.",
+          "correct": false,
+          "explanation": {
+            "de": "Das Warten auf den nächsten Sprint kann die Abweichung vergrößern.",
+            "en": "Waiting until the next Sprint may increase the deviation."
+          }
+        },
+        {
+          "id": "B",
+          "de": "So früh wie möglich.",
+          "en": "As soon as possible.",
+          "correct": true,
+          "explanation": {
+            "de": "Eine Anpassung soll so früh wie möglich erfolgen, um weitere Abweichungen zu minimieren.",
+            "en": "Adaptation should take place as soon as possible to minimize further deviation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ausschließlich während der Sprint Retrospective.",
+          "en": "Only during the Sprint Retrospective.",
+          "correct": false,
+          "explanation": {
+            "de": "Anpassungen sind nicht auf die Sprint Retrospective beschränkt.",
+            "en": "Adaptation is not restricted to the Sprint Retrospective."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Erst nachdem alle ursprünglich geplanten Arbeiten abgeschlossen wurden.",
+          "en": "Only after all originally planned work has been completed.",
+          "correct": false,
+          "explanation": {
+            "de": "Das Festhalten an einem ungeeigneten Plan widerspricht dem empirischen Ansatz.",
+            "en": "Continuing to follow an unsuitable plan contradicts the empirical approach."
+          }
+        }
+      ],
+      "source_section": "Adaptation"
+    }
+  ]
+}

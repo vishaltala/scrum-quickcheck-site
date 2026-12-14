@@ -1,0 +1,719 @@
+{
+  "quiz_id": "TOPIC-1",
+  "topic": "What is Scrum?",
+  "topic_de": "Was ist Scrum?",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T1-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Welche Formulierung vervollständigt die Definition des Scrum Guides? „Scrum ist ein leichtgewichtiges Rahmenwerk, das Menschen, Teams und Organisationen hilft, … zu generieren.“",
+        "en": "Which phrase completes the Scrum Guide's definition? \"Scrum is a lightweight framework that helps people, teams and organizations generate …\""
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Wert durch adaptive Lösungen für komplexe Probleme",
+          "en": "value through adaptive solutions for complex problems",
+          "correct": true,
+          "explanation": {
+            "de": "Das entspricht der Formulierung des Scrum Guides 2020.",
+            "en": "This is the wording of the Scrum Guide 2020."
+          }
+        },
+        {
+          "id": "B",
+          "de": "mehr Output durch schnellere Lieferung fester Anforderungen",
+          "en": "more output through faster delivery of fixed requirements",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum zielt auf Wert statt auf Output und setzt keine festen Anforderungen voraus.",
+            "en": "Scrum aims at value, not at output, and it does not assume fixed requirements."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sicherheit durch detaillierte Pläne für komplizierte Projekte",
+          "en": "certainty through detailed plans for complicated projects",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum akzeptiert Unsicherheit und arbeitet empirisch, statt auf detaillierte Vorabpläne zu setzen.",
+            "en": "Scrum accepts uncertainty and works empirically instead of relying on detailed upfront plans."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Effizienz durch standardisierte Prozesse für wiederkehrende Arbeit",
+          "en": "efficiency through standardized processes for repetitive work",
+          "correct": false,
+          "explanation": {
+            "de": "Wiederkehrende Arbeit ist vorhersehbar. Scrum ist für komplexe Probleme gedacht.",
+            "en": "Repetitive work is predictable. Scrum is made for complex problems."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Scrum ist eine Methodik, die einem Team detaillierte Anweisungen für die tägliche Arbeit gibt.",
+        "en": "True or false: Scrum is a methodology that gives a team detailed instructions for its daily work."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum ist ein Rahmenwerk. Seine Regeln leiten Beziehungen und Interaktionen, statt detaillierte Anweisungen zu geben.",
+            "en": "Scrum is a framework. Its rules guide relationships and interactions instead of providing detailed instructions."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum ist ein Rahmenwerk. Seine Regeln leiten Beziehungen und Interaktionen, statt detaillierte Anweisungen zu geben.",
+            "en": "Scrum is a framework. Its rules guide relationships and interactions instead of providing detailed instructions."
+          }
+        }
+      ],
+      "source_section": "Purpose of the Scrum Guide"
+    },
+    {
+      "id": "T1-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Was bedeutet es, dass das Scrum-Rahmenwerk „absichtlich unvollständig“ ist?",
+        "en": "What does it mean that the Scrum framework is \"purposefully incomplete\"?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Teams dürfen Events weglassen, die sie nicht nützlich finden.",
+          "en": "Teams may leave out events that they do not find useful.",
+          "correct": false,
+          "explanation": {
+            "de": "Elemente wegzulassen ist möglich, aber das Ergebnis ist nicht Scrum.",
+            "en": "Leaving out elements is possible, but the result is not Scrum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es definiert nur die Teile, die zur Umsetzung der Scrum-Theorie nötig sind.",
+          "en": "It only defines the parts required to implement Scrum theory.",
+          "correct": true,
+          "explanation": {
+            "de": "Alles Weitere bleibt der kollektiven Intelligenz der Menschen überlassen, die Scrum anwenden.",
+            "en": "Everything else is left to the collective intelligence of the people using Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die fehlenden Teile werden in der nächsten Ausgabe des Guides ergänzt.",
+          "en": "The missing parts will be added in the next edition of the guide.",
+          "correct": false,
+          "explanation": {
+            "de": "Die Lücken sind beabsichtigt und keine Liste noch zu schreibender Inhalte.",
+            "en": "The gaps are intentional. They are not a list of things still to be written."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Scrum Master muss die fehlenden Regeln für die Organisation schreiben.",
+          "en": "The Scrum Master has to write the missing rules for the organization.",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master ergänzt das Rahmenwerk nicht um weitere Pflichtregeln.",
+            "en": "The Scrum Master does not complete the framework with additional mandatory rules."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei der folgenden Elemente sind NICHT im Scrum Guide definiert?",
+        "en": "Which two of the following are NOT defined in the Scrum Guide?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "User Stories",
+          "en": "User Stories",
+          "correct": true,
+          "explanation": {
+            "de": "User Stories sind eine beliebte optionale Praxis. Der Guide definiert sie nicht.",
+            "en": "User Stories are a popular optional practice. The guide does not define them."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Story Points",
+          "en": "Story Points",
+          "correct": true,
+          "explanation": {
+            "de": "Story Points sind eine optionale Schätztechnik und kein Teil von Scrum.",
+            "en": "Story Points are an optional estimation technique and not part of Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Product Backlog",
+          "en": "Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Backlog ist eines der drei Scrum-Artefakte.",
+            "en": "The Product Backlog is one of the three Scrum artifacts."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Definition of Done",
+          "en": "Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Die Definition of Done ist das Commitment zum Increment.",
+            "en": "The Definition of Done is the commitment for the Increment."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-05",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Ein Team, das alle Teile von Scrum außer der Sprint Retrospective anwendet, macht weiterhin Scrum.",
+        "en": "True or false: A team that uses every part of Scrum except the Sprint Retrospective is still doing Scrum."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum existiert nur in seiner Gesamtheit. Nur Teile davon umzusetzen ist möglich, aber das Ergebnis ist nicht Scrum.",
+            "en": "Scrum exists only in its entirety. Implementing only parts of it is possible, but the result is not Scrum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum existiert nur in seiner Gesamtheit. Nur Teile davon umzusetzen ist möglich, aber das Ergebnis ist nicht Scrum.",
+            "en": "Scrum exists only in its entirety. Implementing only parts of it is possible, but the result is not Scrum."
+          }
+        }
+      ],
+      "source_section": "End Note"
+    },
+    {
+      "id": "T1-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer fördert laut der Scrum-Definition das Umfeld, in dem Scrum funktionieren kann?",
+        "en": "According to the definition of Scrum, who fosters the environment in which Scrum can work?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Projektleitung",
+          "en": "The project manager",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum definiert keine Projektleitung.",
+            "en": "Scrum does not define a project manager."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ordnet die Arbeit für ein komplexes Problem in einem Product Backlog.",
+            "en": "The Product Owner orders the work for a complex problem into a Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": true,
+          "explanation": {
+            "de": "Laut Guide braucht Scrum einen Scrum Master, der dieses Umfeld fördert.",
+            "en": "The guide describes Scrum as requiring a Scrum Master to foster this environment."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der erfahrenste Developer",
+          "en": "The most senior Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Innerhalb eines Scrum Teams gibt es keine Hierarchien oder Teilteams.",
+            "en": "There are no seniority levels or sub-teams within a Scrum Team."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer ordnet die Arbeit für ein komplexes Problem in einem Product Backlog?",
+        "en": "Who orders the work for a complex problem into a Product Backlog?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Das Ordnen der Product-Backlog-Einträge gehört zur Verantwortlichkeit des Product Owners.",
+            "en": "Ordering Product Backlog items is part of the Product Owner's accountability."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Stakeholder",
+          "en": "The stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder geben Input, aber der Product Owner entscheidet über die Reihenfolge.",
+            "en": "Stakeholders give input, but the Product Owner decides on the order."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master hilft bei Techniken, verantwortet aber nicht die Reihenfolge.",
+            "en": "The Scrum Master helps with techniques but does not own the order."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein Lenkungsausschuss",
+          "en": "A steering committee",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ist eine Person, kein Komitee.",
+            "en": "The Product Owner is one person, not a committee."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Für welche Art von Arbeit eignet sich Scrum am besten?",
+        "en": "For which kind of work is Scrum the best fit?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die 500. identische Bremsscheibe produzieren",
+          "en": "Producing the 500th identical brake disc",
+          "correct": false,
+          "explanation": {
+            "de": "Die Schritte sind bekannt, daher funktioniert hier ein detaillierter Plan gut.",
+            "en": "The steps are known, so a detailed plan works well here."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Einmal im Jahr eine feste rechtliche Checkliste abarbeiten",
+          "en": "Following a fixed legal checklist once a year",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist vorhersehbare Arbeit mit bekannter Lösung.",
+            "en": "This is predictable work with a known solution."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eine bestehende Installation an einen anderen Standort kopieren",
+          "en": "Copying an existing installation to another site",
+          "correct": false,
+          "explanation": {
+            "de": "Es gibt wenig zu entdecken, weil die Lösung schon bekannt ist.",
+            "en": "Little has to be discovered because the solution is already known."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine Funktion bauen, die Kunden noch nie benutzt haben",
+          "en": "Building a feature that customers have never used before",
+          "correct": true,
+          "explanation": {
+            "de": "Anforderungen und Lösungen entstehen erst bei der Arbeit. Das macht es zu einem komplexen Problem.",
+            "en": "Requirements and solutions emerge while working, which makes this a complex problem."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-09",
+      "type": "single_choice",
+      "question": {
+        "de": "In einem Scrum Team testet eine Person hauptsächlich das Produkt. Wie heißt diese Person in Scrum?",
+        "en": "A Scrum Team includes a person who mainly tests the product. What is this person called in Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Testmanager",
+          "en": "Test Manager",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum kennt keine separate Testrolle.",
+            "en": "Scrum does not know a separate testing role."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Developer",
+          "en": "Developer",
+          "correct": true,
+          "explanation": {
+            "de": "Alle im Scrum Team, die einen Aspekt eines nutzbaren Increments schaffen, sind Developers.",
+            "en": "Everyone in the Scrum Team who creates any aspect of a usable Increment is a Developer."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Qualitäts-Stakeholder",
+          "en": "Quality stakeholder",
+          "correct": false,
+          "explanation": {
+            "de": "Wer im Team am Increment arbeitet, ist kein Stakeholder.",
+            "en": "Someone who works on the Increment inside the team is not a stakeholder."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Stellvertretender Scrum Master",
+          "en": "Assistant Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Rolle gibt es in Scrum nicht.",
+            "en": "This role does not exist in Scrum."
+          }
+        }
+      ],
+      "source_section": "Developers"
+    },
+    {
+      "id": "T1-10",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Scrum schreibt vor, dass ein Team seine Arbeit in Story Points schätzt.",
+        "en": "True or false: Scrum requires a team to estimate its work in Story Points."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Story Points sind erlaubt, aber kein Teil von Scrum. Der Guide schreibt keine Schätztechnik vor.",
+            "en": "Story Points are allowed but not part of Scrum. The guide does not prescribe any estimation technique."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Story Points sind erlaubt, aber kein Teil von Scrum. Der Guide schreibt keine Schätztechnik vor.",
+            "en": "Story Points are allowed but not part of Scrum. The guide does not prescribe any estimation technique."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-11",
+      "type": "single_choice",
+      "question": {
+        "de": "Das Scrum-Rahmenwerk ist „unveränderlich“. Was folgt daraus?",
+        "en": "The Scrum framework is \"immutable\". What follows from this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Team darf seine Werkzeuge und Techniken nie ändern.",
+          "en": "A team must never change its tools or techniques.",
+          "correct": false,
+          "explanation": {
+            "de": "Werkzeuge und Techniken innerhalb des Rahmenwerks können sich jederzeit ändern.",
+            "en": "Tools and techniques within the framework can change at any time."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Backlog darf sich im Projekt nicht ändern.",
+          "en": "The Product Backlog must not change during a project.",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Backlog ist emergent und ändert sich mit den Erkenntnissen des Teams.",
+            "en": "The Product Backlog is emergent and changes as the team learns."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Werden nur Teile von Scrum genutzt, ist das Ergebnis nicht Scrum.",
+          "en": "If only parts of Scrum are used, the result is not Scrum.",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum existiert nur in seiner Gesamtheit.",
+            "en": "Scrum exists only in its entirety."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur zertifizierte Personen dürfen mit Scrum arbeiten.",
+          "en": "Only certified people may work with Scrum.",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide ist frei verfügbar und verlangt kein Zertifikat.",
+            "en": "The Scrum Guide is free and does not require a certificate."
+          }
+        }
+      ],
+      "source_section": "End Note"
+    },
+    {
+      "id": "T1-12",
+      "type": "single_choice",
+      "question": {
+        "de": "Was macht das Scrum Team während eines Sprints aus einer Auswahl der Arbeit?",
+        "en": "What does the Scrum Team turn a selection of the work into during a Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Eine detaillierte Spezifikation",
+          "en": "A detailed specification",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Dokument allein liefert Kunden keinen Wert.",
+            "en": "A document alone does not deliver value to customers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Einen Statusbericht für das Management",
+          "en": "A status report for management",
+          "correct": false,
+          "explanation": {
+            "de": "Ziel eines Sprints ist ein nutzbares Ergebnis, kein Bericht.",
+            "en": "The goal of a Sprint is a usable result, not a report."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Einen Plan für das nächste Release",
+          "en": "A plan for the next release",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Plan kann nützlich sein, ist aber nicht das Ergebnis, das die Definition beschreibt.",
+            "en": "A plan may be useful, but it is not the result the definition describes."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein wertvolles Increment",
+          "en": "An Increment of value",
+          "correct": true,
+          "explanation": {
+            "de": "Die ausgewählte Arbeit wird während des Sprints zu einem wertvollen Increment.",
+            "en": "The selected work becomes an Increment of value during the Sprint."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-13",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Gruppen überprüfen die Ergebnisse und passen sie für den nächsten Sprint an?",
+        "en": "Which two groups inspect the results and adjust for the next Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Scrum Team",
+          "en": "The Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Das Scrum Team ist am Überprüfen und Anpassen beteiligt.",
+            "en": "The Scrum Team takes part in inspecting and adjusting."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Eine externe Revisionsabteilung",
+          "en": "An external audit department",
+          "correct": false,
+          "explanation": {
+            "de": "Die Scrum-Definition erwähnt keine Revision.",
+            "en": "The definition of Scrum does not mention an audit."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Seine Stakeholder",
+          "en": "Its stakeholders",
+          "correct": true,
+          "explanation": {
+            "de": "Stakeholder überprüfen die Ergebnisse gemeinsam mit dem Scrum Team.",
+            "en": "Stakeholders inspect the results together with the Scrum Team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur die Linienvorgesetzten",
+          "en": "Only the line managers",
+          "correct": false,
+          "explanation": {
+            "de": "Die Überprüfung ist nicht den Vorgesetzten vorbehalten.",
+            "en": "Inspection is not reserved for managers."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-14",
+      "type": "single_choice",
+      "question": {
+        "de": "Die Developers möchten Pair Programming einführen. Was sagt Scrum dazu?",
+        "en": "Developers want to introduce pair programming. What does Scrum say about this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist verboten, weil der Guide es nicht erwähnt.",
+          "en": "It is forbidden because the guide does not mention it.",
+          "correct": false,
+          "explanation": {
+            "de": "Nicht erwähnt heißt nicht verboten.",
+            "en": "Not being mentioned does not mean it is forbidden."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist möglich, weil im Rahmenwerk verschiedene Techniken eingesetzt werden können.",
+          "en": "It is possible because various techniques can be used within the framework.",
+          "correct": true,
+          "explanation": {
+            "de": "Innerhalb von Scrum können verschiedene Prozesse, Techniken und Methoden eingesetzt werden.",
+            "en": "Various processes, techniques and methods can be employed within Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es ist für jedes Softwareteam verpflichtend.",
+          "en": "It is mandatory for every software team.",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum schreibt keine Entwicklungspraktik vor.",
+            "en": "Scrum does not prescribe any engineering practice."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es braucht die Zustimmung des Product Owners.",
+          "en": "It needs the approval of the Product Owner.",
+          "correct": false,
+          "explanation": {
+            "de": "Wie die Arbeit erledigt wird, entscheiden die Developers.",
+            "en": "How the work is done is decided by the Developers."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-15",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie verhält sich Scrum zu Praktiken, die eine Organisation bereits nutzt?",
+        "en": "How does Scrum relate to practices an organization already uses?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Alle bestehenden Praktiken müssen zuerst beendet werden.",
+          "en": "All existing practices must be stopped first.",
+          "correct": false,
+          "explanation": {
+            "de": "Bestehende Praktiken können bleiben, wenn sie nützlich sind.",
+            "en": "Existing practices can continue if they remain useful."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Bestehende Praktiken haben immer Vorrang vor Scrum.",
+          "en": "Existing practices always take priority over Scrum.",
+          "correct": false,
+          "explanation": {
+            "de": "Die Elemente von Scrum selbst sind nicht optional.",
+            "en": "The elements of Scrum itself are not optional."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Scrum umschließt sie oder macht sie überflüssig.",
+          "en": "Scrum wraps around them or makes them unnecessary.",
+          "correct": true,
+          "explanation": {
+            "de": "Laut Guide umschließt Scrum bestehende Praktiken oder macht sie überflüssig.",
+            "en": "The guide says that Scrum wraps around existing practices or renders them unnecessary."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Jede Praktik braucht die Freigabe der Scrum-Autoren.",
+          "en": "Each practice needs approval from the authors of Scrum.",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Freigabe gibt es nicht.",
+            "en": "No such approval exists."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    }
+  ]
+}

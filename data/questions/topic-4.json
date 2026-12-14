@@ -1,0 +1,790 @@
+{
+  "quiz_id": "TOPIC-4",
+  "topic": "The Five Scrum Values",
+  "topic_de": "Die fünf Scrum-Werte",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T4-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Welche Liste enthält genau die fünf Scrum-Werte?",
+        "en": "Which list contains exactly the five Scrum values?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Commitment, Fokus, Offenheit, Respekt, Vertrauen",
+          "en": "Commitment, Focus, Openness, Respect, Trust",
+          "correct": false,
+          "explanation": {
+            "de": "Vertrauen entsteht, wenn die Werte gelebt werden. Hier fehlt Mut.",
+            "en": "Trust is a result of living the values. Courage is missing here."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Transparenz, Überprüfung, Anpassung, Respekt, Mut",
+          "en": "Transparency, Inspection, Adaptation, Respect, Courage",
+          "correct": false,
+          "explanation": {
+            "de": "Die ersten drei sind die Säulen der Empirie.",
+            "en": "The first three are the pillars of empiricism."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Commitment, Fokus, Offenheit, Respekt, Mut",
+          "en": "Commitment, Focus, Openness, Respect, Courage",
+          "correct": true,
+          "explanation": {
+            "de": "Merkhilfe mit den englischen Anfangsbuchstaben: Can Fred Order Real Coffee?",
+            "en": "Memory aid: Can Fred Order Real Coffee?"
+          }
+        },
+        {
+          "id": "D",
+          "de": "Kommunikation, Fokus, Offenheit, Respekt, Mut",
+          "en": "Communication, Focus, Openness, Respect, Courage",
+          "correct": false,
+          "explanation": {
+            "de": "Kommunikation ist wichtig, aber keiner der fünf Werte.",
+            "en": "Communication is important but not one of the five values."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Wovon hängt die erfolgreiche Anwendung von Scrum laut Scrum Guide ab?",
+        "en": "What does successful use of Scrum depend on, according to the Scrum Guide?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Dass Menschen immer besser darin werden, fünf Werte zu leben",
+          "en": "People becoming more proficient in living five values",
+          "correct": true,
+          "explanation": {
+            "de": "Die Formulierung zeigt, dass es ein fortlaufender Lernprozess ist.",
+            "en": "The wording shows that this is continuous learning."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Dass jedes Teammitglied ein Zertifikat besitzt",
+          "en": "Every team member holding a certificate",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Zertifikat ist keine Voraussetzung für Scrum.",
+            "en": "A certificate is not a condition for Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Dass das richtige Softwarewerkzeug genutzt wird",
+          "en": "Using the right software tool",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum ist unabhängig von Werkzeugen.",
+            "en": "Scrum is independent of tools."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Dass der Plan unverändert bleibt",
+          "en": "Keeping the plan unchanged",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum setzt darauf, Pläne mit neuen Erkenntnissen anzupassen.",
+            "en": "Scrum relies on adapting plans as more is learned."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Wozu committet sich das Scrum Team?",
+        "en": "What does the Scrum Team commit to?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Jeden ausgewählten Eintrag fertigzustellen",
+          "en": "Finishing every item it has selected",
+          "correct": false,
+          "explanation": {
+            "de": "Das Commitment gilt Zielen, nicht einer festen Liste von Einträgen.",
+            "en": "The commitment is to goals, not to a fixed list of items."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Überstunden zu machen, wenn eine Frist naht",
+          "en": "Working overtime when a deadline is close",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum unterstützt ein nachhaltiges Tempo.",
+            "en": "Scrum supports a sustainable pace."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Den Anweisungen des Scrum Masters zu folgen",
+          "en": "Following the instructions of the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master steuert nicht die Arbeit des Teams.",
+            "en": "The Scrum Master does not direct the work of the team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Seine Ziele zu erreichen und sich gegenseitig zu unterstützen",
+          "en": "Achieving its goals and supporting each other",
+          "correct": true,
+          "explanation": {
+            "de": "Commitment hat zwei Teile: die Ziele und das Miteinander.",
+            "en": "Commitment has two parts: the goals and each other."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-04",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Der Wert Commitment bedeutet, dass jeder Eintrag im Sprint Backlog um jeden Preis fertig werden muss.",
+        "en": "True or false: The value of commitment means that every Sprint Backlog item must be finished, whatever happens."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team committet sich zum Sprint Goal. Die genaue Arbeit dafür kann sich im Sprint ändern.",
+            "en": "The team commits to the Sprint Goal. The exact work needed to reach it can change during the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team committet sich zum Sprint Goal. Die genaue Arbeit dafür kann sich im Sprint ändern.",
+            "en": "The team commits to the Sprint Goal. The exact work needed to reach it can change during the Sprint."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Worauf liegt der primäre Fokus des Scrum Teams?",
+        "en": "What is the primary focus of the Scrum Team?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Auf der möglichst schnellen Beantwortung von Stakeholder-Anfragen",
+          "en": "On answering stakeholder requests as fast as possible",
+          "correct": false,
+          "explanation": {
+            "de": "Ständige Anfragen würden von den Zielen ablenken.",
+            "en": "Constant requests would distract from the goals."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Auf der Arbeit des Sprints, um den bestmöglichen Fortschritt in Richtung der Ziele zu bewirken",
+          "en": "On the work of the Sprint, to make the best possible progress toward its goals",
+          "correct": true,
+          "explanation": {
+            "de": "So beschreibt der Guide Fokus.",
+            "en": "This is how the guide describes focus."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Auf der vollen Auslastung jedes Teammitglieds",
+          "en": "On keeping every team member fully occupied",
+          "correct": false,
+          "explanation": {
+            "de": "Beschäftigt zu sein ist nicht dasselbe wie Fortschritt.",
+            "en": "Being busy is not the same as making progress."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Auf der Detailplanung der nächsten drei Sprints",
+          "en": "On planning the next three Sprints in detail",
+          "correct": false,
+          "explanation": {
+            "de": "Der aktuelle Sprint hat Vorrang.",
+            "en": "The current Sprint comes first."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Eine Abteilungsleitung zieht einen Developer für drei Tage aus dem Sprint ab, damit er in einem anderen Projekt hilft. Welcher Wert ist am direktesten betroffen?",
+        "en": "A department manager pulls a Developer out of the Sprint for three days to help another project. Which value is affected most directly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Mut",
+          "en": "Courage",
+          "correct": false,
+          "explanation": {
+            "de": "Mut kann helfen, das Problem anzusprechen, leidet aber nicht zuerst.",
+            "en": "Courage may help to raise the issue, but it is not what suffers first."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": false,
+          "explanation": {
+            "de": "Der Vorgang ist für alle sichtbar. Offenheit ist nicht das Hauptproblem.",
+            "en": "The action is visible to everyone. Openness is not the main problem."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Fokus",
+          "en": "Focus",
+          "correct": true,
+          "explanation": {
+            "de": "Der Developer kann sich nicht mehr auf die Arbeit des Sprints konzentrieren.",
+            "en": "The Developer can no longer concentrate on the work of the Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Transparenz",
+          "en": "Transparency",
+          "correct": false,
+          "explanation": {
+            "de": "Transparenz ist eine Säule, kein Wert.",
+            "en": "Transparency is a pillar, not a value."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-07",
+      "type": "single_choice",
+      "question": {
+        "de": "In Bezug worauf sind das Scrum Team und seine Stakeholder offen?",
+        "en": "What are the Scrum Team and its stakeholders open about?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Arbeit und die Herausforderungen",
+          "en": "The work and the challenges",
+          "correct": true,
+          "explanation": {
+            "de": "Offenheit umfasst Fortschritt und Schwierigkeiten.",
+            "en": "Openness covers progress as well as difficulties."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Gehälter im Team",
+          "en": "The salaries in the team",
+          "correct": false,
+          "explanation": {
+            "de": "Der Wert Offenheit bezieht sich nicht auf Gehälter.",
+            "en": "The value of openness does not refer to salaries."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur die Ergebnisse, die gelungen sind",
+          "en": "Only the results that went well",
+          "correct": false,
+          "explanation": {
+            "de": "Probleme zu verschweigen ist das Gegenteil von Offenheit.",
+            "en": "Hiding problems is the opposite of openness."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Privatleben der Teammitglieder",
+          "en": "The private lives of team members",
+          "correct": false,
+          "explanation": {
+            "de": "Offenheit in Scrum betrifft die Arbeit.",
+            "en": "Openness in Scrum concerns the work."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Im Sprint Review sagt ein Stakeholder, dass das Budget für das nächste Quartal um 40 Prozent gekürzt wird. Welchen Wert zeigt der Stakeholder?",
+        "en": "At the Sprint Review, a stakeholder says that the budget for the next quarter will be cut by 40 percent. Which value does the stakeholder show?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Fokus",
+          "en": "Focus",
+          "correct": false,
+          "explanation": {
+            "de": "Die Aussage betrifft nicht die Konzentration auf die Sprint-Arbeit.",
+            "en": "The statement is not about concentrating on the work of the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Commitment",
+          "en": "Commitment",
+          "correct": false,
+          "explanation": {
+            "de": "Der Stakeholder teilt eine Information und verpflichtet sich keinem Ziel.",
+            "en": "The stakeholder is sharing information, not committing to a goal."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Überprüfung",
+          "en": "Inspection",
+          "correct": false,
+          "explanation": {
+            "de": "Überprüfung ist eine Säule, kein Wert.",
+            "en": "Inspection is a pillar, not a value."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": true,
+          "explanation": {
+            "de": "Offenheit gilt auch für Stakeholder und für schlechte Nachrichten.",
+            "en": "Openness also applies to stakeholders and to bad news."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-09",
+      "type": "single_choice",
+      "question": {
+        "de": "Als was respektieren sich die Mitglieder des Scrum Teams?",
+        "en": "As what do Scrum Team members respect each other?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Als Fachleute für je einen festen Bereich",
+          "en": "As experts in one fixed area each",
+          "correct": false,
+          "explanation": {
+            "de": "Respekt hängt nicht von festen Spezialistenrollen ab.",
+            "en": "Respect does not depend on fixed specialist roles."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Als fähige, unabhängige Personen",
+          "en": "As capable, independent people",
+          "correct": true,
+          "explanation": {
+            "de": "Als solche werden sie auch von den Menschen respektiert, mit denen sie arbeiten.",
+            "en": "They are also respected as such by the people with whom they work."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Als Freunde, die Meinungsverschiedenheiten vermeiden",
+          "en": "As friends who avoid disagreement",
+          "correct": false,
+          "explanation": {
+            "de": "Respekt lässt Meinungsverschiedenheiten in der Sache zu.",
+            "en": "Respect allows disagreement about the matter."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur bei ähnlicher Erfahrung als gleichwertig",
+          "en": "As equals only if their experience is similar",
+          "correct": false,
+          "explanation": {
+            "de": "Auch der Vorschlag eines Juniors verdient ernsthafte Aufmerksamkeit.",
+            "en": "A junior's suggestion deserves serious attention too."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Eine Führungskraft kontrolliert stündlich jede Aufgabe und diktiert, wie der Code zu schreiben ist. Welcher Wert fehlt am deutlichsten?",
+        "en": "A manager checks every task each hour and dictates how the code has to be written. Which value is missing most clearly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Respekt",
+          "en": "Respect",
+          "correct": true,
+          "explanation": {
+            "de": "Die Developers werden nicht als fähige, unabhängige Personen behandelt.",
+            "en": "The Developers are not treated as capable, independent people."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Commitment",
+          "en": "Commitment",
+          "correct": false,
+          "explanation": {
+            "de": "Das Problem ist nicht fehlendes Commitment zu den Zielen.",
+            "en": "The problem is not a lack of commitment to the goals."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Anpassung",
+          "en": "Adaptation",
+          "correct": false,
+          "explanation": {
+            "de": "Anpassung ist eine Säule, kein Wert.",
+            "en": "Adaptation is a pillar, not a value."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Einfachheit",
+          "en": "Simplicity",
+          "correct": false,
+          "explanation": {
+            "de": "Einfachheit gehört nicht zu den Scrum-Werten.",
+            "en": "Simplicity is not one of the Scrum values."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-11",
+      "type": "single_choice",
+      "question": {
+        "de": "Was bedeutet der Wert Mut in Scrum?",
+        "en": "What does the value of courage mean in Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Jede Anfrage von Stakeholdern anzunehmen",
+          "en": "Accepting every request from stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Mut kann auch bedeuten, Nein zu sagen.",
+            "en": "Courage can also mean saying no."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ein Produkt ungetestet zu veröffentlichen",
+          "en": "Releasing a product without testing it",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist fahrlässig, nicht mutig.",
+            "en": "That is careless, not courageous."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Richtige zu tun und an schwierigen Problemen zu arbeiten",
+          "en": "Doing the right thing and working on tough problems",
+          "correct": true,
+          "explanation": {
+            "de": "So beschreibt es der Scrum Guide.",
+            "en": "This is the description in the Scrum Guide."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Entscheidungen ohne Rücksprache mit dem Team zu treffen",
+          "en": "Making decisions without asking the team",
+          "correct": false,
+          "explanation": {
+            "de": "Mut bedeutet nicht, im Alleingang zu handeln.",
+            "en": "Courage does not mean going it alone."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-12",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Handlungen sind Beispiele für Mut?",
+        "en": "Which two actions are examples of courage?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Einen bekannten Fehler bis zum nächsten Sprint verschweigen",
+          "en": "Hiding a known defect until the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Einen Fehler zu verschweigen schadet Offenheit und Transparenz.",
+            "en": "Hiding a defect harms openness and transparency."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Am Tag vor dem Release „nicht fertig“ sagen",
+          "en": "Saying \"not done\" the day before a release",
+          "correct": true,
+          "explanation": {
+            "de": "Es braucht Mut, unter Druck auf der Definition of Done zu bestehen.",
+            "en": "It takes courage to insist on the Definition of Done under pressure."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Mitten im Sprint fünf neue Features annehmen, um Streit zu vermeiden",
+          "en": "Accepting five new features mid-Sprint to avoid a conflict",
+          "correct": false,
+          "explanation": {
+            "de": "Einen Konflikt auf Kosten des Sprint Goals zu vermeiden ist kein Mut.",
+            "en": "Avoiding a conflict at the expense of the Sprint Goal is not courage."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine falsche Designentscheidung zugeben",
+          "en": "Admitting a wrong design decision",
+          "correct": true,
+          "explanation": {
+            "de": "Einen Fehler zuzugeben braucht Mut und ermöglicht dem Team die Anpassung.",
+            "en": "Admitting a mistake takes courage and lets the team adapt."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-13",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Team zeigt im Sprint Review nur die funktionierenden Teile und erwähnt die Probleme nicht. Welcher Wert wird am direktesten verletzt?",
+        "en": "At the Sprint Review, a team shows only the parts that work and does not mention the problems. Which value is violated most directly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Fokus",
+          "en": "Focus",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team war vielleicht fokussiert. Das Problem ist, was es verschweigt.",
+            "en": "The team may well have been focused. The problem is what it hides."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team ist nicht offen in Bezug auf seine Herausforderungen.",
+            "en": "The team is not open about its challenges."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Vertrauen",
+          "en": "Trust",
+          "correct": false,
+          "explanation": {
+            "de": "Vertrauen wird leiden, gehört aber nicht zu den fünf Werten.",
+            "en": "Trust will suffer, but it is not one of the five values."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Zusammenarbeit",
+          "en": "Collaboration",
+          "correct": false,
+          "explanation": {
+            "de": "Zusammenarbeit gehört nicht zu den fünf Werten.",
+            "en": "Collaboration is not one of the five values."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-14",
+      "type": "single_choice",
+      "question": {
+        "de": "Jonas ist mit seinem Teil fertig und sagt: „Ich helfe bei den UI-Tests, damit wir gemeinsam das Sprint Goal erreichen.“ Welchen Wert zeigt er am deutlichsten?",
+        "en": "Jonas has finished his part and says: \"Let me help with the UI tests so that we reach the Sprint Goal together.\" Which value does he show most clearly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Mut",
+          "en": "Courage",
+          "correct": false,
+          "explanation": {
+            "de": "Hier muss keine schwierige Situation überwunden werden.",
+            "en": "Nothing here requires overcoming a difficult situation."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": false,
+          "explanation": {
+            "de": "Jonas legt kein Problem offen, sondern unterstützt das Team.",
+            "en": "Jonas is not revealing a problem. He is supporting the team."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Anpassung",
+          "en": "Adaptation",
+          "correct": false,
+          "explanation": {
+            "de": "Anpassung ist eine Säule, kein Wert.",
+            "en": "Adaptation is a pillar, not a value."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Commitment",
+          "en": "Commitment",
+          "correct": true,
+          "explanation": {
+            "de": "Er setzt sich für das gemeinsame Ziel ein und unterstützt die anderen.",
+            "en": "He commits to the shared goal and supports the others."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-15",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Stakeholder kommt während des Sprints mit einer dringenden neuen Anfrage direkt zu einem Developer. Was passt am besten zum Wert Fokus?",
+        "en": "During the Sprint, a stakeholder brings an urgent new request directly to a Developer. What fits the value of focus best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Developer beginnt sofort, weil die Anfrage dringend ist.",
+          "en": "The Developer starts immediately because the request is urgent.",
+          "correct": false,
+          "explanation": {
+            "de": "Das würde den Developer vom Sprint Goal abziehen.",
+            "en": "This would pull the Developer away from the Sprint Goal."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Developer ignoriert die Anfrage und sagt niemandem etwas.",
+          "en": "The Developer ignores the request and tells nobody.",
+          "correct": false,
+          "explanation": {
+            "de": "Informationen gingen verloren, was der Offenheit widerspricht.",
+            "en": "Information would be lost, which contradicts openness."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Anfrage geht an den Product Owner, der entscheidet, ob sie ins Product Backlog kommt.",
+          "en": "The request goes to the Product Owner, who decides whether it enters the Product Backlog.",
+          "correct": true,
+          "explanation": {
+            "de": "Die Developers können weiter am Sprint Goal arbeiten.",
+            "en": "The Developers can keep working on the Sprint Goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Scrum Master bricht den Sprint ab.",
+          "en": "The Scrum Master cancels the Sprint.",
+          "correct": false,
+          "explanation": {
+            "de": "Nur der Product Owner kann einen Sprint abbrechen, und eine einzelne Anfrage ist kein Grund dafür.",
+            "en": "Only the Product Owner can cancel a Sprint, and a single request is no reason to do so."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-16",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Hat ein Team die fünf Werte einmal gelernt, ist das Thema abgeschlossen.",
+        "en": "True or false: Once a team has learned the five values, the topic is finished."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Guide spricht davon, die Werte immer besser zu leben. Das ist ein fortlaufender Prozess.",
+            "en": "The guide speaks of becoming more proficient in living the values. That is a continuous process."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Guide spricht davon, die Werte immer besser zu leben. Das ist ein fortlaufender Prozess.",
+            "en": "The guide speaks of becoming more proficient in living the values. That is a continuous process."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    }
+  ]
+}
