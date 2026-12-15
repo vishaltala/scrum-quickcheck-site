@@ -8,7 +8,21 @@ const LAST_KEY = "sqc-exam-last";
 const HISTORY_KEY = "sqc-exam-history";
 
 start("exam", async course => {
-    const { questions: total, minutes, passPercent } = course.exam;
+    const { passPercent } = course.exam;
+
+const examModes = [
+    { questions: 10, minutes: 8 },
+    { questions: 20, minutes: 15 },
+    { questions: 40, minutes: 30 },
+    {
+        questions: course.exam.questions,
+        minutes: course.exam.minutes
+    }
+];
+
+let selectedMode = examModes[3];
+let total = selectedMode.questions;
+let minutes = selectedMode.minutes;
     const perTopic = await Promise.all(course.lessons.map(loadQuestions));
     const pool = new Map(perTopic.flat().map(q => [q.id, q]));
     const main = h("div", { class: "exam" });
@@ -69,6 +83,35 @@ start("exam", async course => {
             h("h1", { class: "page-title", tabindex: "-1", "data-focus": true }, t("examTitle")),
             h("p", { class: "lead" }, t("examIntro")),
             h("section", { class: "panel exam-start" },
+                h("h2", {},
+    getLang() === "de"
+        ? "Prüfungsmodus auswählen"
+        : "Select exam mode"
+),
+
+h("div", {
+    class: "actions",
+    style: "margin-bottom: 24px;"
+},
+    examModes.map(mode =>
+        h("button", {
+            type: "button",
+            class: selectedMode === mode
+                ? "button"
+                : "button secondary",
+            "aria-pressed": String(selectedMode === mode),
+            onclick: () => {
+                selectedMode = mode;
+                total = mode.questions;
+                minutes = mode.minutes;
+                draw();
+            }
+        },
+        `${mode.questions} ${getLang() === "de"
+            ? "Fragen"
+            : "questions"} · ${mode.minutes} min`)
+    )
+),
                 h("h2", {}, t("examRules")),
                 h("ul", {}, ["rule1", "rule2", "rule3", "rule4", "rule5"].map(r => h("li", {}, t(r, values)))),
                 h("p", { class: "muted" }, t("examLanguageNote")),

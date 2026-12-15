@@ -1,7 +1,189 @@
 /* Course page */
 
-import { start, t, tx, h, icon, clock, progress, videoDone } from "./app.js";
+import { start, t, tx, h, icon, clock, progress, videoDone, getLang } from "./app.js";
 
+function achievements(course) {
+    const de = getLang() === "de";
+    const lessons = course.lessons;
+    const records = lessons.map(l => progress(l.id));
+
+    const badges = [
+        {
+            icon: "🎬",
+            title: "Video Starter",
+            description: de
+                ? "Erstes Video angesehen"
+                : "Watch your first video",
+            unlocked: records.some(p => p.video)
+        },
+        {
+            icon: "📚",
+            title: "Scrum Reader",
+            description: de
+                ? "Erster Lerntext gelesen"
+                : "Read your first lesson",
+            unlocked: records.some(p => p.read)
+        },
+        {
+            icon: "🏅",
+            title: "Scrum Starter",
+            description: de
+                ? "Erste Lerneinheit abgeschlossen"
+                : "Complete your first lesson",
+            unlocked: lessons.some(l => videoDone(l.id))
+        },
+        {
+            icon: "🏆",
+            title: "Quiz Master",
+            description: de
+                ? "100 % in einem Quiz erreicht"
+                : "Score 100% in a quiz",
+            unlocked: records.some(p => p.best === 100)
+        },
+        {
+            icon: "🎓",
+            title: "Chapter Master",
+            description: de
+                ? "Ein Kapitel abgeschlossen"
+                : "Complete one chapter",
+            unlocked: course.chapters.some(ch =>
+                ch.lessons.length > 0 &&
+                ch.lessons.every(id => videoDone(id))
+            )
+        },
+        {
+            icon: "👑",
+            title: "Scrum Champion",
+            description: de
+                ? "Alle verfügbaren Lerneinheiten abgeschlossen"
+                : "Complete all available lessons",
+            unlocked: lessons.length > 0 &&
+                lessons.every(l => videoDone(l.id))
+        }
+    ];
+
+    const count = badges.filter(b => b.unlocked).length;
+
+    return h("section", { class: "achievements" },
+
+        h("h2", {}, de
+            ? "Meine Erfolge"
+            : "My Achievements"),
+
+        h("p", { class: "muted" },
+            de
+                ? `${count} von ${badges.length} Erfolgen freigeschaltet`
+                : `${count} of ${badges.length} achievements unlocked`
+        ),
+
+        h("progress", {
+            max: badges.length,
+            value: count,
+            "aria-label": de ? "Erfolge" : "Achievements"
+        }),
+
+        h("div", { class: "achievement-grid" },
+            badges.map(b =>
+                h("div", {
+                    class: b.unlocked
+                        ? "achievement unlocked"
+                        : "achievement locked"
+                },
+
+                    h("span", {
+                        class: "achievement-icon",
+                        "aria-hidden": "true"
+                    }, b.icon),
+
+                    h("h3", {}, b.title),
+
+                    h("p", {}, b.description),
+
+                    h("span", { class: "achievement-status" },
+                        b.unlocked
+                            ? (de ? "✓ Freigeschaltet" : "✓ Unlocked")
+                            : (de ? "🔒 Gesperrt" : "🔒 Locked")
+                    )
+                )
+            )
+        )
+    );
+}
+function learningDashboard(course) {
+    const de = getLang() === "de";
+    const lessons = course.lessons;
+    const records = lessons.map(l => progress(l.id));
+
+    const watched = records.filter(p => p.video).length;
+    const read = records.filter(p => p.read).length;
+    const practiced = records.filter(p => p.best !== null).length;
+
+    const total = lessons.length;
+    const overall = total
+        ? Math.round((watched + read + practiced) / (total * 3) * 100)
+        : 0;
+
+    function stat(label, value) {
+        return h("div", { class: "progress-stat" },
+            h("span", {}, label),
+            h("strong", {}, String(value))
+        );
+    }
+
+    return h("section", { class: "learning-dashboard" },
+
+        h("h2", {}, de
+            ? "Mein Lernfortschritt"
+            : "My Learning Progress"),
+
+        h("div", { class: "progress-stats" },
+            stat(de ? "Gesamtfortschritt" : "Overall progress",
+                `${overall}%`),
+            stat(de ? "Videos angesehen" : "Videos watched",
+                `${watched} / ${total}`),
+            stat(de ? "Lerntexte gelesen" : "Texts read",
+                `${read} / ${total}`),
+            stat(de ? "Quiz abgeschlossen" : "Quizzes completed",
+                `${practiced} / ${total}`)
+        ),
+
+        course.chapters.map(chapter => {
+            const ids = chapter.lessons;
+
+            const completed = ids.reduce((sum, id) => {
+                const p = progress(id);
+                return sum
+                    + Number(p.video)
+                    + Number(p.read)
+                    + Number(p.best !== null);
+            }, 0);
+
+            const percent = ids.length
+                ? Math.round(completed / (ids.length * 3) * 100)
+                : 0;
+
+            return h("div", { class: "chapter-progress" },
+                h("div", { class: "chapter-progress-head" },
+                    h("strong", {},
+                        `${t("chapter")} ${chapter.id}: ${tx(chapter.title)}`),
+                    h("span", {}, ids.length
+                        ? `${percent}%`
+                        : t("comingSoon"))
+                ),
+                h("progress", {
+                    max: 100,
+                    value: percent,
+                    "aria-label": tx(chapter.title)
+                })
+            );
+        }),
+
+        h("p", { class: "muted fine" },
+            de
+                ? "Dein Lernfortschritt wird lokal in diesem Browser gespeichert."
+                : "Your learning progress is saved locally in this browser.")
+    );
+}
 function lessonRow(l) {
     const p = progress(l.id);
     const steps = [[p.video, "watched"], [p.read, "read"], [p.best !== null, "practiced"]].filter(([ok]) => ok);
@@ -34,7 +216,8 @@ start("home", async course => () => {
                 h("img", { src: next.poster, alt: "", width: 1280, height: 720 }),
                 h("span", { class: "play" }, icon("play")),
                 h("span", { class: "preview-title" }, `${t("video")} ${next.id}: ${tx(next.title)}`))),
-
+        learningDashboard(course),
+        achievements(course),
         h("section", { class: "course" },
             h("div", { class: "section-head" },
                 h("h2", {}, t("courseContent")),
