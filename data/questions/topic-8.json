@@ -299,7 +299,6 @@
     {
       "id": "T8-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Jemand außerhalb des Teams möchte das Product Backlog ändern. Wie geht das?",
         "en": "Someone outside the team wants to change the Product Backlog. How can this be done?"
@@ -351,7 +350,6 @@
     {
       "id": "T8-08",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Bei einem sehr großen Produkt kann ein Komitee der Product Owner sein.",
         "en": "True or false: The Product Owner can be a committee if the product is very large."
@@ -383,7 +381,6 @@
     {
       "id": "T8-09",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Wo sind die Entscheidungen des Product Owners für alle sichtbar?",
         "en": "Where can everyone see the decisions of the Product Owner?"
@@ -435,7 +432,6 @@
     {
       "id": "T8-10",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Das Marketing möchte eine neue Animation. Gleichzeitig können manche Nutzer ihr Auto bei Kälte nicht öffnen. Wonach sollte der Product Owner die Reihenfolge festlegen?",
         "en": "Marketing wants a new animation. At the same time, some users cannot unlock their car in the cold. What should guide the Product Owner's order?"
@@ -479,6 +475,165 @@
           "explanation": {
             "de": "Der Aufwand kann eine Rolle spielen, aber einfache Arbeit ist nicht automatisch wertvoll.",
             "en": "Effort can play a part, but easy work is not automatically valuable."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Die Geschäftsführung verlangt, dass der Product Owner eine persönliche Lieblingsfunktion ganz nach oben setzt. Der Product Owner ist überzeugt, dass sie den Wert mindert. Was passt am besten zu Scrum?",
+        "en": "The CEO tells the Product Owner to put a personal favorite feature at the top. The Product Owner is convinced that it will reduce the value. What fits Scrum best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Anweisung folgen, weil die Geschäftsführung höher steht",
+          "en": "Follow the order, because the CEO ranks higher",
+          "correct": false,
+          "explanation": {
+            "de": "Die gesamte Organisation muss die Entscheidungen des Product Owners respektieren.",
+            "en": "The whole organization must respect the Product Owner's decisions."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers darüber abstimmen lassen",
+          "en": "Let the Developers vote on it",
+          "correct": false,
+          "explanation": {
+            "de": "Über die Reihenfolge wird nicht abgestimmt.",
+            "en": "The order is not decided by vote."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zuhören, die Gründe erklären und bei der Entscheidung bleiben",
+          "en": "Listen, explain the reasons and keep the decision",
+          "correct": true,
+          "explanation": {
+            "de": "Jeder darf versuchen, den Product Owner zu überzeugen. Die Entscheidung trifft der Product Owner.",
+            "en": "Anyone may try to convince the Product Owner, but the Product Owner decides."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Funktion aufnehmen, aber unten verstecken",
+          "en": "Add the feature but hide it at the bottom",
+          "correct": false,
+          "explanation": {
+            "de": "Das würde der Transparenz des Product Backlogs schaden.",
+            "en": "This would damage the transparency of the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "In einem stressigen Monat lässt der Product Owner das Product Backlog von einer Business-Analystin ordnen. Welche Aussage stimmt?",
+        "en": "The Product Owner lets a business analyst order the Product Backlog during a busy month. Which statement is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das ist nicht erlaubt, weil man das Ordnen nicht delegieren kann",
+          "en": "This is not allowed, because ordering cannot be delegated",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner darf diese Arbeit selbst erledigen oder delegieren.",
+            "en": "The Product Owner may do this work or delegate it."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Analystin ist in diesem Monat für die Reihenfolge verantwortlich",
+          "en": "The analyst is accountable for the order this month",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit lässt sich delegieren, Verantwortung nicht.",
+            "en": "Work can be delegated, accountability cannot."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das ist nur erlaubt, wenn der Scrum Master zustimmt",
+          "en": "This is only allowed if the Scrum Master agrees",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Zustimmung gehört nicht zu Scrum.",
+            "en": "Such an approval is not part of Scrum."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das ist erlaubt, aber der Product Owner bleibt verantwortlich",
+          "en": "This is allowed, but the Product Owner remains accountable",
+          "correct": true,
+          "explanation": {
+            "de": "Das gilt für alle Teile des Product-Backlog-Managements.",
+            "en": "This applies to all parts of Product Backlog management."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-13",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Woran erkennt ein Product Owner am besten, ob das Produkt wertvoller geworden ist?",
+        "en": "How can a Product Owner best tell whether the product has become more valuable?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Velocity des Teams ist gestiegen",
+          "en": "The velocity of the team has increased",
+          "correct": false,
+          "explanation": {
+            "de": "Mehr Ergebnisse können trotzdem die falschen sein.",
+            "en": "More output can still be the wrong output."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nutzer haben messbar etwas von dem, was veröffentlicht wurde",
+          "en": "Users benefit measurably from what was released",
+          "correct": true,
+          "explanation": {
+            "de": "Wert zeigt sich in der Wirkung des Produkts, nicht in der Menge der Arbeit.",
+            "en": "Value shows in the effect of the product, not in the amount of work."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es wurden mehr Einträge fertig als im Sprint davor",
+          "en": "More items were finished than in the Sprint before",
+          "correct": false,
+          "explanation": {
+            "de": "Die Zahl der Einträge sagt nichts über ihren Nutzen.",
+            "en": "The number of items says nothing about their benefit."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Alle Einträge des Product Backlogs wurden geschätzt",
+          "en": "All items of the Product Backlog were estimated",
+          "correct": false,
+          "explanation": {
+            "de": "Schätzungen beschreiben die Größe, nicht den Wert.",
+            "en": "Estimates describe size, not value."
           }
         }
       ],

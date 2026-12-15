@@ -791,6 +791,112 @@
       ],
       "source_section": "Scrum Values",
       "use": "exam"
+    },
+    {
+      "id": "T4-17",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Developer hält den Plan für riskant, sagt aber nichts, um einen Konflikt zu vermeiden. Zwei Wochen später tritt das Problem ein. Welcher Wert fehlte vor allem?",
+        "en": "A Developer thinks the plan is risky but says nothing to avoid a conflict. Two weeks later the problem occurs. Which value was missing first of all?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Fokus",
+          "en": "Focus",
+          "correct": false,
+          "explanation": {
+            "de": "Die Person war nicht von der Arbeit abgelenkt.",
+            "en": "The person was not distracted from the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Mut",
+          "en": "Courage",
+          "correct": true,
+          "explanation": {
+            "de": "Mut bedeutet, das Richtige zu tun, auch wenn es unangenehm ist.",
+            "en": "Courage means doing the right thing, even if it is uncomfortable."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Respekt",
+          "en": "Respect",
+          "correct": false,
+          "explanation": {
+            "de": "Respekt verträgt sich mit Widerspruch und verlangt kein Schweigen.",
+            "en": "Respect is compatible with disagreement and does not require silence."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Commitment",
+          "en": "Commitment",
+          "correct": false,
+          "explanation": {
+            "de": "Der Wille, die Ziele zu erreichen, war vielleicht da. Es fehlte der Schritt, es anzusprechen.",
+            "en": "The wish to reach the goals may have been there. What was missing was the step to speak up."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T4-18",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein erfahrener Developer schreibt nachts den Code der Kollegen um, ohne etwas zu sagen, „weil sie es nicht richtig können“. Welche zwei Scrum-Werte werden verletzt?",
+        "en": "At night, an experienced Developer rewrites the code of colleagues without telling them, \"because they cannot do it properly\". Which two Scrum values are violated?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Einfachheit",
+          "en": "Simplicity",
+          "correct": false,
+          "explanation": {
+            "de": "Einfachheit ist ein Wert aus Extreme Programming, nicht aus Scrum.",
+            "en": "Simplicity is a value of Extreme Programming, not of Scrum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Respekt",
+          "en": "Respect",
+          "correct": true,
+          "explanation": {
+            "de": "Teammitglieder respektieren einander als fähige, eigenständige Personen.",
+            "en": "Team members respect each other as capable, independent people."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Offenheit",
+          "en": "Openness",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team soll offen mit der Arbeit und ihren Herausforderungen umgehen.",
+            "en": "The team should be open about the work and its challenges."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Feedback",
+          "en": "Feedback",
+          "correct": false,
+          "explanation": {
+            "de": "Feedback würde hier helfen, ist aber keiner der fünf Scrum-Werte.",
+            "en": "Feedback would help here, but it is not one of the five Scrum values."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
     }
   ]
 }

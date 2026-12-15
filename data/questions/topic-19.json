@@ -309,7 +309,6 @@
     {
       "id": "T19-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Welcher Teil des Sprint Backlogs beantwortet die Frage „Warum?“",
         "en": "Which part of the Sprint Backlog answers the question \"Why?\""
@@ -361,7 +360,6 @@
     {
       "id": "T19-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Für wen ist das Sprint Backlog in erster Linie gemacht?",
         "en": "For whom is the Sprint Backlog made in the first place?"
@@ -413,7 +411,6 @@
     {
       "id": "T19-09",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Das Sprint Backlog wird während des ganzen Sprints aktualisiert, sobald man mehr weiß.",
         "en": "True or false: The Sprint Backlog is updated throughout the Sprint as more is learned."
@@ -445,7 +442,6 @@
     {
       "id": "T19-10",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Eine Führungskraft möchte mit dem Sprint Backlog vergleichen, wie schnell jeder Developer arbeitet. Warum passt das nicht?",
         "en": "A manager wants to use the Sprint Backlog to compare how fast each Developer works. Why does this not fit?"
@@ -489,6 +485,112 @@
           "explanation": {
             "de": "Stundenschätzungen sind nicht vorgeschrieben und würden das Problem nicht lösen.",
             "en": "Hour estimates are not required and would not solve the problem."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Während des Sprints entdecken die Developers Arbeit, die für das Sprint Goal nötig ist, aber nicht geplant war. Was tun sie?",
+        "en": "During the Sprint, the Developers discover work that is necessary for the Sprint Goal but was not planned. What do they do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Product Owner bitten, sie ins Sprint Backlog aufzunehmen",
+          "en": "Ask the Product Owner to add it to the Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Backlog pflegen die Developers selbst.",
+            "en": "The Developers maintain the Sprint Backlog themselves."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie auf den nächsten Sprint verschieben, weil der Plan feststeht",
+          "en": "Postpone it to the next Sprint, because the plan is fixed",
+          "correct": false,
+          "explanation": {
+            "de": "Der Plan darf sich ändern. Das Sprint Goal bleibt gleich.",
+            "en": "The plan is allowed to change. The Sprint Goal stays the same."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sie selbst ins Sprint Backlog aufnehmen",
+          "en": "Add it to the Sprint Backlog themselves",
+          "correct": true,
+          "explanation": {
+            "de": "Der Plan entwickelt sich im Sprint weiter, wenn man mehr lernt.",
+            "en": "The plan emerges during the Sprint as more is learned."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie ohne Hinweis erledigen, um Diskussionen zu vermeiden",
+          "en": "Do it without mentioning it, to avoid discussions",
+          "correct": false,
+          "explanation": {
+            "de": "Dann wäre das Sprint Backlog nicht mehr transparent.",
+            "en": "Then the Sprint Backlog would no longer be transparent."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Über Nacht löscht der Product Owner einen Eintrag aus dem Sprint Backlog, weil er nicht mehr wertvoll ist. Was ist das Problem?",
+        "en": "Overnight, the Product Owner deletes an item from the Sprint Backlog because it is no longer valuable. What is the problem?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das hätte mit den Developers verhandelt werden müssen",
+          "en": "It should have been negotiated with the Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Backlog ist ihr Plan. Den Umfang kann man gemeinsam ändern.",
+            "en": "The Sprint Backlog is their plan. The scope can be changed together."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Einträge dürfen das Sprint Backlog nie verlassen",
+          "en": "Items may never leave the Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Doch, wenn das Sprint Goal nicht gefährdet wird.",
+            "en": "They may, if the Sprint Goal is not endangered."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master hätte ihn löschen müssen",
+          "en": "The Scrum Master should have deleted it",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master verwaltet das Sprint Backlog nicht.",
+            "en": "The Scrum Master does not manage the Sprint Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es gibt keines, dem Product Owner gehören beide Backlogs",
+          "en": "There is none, the Product Owner owns both backlogs",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ist nur für das Product Backlog verantwortlich.",
+            "en": "The Product Owner is accountable for the Product Backlog only."
           }
         }
       ],

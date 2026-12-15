@@ -30,7 +30,7 @@ export const store = {
 
 const TEXT = {
     de: {
-        home: "Kurs", learning: "Lernen", training: "Üben", exam: "Prüfungsmodus",
+        home: "Kurs", learning: "Lernen", training: "Üben", catalog: "Fragenkatalog", exam: "Prüfungsmodus",
         siteLanguage: "Sprache der Website", skip: "Zum Inhalt springen", mainNav: "Hauptnavigation",
         heroTitle: "Bereite dich auf die PSM I vor",
         heroText: "{v} kurze Comic-Videos, Lesetexte und {q} Übungsfragen zu Scrum-Theorie, Werten, Team, Events und Artefakten. Alles auf Deutsch und Englisch.",
@@ -39,7 +39,7 @@ const TEXT = {
         of: "von", videosDone: "Videos abgeschlossen", done: "Abgeschlossen",
         watched: "Video angesehen", read: "Text gelesen", practiced: "Fragen geübt", open: "offen",
         examTitle: "Prüfungsmodus",
-        examIntro: "Wähle zwischen kurzen Prüfungseinheiten und der vollständigen PSM-I-Prüfungssimulation. Die Fragen stammen aus den verfügbaren Lernthemen.",
+        examIntro: "Wähle zwischen kurzen Prüfungseinheiten und der vollständigen PSM-I-Prüfungssimulation. Die Fragen werden zufällig aus dem gesamten Fragenkatalog gezogen.",
         timeLimit: "Minuten Zeit", toPass: "zum Bestehen",
         scopeTitle: "Was dieser Kurs abdeckt",
         scopeText: "Der Kurs behandelt die Scrum-Definition, die Theorie, die Werte, das Scrum Team, die Events und die Artefakte. Lies vor der echten PSM I trotzdem auch den vollständigen Scrum Guide. Er ist kurz und die Grundlage der Prüfung.",
@@ -59,6 +59,11 @@ const TEXT = {
         quizDone: "{a} von {b} richtig", quizGreat: "Sehr gut. Dieses Thema sitzt.", quizOk: "Guter Anfang. Wiederhole die Fragen, die noch nicht saßen.", quizLow: "Lies den Text noch einmal und versuche es dann erneut.",
         again: "Neue Runde", repeatWrong: "Falsche Fragen wiederholen", backToVideo: "Zum Video",
         trainingTitle: "Üben nach Kapiteln", trainingText: "Wähle ein Video. Du bekommst nach jeder Antwort sofort eine Rückmeldung.", practice: "Üben", notYet: "Noch nicht geübt",
+        catalogTitle: "Fragenkatalog", catalogText: "Alle {n} Fragen mit Lösungen und Begründungen. Aus diesem Katalog zieht auch der Prüfungsmodus seine Fragen.",
+        search: "Suche", searchHint: "Begriff oder Nummer", topic: "Kapitel oder Video", allChapters: "Alle Kapitel", wholeChapter: "Ganzes Kapitel {n}",
+        level: "Schwierigkeit", allLevels: "Alle Fragen", onlyHard: "Nur schwierige", hard: "Schwierig",
+        oneCorrect: "Eine richtige Antwort", manyCorrect: "{n} richtige Antworten", showSolution: "Lösung anzeigen", hideSolution: "Lösung ausblenden", toVideo: "Zu Video {n}",
+        shownOf: "{a} von {b} Fragen", noQuestions: "Keine passenden Fragen gefunden. Ändere den Suchbegriff oder die Filter.",
         examRules: "So funktioniert es",
         rule1: "{n} Fragen in {m} Minuten. Die Zeit läuft weiter, auch wenn du die Seite schließt.",
         rule2: "Zum Bestehen brauchst du {p} %. Das sind {x} richtige Antworten.",
@@ -79,7 +84,7 @@ const TEXT = {
         loadError: "Die Kursdaten konnten nicht geladen werden. Öffne die Website über einen lokalen Server, zum Beispiel Live Server."
     },
     en: {
-        home: "Course", learning: "Learn", training: "Practice", exam: "Exam mode",
+        home: "Course", learning: "Learn", training: "Practice", catalog: "Question catalog", exam: "Exam mode",
         siteLanguage: "Website language", skip: "Skip to content", mainNav: "Main navigation",
         heroTitle: "Get ready for the PSM I",
         heroText: "{v} short comic videos, reading passages and {q} practice questions on Scrum theory, values, team, events and artifacts. Everything in English and German.",
@@ -88,7 +93,7 @@ const TEXT = {
         of: "of", videosDone: "videos completed", done: "Completed",
         watched: "Video watched", read: "Text read", practiced: "Questions practiced", open: "open",
         examTitle: "Exam mode",
-        examIntro: "Choose between short practice exams and the full PSM I exam simulation. Questions cover the available learning topics.",
+        examIntro: "Choose between short practice exams and the full PSM I exam simulation. The questions are drawn at random from the whole question catalog.",
         timeLimit: "minutes", toPass: "to pass",
         scopeTitle: "What this course covers",
         scopeText: "The course covers the Scrum definition, theory, values, the Scrum Team, the events and the artifacts. Still read the full Scrum Guide before the real PSM I. It is short, and the exam is based on it.",
@@ -108,6 +113,11 @@ const TEXT = {
         quizDone: "{a} of {b} correct", quizGreat: "Very good. You know this topic.", quizOk: "Good start. Repeat the questions you missed.", quizLow: "Read the text once more, then try again.",
         again: "New round", repeatWrong: "Repeat missed questions", backToVideo: "Go to video",
         trainingTitle: "Practice by chapter", trainingText: "Choose a video. You get feedback right after each answer.", practice: "Practice", notYet: "Not practiced yet",
+        catalogTitle: "Question catalog", catalogText: "All {n} questions with solutions and explanations. The exam mode draws its questions from this catalog too.",
+        search: "Search", searchHint: "Word or number", topic: "Chapter or video", allChapters: "All chapters", wholeChapter: "Whole chapter {n}",
+        level: "Difficulty", allLevels: "All questions", onlyHard: "Only difficult", hard: "Difficult",
+        oneCorrect: "One correct answer", manyCorrect: "{n} correct answers", showSolution: "Show solution", hideSolution: "Hide solution", toVideo: "Go to video {n}",
+        shownOf: "{a} of {b} questions", noQuestions: "No matching questions found. Change the search term or the filters.",
         examRules: "How it works",
         rule1: "{n} questions in {m} minutes. The clock keeps running even if you close the page.",
         rule2: "You need {p}% to pass. That is {x} correct answers.",
@@ -221,14 +231,16 @@ export function loadJSON(url) {
     return cache[url];
 }
 
-export async function loadQuestions(lesson, use = "practice") {
+/* The 10 practice questions of a video, or with all = true every question of the catalog */
+
+export async function loadQuestions(lesson, all = false) {
     const own = (await loadJSON(lesson.questions)).questions;
     let shared = [];
     if (lesson.sharedQuestions) {
         const file = await loadJSON(lesson.sharedQuestions.file);
         shared = file.questions.filter(q => lesson.sharedQuestions.ids.includes(q.id));
     }
-    return [...shared, ...own].filter(q => !q.use || q.use === use).map(q => ({ ...q, topic: lesson.id }));
+    return [...shared, ...own].filter(q => all || q.use !== "exam").map(q => ({ ...q, topic: lesson.id }));
 }
 
 /* Options in random order, but True always before False */
@@ -243,7 +255,7 @@ export const isCorrect = (question, chosen) =>
 
 /* Page frame */
 
-const PAGES = [["index.html", "home"], ["learning.html", "learning"], ["training.html", "training"], ["exam.html", "exam"]];
+const PAGES = [["index.html", "home"], ["learning.html", "learning"], ["training.html", "training"], ["catalog.html", "catalog"], ["exam.html", "exam"]];
 
 function header() {
     const here = location.pathname.split("/").pop() || "index.html";

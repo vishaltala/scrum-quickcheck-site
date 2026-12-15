@@ -299,7 +299,6 @@
     {
       "id": "T12-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Mit wem verhandeln die Developers während des Sprints den Umfang neu?",
         "en": "With whom do the Developers renegotiate the scope during the Sprint?"
@@ -351,7 +350,6 @@
     {
       "id": "T12-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Während des Sprints schlägt jemand eine Änderung vor, die das Sprint Goal gefährden würde. Was gilt?",
         "en": "During the Sprint, someone suggests a change that would put the Sprint Goal in danger. What applies?"
@@ -403,7 +401,6 @@
     {
       "id": "T12-09",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Kürzere Sprints können mehr Lernzyklen schaffen und das Risiko auf einen kürzeren Zeitraum begrenzen.",
         "en": "True or false: Shorter Sprints can create more learning cycles and limit the risk to a shorter period."
@@ -435,7 +432,6 @@
     {
       "id": "T12-10",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Die Zeit wird knapp. Jemand schlägt vor, die automatisierten Tests in diesem Sprint wegzulassen. Welche Regel spricht dagegen?",
         "en": "Time is running out. Someone suggests leaving out the automated tests for this Sprint. Which rule speaks against it?"
@@ -479,6 +475,112 @@
           "explanation": {
             "de": "Diese Regel bestimmt die Länge, nicht die Qualität.",
             "en": "This rule sets the length, not the quality."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Am achten Tag gibt das Unternehmen die Produktlinie auf, um die es im Sprint Goal geht. Was passt zu Scrum?",
+        "en": "On day eight, the company gives up the product line that the Sprint Goal is about. What fits Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master bricht den Sprint ab",
+          "en": "The Scrum Master cancels the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Befugnis hat der Scrum Master nicht.",
+            "en": "The Scrum Master does not have this authority."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Sprint muss bis zum Ende laufen, weil seine Länge feststeht",
+          "en": "The Sprint must run to its end, because its length is fixed",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Sprint kann abgebrochen werden, wenn sein Ziel hinfällig wird.",
+            "en": "A Sprint can be cancelled if its goal becomes obsolete."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner darf den Sprint abbrechen",
+          "en": "The Product Owner may cancel the Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Goal ist hinfällig, und nur der Product Owner hat diese Befugnis.",
+            "en": "The Sprint Goal is obsolete, and only the Product Owner has this authority."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Management bricht den Sprint ab, weil es die Entscheidung getroffen hat",
+          "en": "The management cancels the Sprint, because it made the decision",
+          "correct": false,
+          "explanation": {
+            "de": "Es kann informieren und beraten, bricht aber keine Sprints ab.",
+            "en": "It can inform and advise, but it does not cancel Sprints."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-12",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Mitten im Sprint erweist sich ein ausgewählter Eintrag als doppelt so groß wie erwartet. Welche zwei Reaktionen passen zu den Regeln des Sprints?",
+        "en": "In the middle of the Sprint, a selected item turns out to be twice as big as expected. Which two reactions are compatible with the rules of the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Umfang mit dem Product Owner neu verhandeln",
+          "en": "Renegotiating the scope with the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Der Umfang darf sich ändern, wenn man mehr lernt, solange das Sprint Goal nicht gefährdet wird.",
+            "en": "Scope may change as more is learned, as long as the Sprint Goal is not endangered."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den Sprint um die fehlenden Tage verlängern",
+          "en": "Extending the Sprint by the missing days",
+          "correct": false,
+          "explanation": {
+            "de": "Die Länge des Sprints steht fest.",
+            "en": "The length of the Sprint is fixed."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eine einfachere technische Lösung mit gleicher Qualität wählen",
+          "en": "Choosing a simpler technical solution of the same quality",
+          "correct": true,
+          "explanation": {
+            "de": "Wie die Arbeit erledigt wird, entscheiden die Developers.",
+            "en": "The Developers decide how the work is done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Für diesen Eintrag zwei Punkte der Definition of Done weglassen",
+          "en": "Leaving out two points of the Definition of Done for this item",
+          "correct": false,
+          "explanation": {
+            "de": "Die Qualität nimmt während des Sprints nicht ab.",
+            "en": "Quality does not decrease during the Sprint."
           }
         }
       ],

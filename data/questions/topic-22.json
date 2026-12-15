@@ -299,7 +299,6 @@
     {
       "id": "T22-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Welches Event bietet sich an, um die Definition of Done zu überprüfen und anzupassen?",
         "en": "Which event is the natural place to review and adapt the Definition of Done?"
@@ -351,7 +350,6 @@
     {
       "id": "T22-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "„Das Scrum Team muss eine Definition of Done erstellen.“ Wer ist damit gemeint?",
         "en": "\"The Scrum Team must create a Definition of Done.\" Who is meant by this?"
@@ -403,7 +401,6 @@
     {
       "id": "T22-09",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Hat die Organisation einen Standard für die Definition of Done, darf jedes Scrum Team selbst entscheiden, ob es ihn befolgt.",
         "en": "True or false: If the organization has a standard for the Definition of Done, each Scrum Team may decide whether to follow it."
@@ -435,7 +432,6 @@
     {
       "id": "T22-10",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Wie entwickelt sich eine Definition of Done meist, wenn ein Team Erfahrung sammelt?",
         "en": "How does a Definition of Done usually develop as a team gains experience?"
@@ -479,6 +475,112 @@
           "explanation": {
             "de": "Das Team ergänzt, was es gelernt hat, zum Beispiel einen neuen Test.",
             "en": "The team adds what it has learned, for example a new test."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Der Standard der Organisation verlangt ein Code-Review. Ein Scrum Team möchte es durch automatisierte Tests ersetzen, „weil die besser sind“. Was stimmt?",
+        "en": "The organization's standard requires a code review. A Scrum Team wants to replace it with automated tests, \"because they are better\". What is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Team darf es ersetzen, weil es sich selbst managt",
+          "en": "The team may replace it, because it is self-managing",
+          "correct": false,
+          "explanation": {
+            "de": "Selbstmanagement erlaubt nicht, das Minimum der Organisation zu streichen.",
+            "en": "Self-management does not extend to dropping the organization's minimum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Team darf es ersetzen, wenn der Product Owner zustimmt",
+          "en": "The team may replace it if the Product Owner agrees",
+          "correct": false,
+          "explanation": {
+            "de": "Auch der Product Owner kann den Standard nicht senken.",
+            "en": "The Product Owner cannot lower the standard either."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Team darf seine Definition of Done gar nicht ändern",
+          "en": "The team may not change its Definition of Done at all",
+          "correct": false,
+          "explanation": {
+            "de": "Es darf sie jederzeit strenger machen.",
+            "en": "It may make it stricter at any time."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Team darf die Tests ergänzen, muss das Review aber beibehalten",
+          "en": "The team may add the tests but must keep the review",
+          "correct": true,
+          "explanation": {
+            "de": "Der Standard der Organisation ist das Minimum für alle Scrum Teams.",
+            "en": "The standard of the organization is the minimum for all Scrum Teams."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-12",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Welche zwei Aussagen über die Definition of Done sind richtig?",
+        "en": "Which two statements about the Definition of Done are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Stakeholder bestätigen im Sprint Review, dass sie erfüllt ist",
+          "en": "The stakeholders confirm at the Sprint Review that it has been met",
+          "correct": false,
+          "explanation": {
+            "de": "Dort wird nur Arbeit präsentiert, die sie bereits erfüllt.",
+            "en": "Only work that already meets it is presented there."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie ist das Commitment für das Increment",
+          "en": "It is the commitment for the Increment",
+          "correct": true,
+          "explanation": {
+            "de": "Jedes der drei Artefakte hat ein eigenes Commitment.",
+            "en": "Each of the three artifacts has its own commitment."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ohne Standard der Organisation erstellt sie das Scrum Team",
+          "en": "Without an organizational standard, the Scrum Team creates it",
+          "correct": true,
+          "explanation": {
+            "de": "Sie muss zum Produkt passen.",
+            "en": "It must be appropriate for the product."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie wird im Sprint Planning für jeden Eintrag neu verhandelt",
+          "en": "It is renegotiated for each item in Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Je Eintrag unterscheiden sich die Akzeptanzkriterien, nicht die Definition of Done.",
+            "en": "The acceptance criteria differ per item, the Definition of Done does not."
           }
         }
       ],

@@ -309,7 +309,6 @@
     {
       "id": "T16-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Nach drei Fehlern in der Produktion möchte das Team für alle künftige Arbeit einen Sicherheitsscan. Wohin gehört diese Regel?",
         "en": "After three production bugs, the team wants a security scan for all future work. Where does this rule belong?"
@@ -361,7 +360,6 @@
     {
       "id": "T16-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "In welchem Event betrachtet das Team seine Arbeitsweise statt des Produkts?",
         "en": "In which event does the team look at its way of working instead of the product?"
@@ -413,7 +411,6 @@
     {
       "id": "T16-09",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Was sollte mit den Verbesserungen geschehen, die am meisten bewirken?",
         "en": "What should happen with the improvements that have the greatest effect?"
@@ -465,7 +462,6 @@
     {
       "id": "T16-10",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: In der Sprint Retrospective spricht das Team auch darüber, was gut gelaufen ist.",
         "en": "True or false: In the Sprint Retrospective, the team also talks about what went well."
@@ -489,6 +485,112 @@
           "explanation": {
             "de": "Es bespricht, was gut lief, welche Probleme es gab und wie sie gelöst oder nicht gelöst wurden.",
             "en": "It discusses what went well, which problems it had and how they were or were not solved."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Die Sprint Retrospective endet mit einer Liste von 14 möglichen Verbesserungen. Was passt am besten zu Scrum?",
+        "en": "The Sprint Retrospective ends with a list of 14 possible improvements. What fits Scrum best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Alle 14 ins nächste Sprint Backlog aufnehmen",
+          "en": "Add all 14 to the next Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Bei so vielen Änderungen auf einmal wird kaum eine fertig.",
+            "en": "With so many changes at once, hardly any will be completed."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die hilfreichsten auswählen und bald damit beginnen",
+          "en": "Choose the most helpful ones and start with them soon",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team ermittelt die Änderungen, die seine Effektivität am meisten verbessern.",
+            "en": "The team identifies the changes that improve its effectiveness most."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Liste dem Scrum Master zum Abarbeiten geben",
+          "en": "Give the list to the Scrum Master to work through",
+          "correct": false,
+          "explanation": {
+            "de": "Verbesserung ist Sache des ganzen Teams.",
+            "en": "Improvement is a matter for the whole team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Stakeholder fragen, welche am wichtigsten sind",
+          "en": "Ask the stakeholders which ones matter most",
+          "correct": false,
+          "explanation": {
+            "de": "Über seine Arbeitsweise entscheidet das Scrum Team selbst.",
+            "en": "The Scrum Team decides on its own way of working."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-12",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Welche zwei Aussagen unterscheiden Sprint Review und Sprint Retrospective richtig?",
+        "en": "Which two statements distinguish the Sprint Review and the Sprint Retrospective correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Feedback zum Produkt wird erst in der Retrospective gesammelt",
+          "en": "Feedback on the product is first collected in the Retrospective",
+          "correct": false,
+          "explanation": {
+            "de": "Feedback zum Produkt gehört ins Sprint Review.",
+            "en": "Feedback on the product belongs in the Sprint Review."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Zuerst findet das Review statt, die Retrospective schließt den Sprint ab",
+          "en": "The Review takes place first, the Retrospective concludes the Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Das Review ist das vorletzte Event.",
+            "en": "The Review is the second to last event."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Review darf entfallen, wenn es eine ausführliche Retrospective gibt",
+          "en": "The Review may be left out if a detailed Retrospective takes place",
+          "correct": false,
+          "explanation": {
+            "de": "Beide Events haben einen eigenen Zweck.",
+            "en": "Both events have their own purpose."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Review braucht die Stakeholder, die Retrospective ist für das Scrum Team",
+          "en": "The Review needs the stakeholders, the Retrospective is for the Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Im einen Event geht es um das Produkt, im anderen um die Arbeitsweise.",
+            "en": "One event is about the product, the other about the way of working."
           }
         }
       ],

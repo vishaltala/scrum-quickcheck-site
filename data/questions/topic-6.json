@@ -299,7 +299,6 @@
     {
       "id": "T6-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Worauf konzentriert sich ein Scrum Team zu jedem Zeitpunkt?",
         "en": "What does a Scrum Team focus on at any one time?"
@@ -351,7 +350,6 @@
     {
       "id": "T6-08",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Innerhalb eines Scrum Teams gibt es keine Teilteams und keine Hierarchien.",
         "en": "True or false: There are no sub-teams or hierarchies within a Scrum Team."
@@ -383,7 +381,6 @@
     {
       "id": "T6-09",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Für welche produktbezogenen Aktivitäten ist das Scrum Team verantwortlich?",
         "en": "For which product-related activities is the Scrum Team responsible?"
@@ -435,7 +432,6 @@
     {
       "id": "T6-10",
       "type": "multiple_choice",
-      "use": "practice",
       "question": {
         "de": "Welche zwei Aussagen beschreiben ein interdisziplinäres Scrum Team richtig?",
         "en": "Which two statements describe a cross-functional Scrum Team correctly?"
@@ -479,6 +475,112 @@
           "explanation": {
             "de": "Dann würde dem Team eine nötige Fähigkeit fehlen.",
             "en": "Then a needed skill would be missing in the team."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Jede Funktion wartet auf eine externe Agentur, die das Design freigibt, weil im Scrum Team niemand UX beherrscht. Was ist langfristig der beste Schritt?",
+        "en": "Every feature waits for an external agency to approve the design, because nobody in the Scrum Team knows UX. What is the best step in the long run?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Design als eigene Phase einen Sprint vorher planen",
+          "en": "Plan the design one Sprint ahead as a separate phase",
+          "correct": false,
+          "explanation": {
+            "de": "Das schafft Übergaben, und die Abhängigkeit bleibt.",
+            "en": "This creates handovers, and the dependency remains."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Sprints verlängern, bis die Agentur so weit ist",
+          "en": "Extend the Sprints until the agency is ready",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints haben eine feste Länge, und die Ursache bliebe bestehen.",
+            "en": "Sprints have a fixed length, and the cause would remain."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die fehlende Fähigkeit im Team aufbauen",
+          "en": "Build up the missing skill within the team",
+          "correct": true,
+          "explanation": {
+            "de": "Ein interdisziplinäres Team hat alle Fähigkeiten, um in jedem Sprint Wert zu schaffen.",
+            "en": "A cross-functional team has all the skills needed to create value each Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Designarbeit aus der Definition of Done streichen",
+          "en": "Remove design work from the Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Das senkt die Qualität, statt das Problem zu lösen.",
+            "en": "That lowers the quality instead of solving the problem."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Das Increment eines Sprints erfüllt die Definition of Done, erweist sich aber als wenig nützlich. Wer ist für ein nützliches Increment verantwortlich?",
+        "en": "The Increment of a Sprint meets the Definition of Done but turns out to be of little use. Who is accountable for creating a useful Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner, der für den Wert verantwortlich ist",
+          "en": "The Product Owner, who is accountable for value",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner maximiert den Wert des Produkts, das Increment ist aber eine gemeinsame Verantwortung.",
+            "en": "The Product Owner maximizes the value of the product, but the Increment is a shared accountability."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers, die es gebaut haben",
+          "en": "The Developers, who built it",
+          "correct": false,
+          "explanation": {
+            "de": "Sie erstellen es, sind aber nicht allein verantwortlich.",
+            "en": "They create it, but they are not accountable alone."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master, der für die Effektivität verantwortlich ist",
+          "en": "The Scrum Master, who is accountable for effectiveness",
+          "correct": false,
+          "explanation": {
+            "de": "Effektivität heißt, die Arbeitsweise zu verbessern, nicht, allein für das Ergebnis einzustehen.",
+            "en": "Effectiveness means improving the way of working, not owning the result alone."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das gesamte Scrum Team",
+          "en": "The entire Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Das ganze Team ist in jedem Sprint für ein wertvolles, nützliches Increment verantwortlich.",
+            "en": "The whole team is accountable for a valuable, useful Increment every Sprint."
           }
         }
       ],

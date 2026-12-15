@@ -319,7 +319,6 @@
     {
       "id": "T7-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Was hat die Erfahrung laut Scrum Guide über kleinere Teams gezeigt?",
         "en": "What has experience shown about smaller teams, according to the Scrum Guide?"
@@ -371,7 +370,6 @@
     {
       "id": "T7-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Ein Scrum Team ist auf 16 Personen gewachsen, und jede Entscheidung dauert sehr lange. Was sollte es in Betracht ziehen?",
         "en": "A Scrum Team has grown to 16 people, and every decision takes very long. What should it consider?"
@@ -423,7 +421,6 @@
     {
       "id": "T7-09",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Die typische Größe von höchstens 10 Personen zählt nur die Developers.",
         "en": "True or false: The typical size of 10 or fewer people counts only the Developers."
@@ -455,7 +452,6 @@
     {
       "id": "T7-10",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Welches Artefakt enthält den Plan, den die Developers für den Sprint erstellen?",
         "en": "Which artifact contains the plan that the Developers create for the Sprint?"
@@ -503,6 +499,112 @@
         }
       ],
       "source_section": "Developers"
+    },
+    {
+      "id": "T7-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Developer mit Schwerpunkt Testen hat heute nichts mehr zu testen, aber das Sprint Goal ist gefährdet. Was passt am besten zu Scrum?",
+        "en": "A Developer who specializes in testing has nothing left to test today, but the Sprint Goal is at risk. What fits Scrum best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Bei anderer Arbeit helfen, die dem Sprint Goal dient",
+          "en": "Help with any other work that serves the Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Alle Developers verfolgen dasselbe Ziel, egal, was ihr Schwerpunkt ist.",
+            "en": "All Developers pursue the same goal, whatever their specialty."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Testfälle für den nächsten Sprint schreiben",
+          "en": "Write test cases for the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Das kann später nützen, hilft aber dem jetzt gefährdeten Ziel nicht.",
+            "en": "That may be useful later but does not help the goal that is at risk now."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Den Scrum Master um eine neue Aufgabe bitten",
+          "en": "Ask the Scrum Master for a new task",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master verteilt keine Arbeit.",
+            "en": "The Scrum Master does not assign work."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Warten, bis neue Arbeit testbereit ist",
+          "en": "Wait until new work is ready for testing",
+          "correct": false,
+          "explanation": {
+            "de": "Warten macht aus dem Testen eine eigene Phase.",
+            "en": "Waiting treats testing as a separate phase."
+          }
+        }
+      ],
+      "source_section": "Developers"
+    },
+    {
+      "id": "T7-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Der Scrum Master eines kleinen Teams arbeitet auch an Einträgen im Sprint Backlog. Was sagt der Scrum Guide dazu?",
+        "en": "The Scrum Master of a small team also works on items in the Sprint Backlog. What does the Scrum Guide say about this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist wegen eines Interessenkonflikts verboten",
+          "en": "It is forbidden because of a conflict of interest",
+          "correct": false,
+          "explanation": {
+            "de": "In der Praxis kann es schwierig sein, der Guide verbietet es aber nicht.",
+            "en": "It can be difficult in practice, but the guide does not forbid it."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist möglich, und die Person nimmt dann als Developer am Daily Scrum teil",
+          "en": "It is possible, and the person then joins the Daily Scrum as a Developer",
+          "correct": true,
+          "explanation": {
+            "de": "Dasselbe gilt für einen Product Owner, der an solchen Einträgen arbeitet.",
+            "en": "The same applies to a Product Owner who works on such items."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es ist für höchstens die Hälfte der Arbeitszeit erlaubt",
+          "en": "It is allowed for at most half of the working time",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Grenze nennt der Guide nicht.",
+            "en": "The guide names no such limit."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ist erlaubt, wenn der Product Owner die Verantwortung des Scrum Masters übernimmt",
+          "en": "It is allowed if the Product Owner takes over the Scrum Master's accountability",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master behält diese Verantwortung.",
+            "en": "The Scrum Master keeps this accountability."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
     }
   ]
 }

@@ -23,7 +23,7 @@ const examModes = [
 let selectedMode = examModes[3];
 let total = selectedMode.questions;
 let minutes = selectedMode.minutes;
-    const perTopic = await Promise.all(course.lessons.map(lesson => loadQuestions(lesson, "exam")));
+    const perTopic = await Promise.all(course.lessons.map(lesson => loadQuestions(lesson, true)));
     const pool = new Map(perTopic.flat().map(q => [q.id, q]));
     const main = h("div", { class: "exam" });
 

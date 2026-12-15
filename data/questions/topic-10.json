@@ -299,7 +299,6 @@
     {
       "id": "T10-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Stakeholder und Scrum Team kommunizieren nur über ein Ticketformular, und es gibt viele Missverständnisse. Was sollte der Scrum Master tun?",
         "en": "Stakeholders and the Scrum Team only communicate through a ticket form, and there are many misunderstandings. What should the Scrum Master do?"
@@ -351,7 +350,6 @@
     {
       "id": "T10-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Ein Stakeholder gibt den Developers immer wieder direkt neue Arbeit. Wie sollte der Scrum Master reagieren?",
         "en": "A stakeholder keeps giving new work directly to the Developers. How should the Scrum Master react?"
@@ -403,7 +401,6 @@
     {
       "id": "T10-09",
       "type": "multiple_choice",
-      "use": "practice",
       "question": {
         "de": "Welche zwei Dienste leistet der Scrum Master für die Organisation?",
         "en": "Which two services does the Scrum Master provide to the organization?"
@@ -455,7 +452,6 @@
     {
       "id": "T10-10",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Der Scrum Master unterstützt die Zusammenarbeit mit Stakeholdern, wenn es gewünscht oder nötig ist.",
         "en": "True or false: The Scrum Master helps with the collaboration with stakeholders if this is requested or needed."
@@ -479,6 +475,165 @@
           "explanation": {
             "de": "So dient der Scrum Master unter anderem dem Product Owner.",
             "en": "This is one of the ways in which the Scrum Master serves the Product Owner."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Mehrere Scrum Teams warten in jedem Sprint auf dasselbe Freigabegremium. Wie können die Scrum Masters am wirksamsten helfen?",
+        "en": "Several Scrum Teams wait in every Sprint for the same approval board. How can the Scrum Masters help most effectively?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "In jedem Sprint-Plan eine Wartezeit vorsehen",
+          "en": "Add a waiting period to every Sprint plan",
+          "correct": false,
+          "explanation": {
+            "de": "Das nimmt das Problem hin, statt es zu lösen.",
+            "en": "This accepts the problem instead of solving it."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Mit der Organisation den Freigabeprozess ändern",
+          "en": "Work with the organization to change the approval process",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum Masters dienen auch der Organisation und beseitigen dort Hürden.",
+            "en": "Scrum Masters also serve the organization and remove barriers there."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Anträge für alle Teams ausfüllen",
+          "en": "Fill in the applications for all teams",
+          "correct": false,
+          "explanation": {
+            "de": "Das macht das Warten etwas bequemer, es bleibt aber bestehen.",
+            "en": "This makes the waiting a bit more convenient, but it remains."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Den Teams raten, das Gremium zu ignorieren",
+          "en": "Tell the teams to ignore the board",
+          "correct": false,
+          "explanation": {
+            "de": "Regeln heimlich zu umgehen schadet Offenheit und Vertrauen.",
+            "en": "Bypassing rules in secret damages openness and trust."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Der Product Owner weiß nicht, wie man ein Product Goal formuliert. Wie unterstützt der Scrum Master am besten?",
+        "en": "The Product Owner does not know how to formulate a Product Goal. What is the best support from the Scrum Master?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Product Goal für den Product Owner schreiben",
+          "en": "Write the Product Goal for the Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde der Scrum Master eine Entscheidung des Product Owners übernehmen.",
+            "en": "Then the Scrum Master would take over a decision of the Product Owner."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Vorschlagen, vorerst ohne Product Goal zu arbeiten",
+          "en": "Suggest working without a Product Goal for now",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Goal ist das Commitment für das Product Backlog.",
+            "en": "The Product Goal is the commitment for the Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Techniken zeigen, um eines zu formulieren",
+          "en": "Show techniques for defining one",
+          "correct": true,
+          "explanation": {
+            "de": "Bei solchen Techniken zu helfen gehört zu den Diensten für den Product Owner.",
+            "en": "Helping to find such techniques is one of the services to the Product Owner."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Stakeholder über ein Ziel abstimmen lassen",
+          "en": "Let the stakeholders vote on a goal",
+          "correct": false,
+          "explanation": {
+            "de": "Sie können beitragen, verantwortlich ist aber der Product Owner.",
+            "en": "They can contribute, but the Product Owner is accountable."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-13",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Welche zwei Verhaltensweisen zeigen einen Scrum Master, der führt, indem er dient?",
+        "en": "Which two behaviors show a Scrum Master who leads by serving?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Technische Entscheidungen treffen, damit das Team keine Zeit verliert",
+          "en": "Making technical decisions so that the team loses no time",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Entscheidungen gehören den Developers.",
+            "en": "These decisions belong to the Developers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Fragen stellen, damit das Team selbst eine Lösung findet",
+          "en": "Asking questions so that the team finds its own solution",
+          "correct": true,
+          "explanation": {
+            "de": "Das stärkt das Selbstmanagement.",
+            "en": "This strengthens self-management."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Dem Product Owner schlechte Nachrichten verschweigen, um die Stimmung zu schützen",
+          "en": "Keeping bad news from the Product Owner to protect the mood",
+          "correct": false,
+          "explanation": {
+            "de": "Ohne Offenheit gibt es keine Transparenz.",
+            "en": "Without openness there is no transparency."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Auf Unternehmensregeln hinweisen, die empirisches Arbeiten erschweren",
+          "en": "Pointing out company rules that make empirical work harder",
+          "correct": true,
+          "explanation": {
+            "de": "Echte Führung heißt auch, unbequeme Themen in der Organisation anzusprechen.",
+            "en": "True leadership also means addressing uncomfortable topics in the organization."
           }
         }
       ],

@@ -299,7 +299,6 @@
     {
       "id": "T11-07",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Wie viele Events definiert Scrum, wenn man den Sprint mitzählt?",
         "en": "How many events does Scrum define, including the Sprint itself?"
@@ -351,7 +350,6 @@
     {
       "id": "T11-08",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Was ist jedes Event in Scrum?",
         "en": "What is every event in Scrum?"
@@ -403,7 +401,6 @@
     {
       "id": "T11-09",
       "type": "true_false",
-      "use": "practice",
       "question": {
         "de": "Richtig oder falsch: Das Sprint Planning darf früher enden, wenn sein Zweck erreicht ist.",
         "en": "True or false: Sprint Planning may end early if its purpose has been reached."
@@ -435,7 +432,6 @@
     {
       "id": "T11-10",
       "type": "single_choice",
-      "use": "practice",
       "question": {
         "de": "Ein Team möchte alle offenen Fehler vor der Veröffentlichung in einem eigenen „Hardening Sprint“ beheben. Warum passt das nicht zu Scrum?",
         "en": "A team wants to fix all open bugs in a special \"hardening Sprint\" before the release. Why does this not fit Scrum?"
@@ -479,6 +475,112 @@
           "explanation": {
             "de": "Jedes Increment muss die Definition of Done erfüllen.",
             "en": "Every Increment has to meet the Definition of Done."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T11-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Team arbeitet in Sprints von zwei Wochen. Was sagt der Scrum Guide 2020 über die Länge seines Sprint Plannings?",
+        "en": "A team works in two-week Sprints. What does the 2020 Scrum Guide say about the length of its Sprint Planning?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es dauert genau vier Stunden",
+          "en": "It is exactly four hours",
+          "correct": false,
+          "explanation": {
+            "de": "Viele rechnen so, der Guide nennt aber keine Formel.",
+            "en": "Many calculate it this way, but the guide gives no formula."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es dauert immer acht Stunden",
+          "en": "It is always eight hours",
+          "correct": false,
+          "explanation": {
+            "de": "Acht Stunden sind das Maximum bei einem einmonatigen Sprint.",
+            "en": "Eight hours is the maximum for a one-month Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es sind zwei Stunden pro Woche, also mindestens vier",
+          "en": "It is two hours per week, so four hours at least",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Mindestdauer gibt es nicht.",
+            "en": "There is no minimum length."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ist meist kürzer als acht Stunden",
+          "en": "It is usually shorter than eight hours",
+          "correct": true,
+          "explanation": {
+            "de": "Der Guide sagt nur, dass das Event bei kürzeren Sprints in der Regel kürzer ist.",
+            "en": "The guide only says that the event is usually shorter for shorter Sprints."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T11-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Zwei Tage vor dem Ende des Sprints ist das Sprint Goal erreicht, und alle ausgewählten Einträge sind fertig. Was passiert jetzt?",
+        "en": "Two days before the end of the Sprint, the Sprint Goal is reached and all selected items are done. What happens now?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Sprint endet, und der nächste beginnt sofort",
+          "en": "The Sprint ends, and the next one starts right away",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints haben eine feste Länge und werden nicht verkürzt, weil die Arbeit fertig ist.",
+            "en": "Sprints have a fixed length and are not shortened because work is finished."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Sprint läuft weiter, und die Developers klären mit dem Product Owner, was sinnvoll ist",
+          "en": "The Sprint continues, and the Developers decide with the Product Owner what is useful",
+          "correct": true,
+          "explanation": {
+            "de": "Sie können zum Beispiel einen weiteren Eintrag übernehmen oder Einträge verfeinern.",
+            "en": "They can take on another item or do refinement, for example."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner muss den Sprint abbrechen",
+          "en": "The Product Owner has to cancel the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Sprint kann abgebrochen werden, wenn sein Ziel hinfällig ist, nicht weil es erreicht wurde.",
+            "en": "A Sprint can be cancelled if its goal is obsolete, not because it was reached."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Sprint Review wird durch eine zusätzliche Veröffentlichung ersetzt",
+          "en": "The Sprint Review is replaced by an extra release",
+          "correct": false,
+          "explanation": {
+            "de": "Kein Event entfällt. Veröffentlichen kann man ohnehin jederzeit.",
+            "en": "No event is dropped. A release is possible at any time anyway."
           }
         }
       ],
