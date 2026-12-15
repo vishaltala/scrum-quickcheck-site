@@ -1,0 +1,413 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    2.88,
+    "Topic five: the Scrum artifacts."
+   ],
+   [
+    2.88,
+    6.51,
+    "Scrum's artifacts represent work or value."
+   ],
+   [
+    6.51,
+    16.42,
+    "They are designed to maximize transparency of key information, so everyone inspecting them has the same basis for adaptation."
+   ],
+   [
+    16.42,
+    23.92,
+    "Remember: artifacts mainly serve transparency, events mainly serve inspection and adaptation."
+   ]
+  ],
+  [
+   [
+    24.27,
+    29.48,
+    "There are exactly three artifacts, and each one contains a commitment."
+   ],
+   [
+    29.48,
+    33.12,
+    "For the Product Backlog it is the Product Goal."
+   ],
+   [
+    33.12,
+    36.62,
+    "For the Sprint Backlog it is the Sprint Goal."
+   ],
+   [
+    36.62,
+    40.26,
+    "For the Increment it is the Definition of Done."
+   ],
+   [
+    40.26,
+    42.8,
+    "Memory trick: goal, goal, done."
+   ],
+   [
+    42.8,
+    48.22,
+    "The commitment gives each artifact a target, so progress can be measured."
+   ],
+   [
+    48.22,
+    53.37,
+    "These commitments exist to reinforce empiricism and the Scrum values."
+   ]
+  ],
+  [
+   [
+    53.72,
+    58.66,
+    "Exam traps: the commitment for the Increment is the Sprint Goal?"
+   ],
+   [
+    58.66,
+    61.62,
+    "False, it is the Definition of Done."
+   ],
+   [
+    61.62,
+    64.86,
+    "The Product Goal is a separate artifact?"
+   ],
+   [
+    64.86,
+    65.71,
+    "False."
+   ],
+   [
+    65.71,
+    69.38,
+    "It is a commitment inside the Product Backlog."
+   ],
+   [
+    69.38,
+    72.2,
+    "Scrum has exactly three artifacts."
+   ]
+  ],
+  [
+   [
+    72.55,
+    79.66,
+    "The Product Backlog is an emergent, ordered list of what is needed to improve the product."
+   ],
+   [
+    79.66,
+    84.62,
+    "It is the single source of work undertaken by the Scrum Team."
+   ],
+   [
+    84.62,
+    88.7,
+    "Emergent means it grows and changes all the time."
+   ],
+   [
+    88.7,
+    94.18,
+    "Ordered means a clear one, two, three, ordered by the Product Owner."
+   ]
+  ],
+  [
+   [
+    94.53,
+    97.55,
+    "Single source means no side lists."
+   ],
+   [
+    97.55,
+    106.55,
+    "Bad: a Product Backlog in one tool, a spreadsheet of urgent hotline bugs, and manager emails with small requests."
+   ],
+   [
+    106.55,
+    111.08,
+    "Nobody knows the real order, and transparency is gone."
+   ],
+   [
+    111.08,
+    119.47,
+    "Good: bugs, requests, hotline issues and ideas all go into one Product Backlog, ordered together by Lena."
+   ]
+  ],
+  [
+   [
+    119.82,
+    125.9,
+    "Exam traps: bugs are tracked in a separate list outside the Product Backlog?"
+   ],
+   [
+    125.9,
+    127.09,
+    "Not Scrum."
+   ],
+   [
+    127.09,
+    130.87,
+    "The Product Backlog is complete at the start?"
+   ],
+   [
+    130.87,
+    132.95,
+    "False, it is emergent."
+   ]
+  ],
+  [
+   [
+    133.3,
+    142.89,
+    "Product Backlog items that can be done by the Scrum Team within one Sprint are deemed ready for selection in Sprint Planning."
+   ],
+   [
+    142.89,
+    147.42,
+    "Build the complete digital key ecosystem is far too big."
+   ],
+   [
+    147.42,
+    154.37,
+    "Driver can share the key with one family member for twenty-four hours fits in one Sprint."
+   ],
+   [
+    154.37,
+    156.13,
+    "That one is ready."
+   ],
+   [
+    156.13,
+    160.88,
+    "Exam trap: a Definition of Ready is not in the Scrum Guide."
+   ],
+   [
+    160.88,
+    164.32,
+    "Teams may use it, but it is not required."
+   ]
+  ],
+  [
+   [
+    164.67,
+    170.67,
+    "Three artifacts, goal goal done, and one emergent, ordered Product Backlog."
+   ],
+   [
+    170.67,
+    173.94,
+    "Next: refinement and the Product Goal."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    2.33,
+    "Thema fünf: die Scrum-Artefakte."
+   ],
+   [
+    2.33,
+    6.13,
+    "Die Artefakte von Scrum repräsentieren Arbeit oder Wert."
+   ],
+   [
+    6.13,
+    11.65,
+    "Sie sind darauf ausgelegt, die Transparenz von Schlüsselinformationen zu maximieren."
+   ],
+   [
+    11.65,
+    16.68,
+    "Somit haben alle, die sie überprüfen, die gleiche Grundlage für Anpassungen."
+   ],
+   [
+    16.68,
+    23.92,
+    "Denke daran: Artefakte dienen hauptsächlich der Transparenz, Events hauptsächlich der Überprüfung und Anpassung."
+   ]
+  ],
+  [
+   [
+    24.27,
+    28.83,
+    "Es gibt genau drei Artefakte, und jedes enthält eine Verpflichtung."
+   ],
+   [
+    28.83,
+    32.2,
+    "Für das Product Backlog ist es das Product Goal."
+   ],
+   [
+    32.2,
+    35.45,
+    "Für das Sprint Backlog ist es das Sprint Goal."
+   ],
+   [
+    35.45,
+    38.82,
+    "Für das Increment ist es die Definition of Done."
+   ],
+   [
+    38.82,
+    41.69,
+    "Merksatz auf Englisch: Goal, Goal, Done."
+   ],
+   [
+    41.69,
+    48.25,
+    "Die Verpflichtung gibt jedem Artefakt ein Ziel, anhand dessen der Fortschritt gemessen werden kann."
+   ],
+   [
+    48.25,
+    53.37,
+    "Diese Verpflichtungen existieren, um Empirie und die Scrum-Werte zu stärken."
+   ]
+  ],
+  [
+   [
+    53.72,
+    58.78,
+    "Prüfungsfallen: Die Verpflichtung für das Increment ist das Sprint Goal?"
+   ],
+   [
+    58.78,
+    61.63,
+    "Falsch, es ist die Definition of Done."
+   ],
+   [
+    61.63,
+    64.87,
+    "Das Product Goal ist ein separates Artefakt?"
+   ],
+   [
+    64.87,
+    65.72,
+    "Falsch."
+   ],
+   [
+    65.72,
+    69.8,
+    "Es ist eine Verpflichtung innerhalb des Product Backlogs."
+   ],
+   [
+    69.8,
+    72.2,
+    "Scrum hat genau drei Artefakte."
+   ]
+  ],
+  [
+   [
+    72.55,
+    80.24,
+    "Das Product Backlog ist eine emergente, geordnete Liste der Dinge, die zur Verbesserung des Produkts benötigt werden."
+   ],
+   [
+    80.24,
+    85.3,
+    "Es ist die einzige Quelle von Arbeit, die vom Scrum Team durchgeführt wird."
+   ],
+   [
+    85.3,
+    89.18,
+    "Emergent bedeutet, es wächst und verändert sich ständig."
+   ],
+   [
+    89.18,
+    94.18,
+    "Geordnet bedeutet ein klares eins, zwei, drei, geordnet vom Product Owner."
+   ]
+  ],
+  [
+   [
+    94.53,
+    97.77,
+    "Einzige Quelle bedeutet keine Nebenlisten."
+   ],
+   [
+    97.77,
+    106.73,
+    "Schlecht: ein Product Backlog in einem Tool, eine Tabelle mit dringenden Hotline-Bugs und Manager-E-Mails mit kleinen Anfragen."
+   ],
+   [
+    106.73,
+    111.52,
+    "Niemand kennt die echte Reihenfolge, und die Transparenz ist weg."
+   ],
+   [
+    111.52,
+    119.47,
+    "Gut: Bugs, Anfragen, Hotline-Probleme und Ideen kommen alle in ein Product Backlog, gemeinsam geordnet von Lena."
+   ]
+  ],
+  [
+   [
+    119.82,
+    126.39,
+    "Prüfungsfallen: Bugs werden in einer separaten Liste außerhalb des Product Backlogs verfolgt?"
+   ],
+   [
+    126.39,
+    127.51,
+    "Kein Scrum."
+   ],
+   [
+    127.51,
+    130.96,
+    "Das Product Backlog ist am Anfang vollständig?"
+   ],
+   [
+    130.96,
+    132.95,
+    "Falsch, es ist emergent."
+   ]
+  ],
+  [
+   [
+    133.3,
+    142.45,
+    "Product Backlog Items, die vom Scrum Team innerhalb eines Sprints erledigt werden können, gelten als bereit für die Auswahl im Sprint Planning."
+   ],
+   [
+    142.45,
+    147.06,
+    "Das komplette digitale Schlüssel-Ökosystem zu bauen ist viel zu groß."
+   ],
+   [
+    147.06,
+    154.68,
+    "Der Fahrer kann den Schlüssel für vierundzwanzig Stunden mit einem Familienmitglied teilen, das passt in einen Sprint."
+   ],
+   [
+    154.68,
+    155.97,
+    "Das ist bereit."
+   ],
+   [
+    155.97,
+    160.45,
+    "Prüfungsfalle: Eine Definition of Ready steht nicht im Scrum Guide."
+   ],
+   [
+    160.45,
+    164.32,
+    "Teams dürfen sie nutzen, aber sie ist nicht erforderlich."
+   ]
+  ],
+  [
+   [
+    164.67,
+    170.42,
+    "Drei Artefakte, Goal Goal Done, und ein emergentes, geordnetes Product Backlog."
+   ],
+   [
+    170.42,
+    173.94,
+    "Als Nächstes: Refinement und das Product Goal."
+   ]
+  ]
+ ]
+}

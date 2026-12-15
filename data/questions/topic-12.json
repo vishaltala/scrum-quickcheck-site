@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-12",
+  "topic": "Rules During the Sprint",
+  "topic_de": "Regeln während des Sprints",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T12-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer ist befugt, einen Sprint abzubrechen?",
+        "en": "Who has the authority to cancel a Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master kann beraten, ihn aber nicht abbrechen.",
+            "en": "The Scrum Master can give advice but cannot cancel it."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers",
+          "en": "The Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Sie können sagen, dass das Ziel hinfällig scheint. Abbrechen können sie den Sprint nicht.",
+            "en": "They can say that the goal seems obsolete. They cannot cancel the Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Nur der Product Owner kann einen Sprint abbrechen.",
+            "en": "Only the Product Owner can cancel a Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Management",
+          "en": "The management",
+          "correct": false,
+          "explanation": {
+            "de": "Das Management kann den Product Owner beeinflussen, den Sprint aber nicht abbrechen.",
+            "en": "Management can influence the Product Owner but not cancel the Sprint."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Welche Situation ist ein Grund, einen Sprint abzubrechen?",
+        "en": "Which situation is a reason to cancel a Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Team ist im Rückstand",
+          "en": "The team is behind schedule",
+          "correct": false,
+          "explanation": {
+            "de": "Stattdessen lässt sich der Umfang mit dem Product Owner neu verhandeln.",
+            "en": "The scope can be renegotiated with the Product Owner instead."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Sprint Goal ist hinfällig geworden",
+          "en": "The Sprint Goal has become obsolete",
+          "correct": true,
+          "explanation": {
+            "de": "Das ist der einzige Grund, den der Scrum Guide nennt.",
+            "en": "This is the only reason named in the Scrum Guide."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zwei Developers sind krank",
+          "en": "Two Developers are ill",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team passt seinen Plan an. Der Sprint läuft weiter.",
+            "en": "The team adapts its plan. The Sprint continues."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein Stakeholder hat eine neue Idee",
+          "en": "A stakeholder has a new idea",
+          "correct": false,
+          "explanation": {
+            "de": "Die Idee kann ins Product Backlog.",
+            "en": "The idea can go into the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-03",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Sobald der Sprint begonnen hat, kann sich sein Umfang nicht mehr ändern.",
+        "en": "True or false: Once the Sprint has started, its scope can no longer change."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden. Nur das Sprint Goal darf nicht gefährdet werden.",
+            "en": "Scope may be clarified and renegotiated with the Product Owner. Only the Sprint Goal must not be endangered."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden. Nur das Sprint Goal darf nicht gefährdet werden.",
+            "en": "Scope may be clarified and renegotiated with the Product Owner. Only the Sprint Goal must not be endangered."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Regeln gelten während eines Sprints?",
+        "en": "Which two rules apply during a Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Qualität sinkt nicht",
+          "en": "Quality does not decrease",
+          "correct": true,
+          "explanation": {
+            "de": "Tests wegzulassen, um einen Termin zu halten, ist nicht erlaubt.",
+            "en": "Skipping tests to meet a date is not allowed."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Backlog wird nach Bedarf verfeinert",
+          "en": "The Product Backlog is refined as needed",
+          "correct": true,
+          "explanation": {
+            "de": "Refinement darf auch während des laufenden Sprints stattfinden.",
+            "en": "Refinement may also happen while the Sprint is running."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Sprint Goal wird jede Woche angepasst",
+          "en": "The Sprint Goal is adjusted every week",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Goal steht fest. Flexibel ist die Arbeit.",
+            "en": "The Sprint Goal stays fixed. The work is flexible."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Führungskräfte dürfen jederzeit dringende Arbeit hinzufügen",
+          "en": "Managers may add urgent work at any time",
+          "correct": false,
+          "explanation": {
+            "de": "Nur die Developers ändern das Sprint Backlog, und das Ziel darf nicht gefährdet werden.",
+            "en": "Only the Developers change the Sprint Backlog, and the goal must stay safe."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Was kann passieren, wenn ein Sprint zu lang ist?",
+        "en": "What can happen if a Sprint is too long?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Daily Scrum wird länger",
+          "en": "The Daily Scrum becomes longer",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum dauert immer 15 Minuten.",
+            "en": "The Daily Scrum always takes 15 minutes."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Definition of Done gilt nicht mehr",
+          "en": "The Definition of Done no longer applies",
+          "correct": false,
+          "explanation": {
+            "de": "Sie gilt in jedem Sprint, egal wie lang er ist.",
+            "en": "It applies in every Sprint, whatever its length."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Team darf das Sprint Review weglassen",
+          "en": "The team may leave out the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Kein Event darf wegfallen.",
+            "en": "No event may be left out."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Sprint Goal wird ungültig, und das Risiko steigt",
+          "en": "The Sprint Goal becomes invalid and risk increases",
+          "correct": true,
+          "explanation": {
+            "de": "Auch die Komplexität kann steigen. Kürzere Sprints bringen mehr Lernzyklen.",
+            "en": "Complexity may rise as well. Shorter Sprints create more learning cycles."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Was sagt der Scrum Guide zu Burn-down-Charts?",
+        "en": "What does the Scrum Guide say about burn-down charts?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie können nützlich sein, ersetzen aber keine Empirie",
+          "en": "They can be useful but do not replace empiricism",
+          "correct": true,
+          "explanation": {
+            "de": "Nur was bereits geschehen ist, darf Grundlage für Entscheidungen über die Zukunft sein.",
+            "en": "Only what has already happened may be used for decisions about the future."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie sind in jedem Sprint vorgeschrieben",
+          "en": "They are mandatory in every Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum schreibt kein bestimmtes Chart vor.",
+            "en": "Scrum does not require any particular chart."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sie gehören zu den Scrum-Artefakten",
+          "en": "They are one of the Scrum artifacts",
+          "correct": false,
+          "explanation": {
+            "de": "Die drei Artefakte sind Product Backlog, Sprint Backlog und Increment.",
+            "en": "The three artifacts are the Product Backlog, the Sprint Backlog and the Increment."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Scrum Master muss sie täglich aktualisieren",
+          "en": "The Scrum Master must update them daily",
+          "correct": false,
+          "explanation": {
+            "de": "Niemand ist verpflichtet, ein solches Chart zu führen.",
+            "en": "Nobody is obliged to keep such a chart."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    }
+  ]
+}

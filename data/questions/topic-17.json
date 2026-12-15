@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-17",
+  "topic": "Artifacts and the Product Backlog",
+  "topic_de": "Artefakte und das Product Backlog",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T17-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Welches Commitment gehört zum Increment?",
+        "en": "Which commitment belongs to the Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Goal",
+          "en": "The Sprint Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist das Commitment zum Sprint Backlog.",
+            "en": "This is the commitment for the Sprint Backlog."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Goal",
+          "en": "The Product Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist das Commitment zum Product Backlog.",
+            "en": "This is the commitment for the Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Definition of Done",
+          "en": "The Definition of Done",
+          "correct": true,
+          "explanation": {
+            "de": "Sie beschreibt, welche Qualität das Increment haben muss.",
+            "en": "It describes the quality the Increment must have."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Akzeptanzkriterien",
+          "en": "The acceptance criteria",
+          "correct": false,
+          "explanation": {
+            "de": "Akzeptanzkriterien definiert der Scrum Guide nicht.",
+            "en": "The Scrum Guide does not define acceptance criteria."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Das Product Backlog muss vollständig sein, bevor der erste Sprint beginnt.",
+        "en": "True or false: The Product Backlog must be complete before the first Sprint starts."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Backlog ist emergent. Es wächst und verändert sich, solange es das Produkt gibt.",
+            "en": "The Product Backlog is emergent. It grows and changes as long as the product exists."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Das Product Backlog ist emergent. Es wächst und verändert sich, solange es das Produkt gibt.",
+            "en": "The Product Backlog is emergent. It grows and changes as long as the product exists."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T17-03",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen beschreiben das Product Backlog?",
+        "en": "Which two statements describe the Product Backlog?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist eine geordnete Liste",
+          "en": "It is an ordered list",
+          "correct": true,
+          "explanation": {
+            "de": "Für die Reihenfolge ist der Product Owner verantwortlich.",
+            "en": "The Product Owner is accountable for the order."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist die einzige Quelle für die Arbeit des Scrum Teams",
+          "en": "It is the single source of work for the Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Es gibt keine Nebenlisten.",
+            "en": "There are no side lists."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es enthält nur neue Features, keine Bugs",
+          "en": "It contains only new features, no bugs",
+          "correct": false,
+          "explanation": {
+            "de": "Bugs gehören in dieselbe Liste.",
+            "en": "Bugs belong in the same list."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es steht für das ganze Jahr fest",
+          "en": "It is fixed for the whole year",
+          "correct": false,
+          "explanation": {
+            "de": "Es ändert sich, sobald man etwas Neues lernt.",
+            "en": "It changes whenever the team learns something new."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T17-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Dringende Bugs stehen in einer Tabelle, kleine Wünsche kommen per E-Mail. Was ist das Hauptproblem?",
+        "en": "Urgent bugs are kept in a spreadsheet and small requests arrive by email. What is the main problem?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Tabellen sind in Scrum verboten",
+          "en": "Spreadsheets are forbidden in Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum schreibt keine Werkzeuge vor.",
+            "en": "Scrum does not prescribe tools."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Niemand sieht die wirkliche Reihenfolge der gesamten Arbeit",
+          "en": "Nobody can see the real order of all the work",
+          "correct": true,
+          "explanation": {
+            "de": "Mehrere Listen zerstören die Transparenz. Alle Arbeit gehört in ein Product Backlog.",
+            "en": "Several lists destroy transparency. All work belongs in one Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master sollte die Tabelle pflegen",
+          "en": "The Scrum Master should manage the spreadsheet",
+          "correct": false,
+          "explanation": {
+            "de": "Eine andere Zuständigkeit löst das Problem mehrerer Listen nicht.",
+            "en": "Another keeper does not solve the problem of several lists."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Bugs dürfen während eines Sprints nicht behoben werden",
+          "en": "Bugs may not be fixed during a Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Bugs in einem Sprint zu beheben ist erlaubt.",
+            "en": "Fixing bugs in a Sprint is allowed."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T17-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Wann ist ein Product-Backlog-Eintrag bereit für die Auswahl im Sprint Planning?",
+        "en": "When is a Product Backlog item ready for selection in Sprint Planning?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Wenn das Scrum Team ihn innerhalb eines Sprints fertigstellen kann",
+          "en": "When the Scrum Team can get it done within one Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Refinement hilft, diesen Zustand zu erreichen.",
+            "en": "Refinement helps items reach this state."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Wenn er die vorgeschriebene Definition of Ready erfüllt",
+          "en": "When it meets the mandatory Definition of Ready",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Definition of Ready kommt im Scrum Guide nicht vor.",
+            "en": "The Scrum Guide does not mention a Definition of Ready."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wenn er in Story Points geschätzt ist",
+          "en": "When it has been estimated in Story Points",
+          "correct": false,
+          "explanation": {
+            "de": "Story Points sind optional.",
+            "en": "Story Points are optional."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Wenn das Management ihn genehmigt hat",
+          "en": "When the management has approved it",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Genehmigung gibt es in Scrum nicht.",
+            "en": "Scrum has no such approval."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T17-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie hängen Product Goal und Product Backlog zusammen?",
+        "en": "How does the Product Goal relate to the Product Backlog?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist ein viertes, eigenes Artefakt",
+          "en": "It is a fourth, separate artifact",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum hat genau drei Artefakte.",
+            "en": "Scrum has exactly three artifacts."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ersetzt in kleinen Teams das Product Backlog",
+          "en": "It replaces the Product Backlog in small teams",
+          "correct": false,
+          "explanation": {
+            "de": "Beide werden in jedem Team gebraucht.",
+            "en": "Both are needed in every team."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es wird in jedem Sprint Planning neu erstellt",
+          "en": "It is created again in every Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Das gilt für das Sprint Goal.",
+            "en": "That applies to the Sprint Goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ist das Commitment im Product Backlog",
+          "en": "It is the commitment in the Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Das übrige Product Backlog entsteht, um festzulegen, was dieses Ziel erfüllt.",
+            "en": "The rest of the Product Backlog emerges to define what will fulfill it."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    }
+  ]
+}

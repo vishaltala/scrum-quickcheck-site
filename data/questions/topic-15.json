@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-15",
+  "topic": "The Sprint Review",
+  "topic_de": "Das Sprint Review",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T15-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was ist der Zweck des Sprint Reviews?",
+        "en": "What is the purpose of the Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Ergebnis des Sprints zu überprüfen und künftige Anpassungen festzulegen",
+          "en": "To inspect the outcome of the Sprint and determine future adaptations",
+          "correct": true,
+          "explanation": {
+            "de": "Das tun Scrum Team und Stakeholder gemeinsam.",
+            "en": "The Scrum Team and stakeholders do this together."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Increment formal abnehmen zu lassen",
+          "en": "To get formal approval for the Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Eine formale Abnahme durch Stakeholder gibt es in Scrum nicht.",
+            "en": "Scrum has no formal approval by stakeholders."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Arbeitsweise des Teams zu verbessern",
+          "en": "To improve the way the team works",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist der Zweck der Sprint Retrospective.",
+            "en": "This is the purpose of the Sprint Retrospective."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Den Plan für den nächsten Sprint zu erstellen",
+          "en": "To create the plan for the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Das passiert im Sprint Planning.",
+            "en": "This happens in Sprint Planning."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Das Team darf ein Increment erst nach dem Sprint Review ausliefern.",
+        "en": "True or false: The team may only release an Increment after the Sprint Review."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Review ist nie eine Freigabestelle. Fertige Arbeit darf auch früher ausgeliefert werden.",
+            "en": "The Sprint Review is never a gate to releasing value. Done work may be released earlier."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Review ist nie eine Freigabestelle. Fertige Arbeit darf auch früher ausgeliefert werden.",
+            "en": "The Sprint Review is never a gate to releasing value. Done work may be released earlier."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Feature funktioniert fast, erfüllt aber die Definition of Done nicht. Ein Stakeholder möchte es im Sprint Review sehen. Was ist richtig?",
+        "en": "A feature almost works but does not meet the Definition of Done. A stakeholder would like to see it at the Sprint Review. What is correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es zeigen, weil der Stakeholder darum gebeten hat",
+          "en": "Show it, because the stakeholder asked for it",
+          "correct": false,
+          "explanation": {
+            "de": "Die Definition of Done gilt unabhängig von Wünschen.",
+            "en": "The Definition of Done applies regardless of wishes."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es zeigen und als zu 90 % fertig kennzeichnen",
+          "en": "Show it and mark it as 90% done",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit ist entweder fertig oder nicht fertig.",
+            "en": "Work is either done or not done."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es nicht zeigen",
+          "en": "Do not present it",
+          "correct": true,
+          "explanation": {
+            "de": "Nicht fertige Arbeit wird weder ausgeliefert noch gezeigt.",
+            "en": "Work that is not done is neither released nor presented."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Definition of Done für dieses Feature senken",
+          "en": "Lower the Definition of Done for this feature",
+          "correct": false,
+          "explanation": {
+            "de": "Die Qualität sinkt nicht.",
+            "en": "Quality does not decrease."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Im Sprint Review berichtet der Vertrieb, dass ein Wettbewerber ein neues Feature anbietet. Was ist eine passende Reaktion?",
+        "en": "At the Sprint Review, Sales reports that a competitor has launched a new feature. What is a fitting reaction?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ignorieren, weil nur die fertige Arbeit Thema ist",
+          "en": "Ignore it, because only the finished work is discussed",
+          "correct": false,
+          "explanation": {
+            "de": "Veränderungen im Umfeld gehören zum Review.",
+            "en": "Changes in the environment are part of the Review."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Gemeinsam darüber sprechen und bei Bedarf das Product Backlog anpassen",
+          "en": "Discuss it together and adjust the Product Backlog if needed",
+          "correct": true,
+          "explanation": {
+            "de": "So fließen neue Chancen in die nächsten Schritte ein.",
+            "en": "This is how new opportunities influence the next steps."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Vertrieb nimmt das Feature in das nächste Sprint Backlog auf",
+          "en": "Sales adds the feature to the next Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Backlog erstellen die Developers.",
+            "en": "The Developers create the Sprint Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Scrum Master entscheidet, ob das Feature übernommen wird",
+          "en": "The Scrum Master decides whether to copy the feature",
+          "correct": false,
+          "explanation": {
+            "de": "Über das Product Backlog entscheidet der Product Owner.",
+            "en": "The Product Owner decides about the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-05",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen zum Sprint Review sind richtig?",
+        "en": "Which two statements about the Sprint Review are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist eine Arbeitssitzung",
+          "en": "It is a working session",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team sollte es nicht auf eine Präsentation beschränken.",
+            "en": "The team should avoid limiting it to a presentation."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es dauert bei einem einmonatigen Sprint höchstens vier Stunden",
+          "en": "It takes a maximum of four hours for a one-month Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Bei kürzeren Sprints ist es in der Regel kürzer.",
+            "en": "For shorter Sprints it is usually shorter."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es ist das letzte Event des Sprints",
+          "en": "It is the last event of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist das vorletzte. Die Retrospective schließt den Sprint ab.",
+            "en": "It is the second to last. The Retrospective concludes the Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur das Scrum Team nimmt teil",
+          "en": "Only the Scrum Team attends",
+          "correct": false,
+          "explanation": {
+            "de": "Auch wichtige Stakeholder nehmen teil.",
+            "en": "Key stakeholders take part too."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Welches Artefakt kann infolge des Sprint Reviews angepasst werden?",
+        "en": "Which artifact may be adjusted as a result of the Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Backlog des laufenden Sprints",
+          "en": "The Sprint Backlog of the current Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Der Sprint ist zu diesem Zeitpunkt fast vorbei.",
+            "en": "The Sprint is almost over at this point."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das gerade gezeigte Increment",
+          "en": "The Increment that was just presented",
+          "correct": false,
+          "explanation": {
+            "de": "Das Increment wird überprüft, nicht verändert.",
+            "en": "The Increment is inspected, not changed."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Keines, das Review dient nur der Information",
+          "en": "None, the Review is only for information",
+          "correct": false,
+          "explanation": {
+            "de": "Das Review soll zu Anpassungen führen.",
+            "en": "The Review should lead to adaptations."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Product Backlog",
+          "en": "The Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Es kann angepasst werden, um neue Chancen zu nutzen.",
+            "en": "It can be adjusted to meet new opportunities."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    }
+  ]
+}

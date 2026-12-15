@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-18",
+  "topic": "Refinement and the Product Goal",
+  "topic_de": "Refinement und das Product Goal",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T18-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was ist Product Backlog Refinement?",
+        "en": "What is Product Backlog refinement?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Event mit zwei Stunden Timebox",
+          "en": "An event with a two-hour timebox",
+          "correct": false,
+          "explanation": {
+            "de": "Refinement ist kein Event und hat keine Timebox.",
+            "en": "Refinement is not an event and has no timebox."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Einträge zerlegen und genauer beschreiben",
+          "en": "Breaking down items and defining them further",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team ergänzt Details wie Beschreibung, Reihenfolge und Größe.",
+            "en": "The team adds details such as a description, order and size."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Freigabe von Einträgen durch die Stakeholder",
+          "en": "Approval of items by the stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder geben keine Einträge frei.",
+            "en": "Stakeholders do not approve items."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine Aufgabe des Scrum Masters vor dem Sprint Planning",
+          "en": "A task for the Scrum Master before Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master kann helfen, aber es ist nicht allein seine Aufgabe.",
+            "en": "The Scrum Master may help, but this is not their task alone."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer ist für das Schätzen der Product-Backlog-Einträge zuständig?",
+        "en": "Who is responsible for sizing Product Backlog items?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner darf die Developers beeinflussen, schätzt aber nicht selbst.",
+            "en": "The Product Owner may influence the Developers but does not size the items."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master kann Techniken vermitteln, schätzt aber nicht selbst.",
+            "en": "The Scrum Master can coach techniques but does not size the items."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Stakeholder, der den Eintrag möchte",
+          "en": "The stakeholder who wants the item",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder erledigen die Arbeit nicht.",
+            "en": "Stakeholders do not do the work."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Developers, die die Arbeit erledigen",
+          "en": "The Developers who will do the work",
+          "correct": true,
+          "explanation": {
+            "de": "Sie wissen am besten, wie viel Arbeit darin steckt.",
+            "en": "They know best how much work it takes."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-03",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Ein Scrum Team kann gleichzeitig an mehreren Product Goals arbeiten.",
+        "en": "True or false: A Scrum Team can work on several Product Goals at the same time."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team muss ein Product Goal erreichen oder aufgeben, bevor es das nächste angeht.",
+            "en": "The team must fulfill or abandon one Product Goal before taking on the next."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team muss ein Product Goal erreichen oder aufgeben, bevor es das nächste angeht.",
+            "en": "The team must fulfill or abandon one Product Goal before taking on the next."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
+    },
+    {
+      "id": "T18-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen zum Product Goal sind richtig?",
+        "en": "Which two statements about the Product Goal are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es beschreibt einen künftigen Zustand des Produkts",
+          "en": "It describes a future state of the product",
+          "correct": true,
+          "explanation": {
+            "de": "Das Scrum Team kann seine Planung darauf ausrichten.",
+            "en": "The Scrum Team can plan against this target."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist das langfristige Ziel des Scrum Teams",
+          "en": "It is the long-term objective for the Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Das kurzfristige Ziel ist das Sprint Goal.",
+            "en": "The short-term objective is the Sprint Goal."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es ist Teil des Sprint Backlogs",
+          "en": "It is part of the Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist Teil des Product Backlogs.",
+            "en": "It is part of the Product Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ändert sich mit jedem Sprint",
+          "en": "It changes with every Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Es bleibt, bis es erreicht oder aufgegeben wird.",
+            "en": "It stays until it is fulfilled or abandoned."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
+    },
+    {
+      "id": "T18-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Mitten im Sprint kommt ein neues Gesetz, das das Produkt betrifft. Wann darf ein passender Eintrag ins Product Backlog?",
+        "en": "A new law appears in the middle of a Sprint and affects the product. When may a matching item be added to the Product Backlog?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Erst nach dem Sprint Review",
+          "en": "Only after the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Backlog ist während des Sprints nicht gesperrt.",
+            "en": "The Product Backlog is not locked during the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Erst im nächsten Sprint Planning",
+          "en": "Only in the next Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Für neue Einträge gibt es keinen festen Termin.",
+            "en": "There is no fixed date for new items."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Jederzeit",
+          "en": "At any time",
+          "correct": true,
+          "explanation": {
+            "de": "Das Product Backlog ist emergent und kann sich jederzeit ändern.",
+            "en": "The Product Backlog is emergent and can change at any moment."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Erst wenn das aktuelle Product Goal erreicht ist",
+          "en": "Only once the current Product Goal is fulfilled",
+          "correct": false,
+          "explanation": {
+            "de": "Neue Einträge hängen davon nicht ab.",
+            "en": "New items are independent of this."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Was davon kann in Scrum ein Produkt sein?",
+        "en": "Which of these can be a product in Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Eine Dienstleistung, ein Gegenstand oder etwas Abstrakteres",
+          "en": "A service, a physical object or something more abstract",
+          "correct": true,
+          "explanation": {
+            "de": "Entscheidend ist, dass es Wert liefert und eine klare Grenze hat.",
+            "en": "What matters is that it delivers value and has a clear boundary."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur Software",
+          "en": "Only software",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum wird heute weit über Software hinaus eingesetzt.",
+            "en": "Scrum is used far beyond software today."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur Dinge, die an externe Kunden verkauft werden",
+          "en": "Only things that are sold to customers outside the company",
+          "correct": false,
+          "explanation": {
+            "de": "Produkte können auch interne Nutzer haben.",
+            "en": "Products can also have users inside the company."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Jedes Projekt mit einem Enddatum",
+          "en": "Any project with an end date",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Produkt ist ein Mittel, um Wert zu liefern, und kein Zeitraum.",
+            "en": "A product is a vehicle to deliver value, not a time period."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
+    }
+  ]
+}

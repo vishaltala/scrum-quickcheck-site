@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-21",
+  "topic": "The Increment and the Definition of Done",
+  "topic_de": "Das Increment und die Definition of Done",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T21-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wann entsteht ein Increment?",
+        "en": "When is an Increment born?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Am Ende des Sprint Reviews",
+          "en": "At the end of the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Increment kann lange vor dem Review existieren.",
+            "en": "An Increment can exist long before the Review."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Wenn der Product Owner es abnimmt",
+          "en": "When the Product Owner approves it",
+          "correct": false,
+          "explanation": {
+            "de": "Einen solchen Abnahmeschritt gibt es in Scrum nicht.",
+            "en": "Scrum has no such approval step."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wenn alle Einträge des Sprints fertig sind",
+          "en": "When all items of the Sprint are finished",
+          "correct": false,
+          "explanation": {
+            "de": "Ein fertiger Eintrag genügt.",
+            "en": "One finished item is enough."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Wenn ein Product-Backlog-Eintrag die Definition of Done erfüllt",
+          "en": "When a Product Backlog item meets the Definition of Done",
+          "correct": true,
+          "explanation": {
+            "de": "Genau diesen Moment nennt der Scrum Guide.",
+            "en": "That is the exact moment named in the Scrum Guide."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Ein Scrum Team kann pro Sprint nur ein Increment erstellen.",
+        "en": "True or false: A Scrum Team can create only one Increment per Sprint."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Innerhalb eines Sprints können mehrere Increments entstehen und ausgeliefert werden.",
+            "en": "Several Increments may be created and delivered within a Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Innerhalb eines Sprints können mehrere Increments entstehen und ausgeliefert werden.",
+            "en": "Several Increments may be created and delivered within a Sprint."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Eintrag funktioniert, hat aber den in der Definition of Done verlangten Sicherheitsscan nicht bestanden. Was passiert am Ende des Sprints?",
+        "en": "An item works but has not passed the security scan that the Definition of Done requires. What happens at the end of the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Er wandert automatisch in den nächsten Sprint",
+          "en": "It moves into the next Sprint automatically",
+          "correct": false,
+          "explanation": {
+            "de": "Nichts wandert automatisch weiter.",
+            "en": "Nothing moves over automatically."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Er kommt zurück ins Product Backlog",
+          "en": "It returns to the Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Dort ordnet ihn der Product Owner wie jeden anderen Eintrag ein.",
+            "en": "The Product Owner then orders it like any other item."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Er wird mit einem Hinweis ausgeliefert",
+          "en": "It is released with a note",
+          "correct": false,
+          "explanation": {
+            "de": "Nicht fertige Arbeit darf nicht ausgeliefert werden.",
+            "en": "Work that is not done cannot be released."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Er wird als fast fertig gezeigt",
+          "en": "It is presented as almost done",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit ist entweder fertig oder nicht fertig.",
+            "en": "Work is either done or not done."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T21-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen über ein Increment sind richtig?",
+        "en": "Which two statements about an Increment are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es muss nutzbar sein",
+          "en": "It must be usable",
+          "correct": true,
+          "explanation": {
+            "de": "Nur dann kann es Wert liefern.",
+            "en": "Only then can it provide value."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ergänzt alle früheren Increments",
+          "en": "It is additive to all prior Increments",
+          "correct": true,
+          "explanation": {
+            "de": "Alle Increments müssen zusammen funktionieren.",
+            "en": "All Increments have to work together."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es darf nur am Sprintende ausgeliefert werden",
+          "en": "It may only be delivered at the end of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Auslieferung vor dem Sprintende ist erlaubt.",
+            "en": "Delivery before the end of the Sprint is allowed."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es darf fast fertige Arbeit enthalten",
+          "en": "It may contain work that is nearly done",
+          "correct": false,
+          "explanation": {
+            "de": "Nur Arbeit, die der Definition of Done entspricht, zählt.",
+            "en": "Only work that meets the Definition of Done counts."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Worin unterscheiden sich Akzeptanzkriterien und Definition of Done?",
+        "en": "What is the difference between acceptance criteria and the Definition of Done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Akzeptanzkriterien gelten für einen Eintrag, die Definition of Done für alle",
+          "en": "Acceptance criteria apply to one item, the Definition of Done to every item",
+          "correct": true,
+          "explanation": {
+            "de": "Die Definition of Done ist überall derselbe Qualitätsmaßstab.",
+            "en": "The Definition of Done is the same quality bar everywhere."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es gibt keinen Unterschied",
+          "en": "There is no difference",
+          "correct": false,
+          "explanation": {
+            "de": "Sie wirken auf verschiedenen Ebenen.",
+            "en": "They work on different levels."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Akzeptanzkriterien sind Pflicht, die Definition of Done ist freiwillig",
+          "en": "Acceptance criteria are mandatory, the Definition of Done is optional",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist umgekehrt. Die Definition of Done ist Teil von Scrum.",
+            "en": "It is the other way round. The Definition of Done is part of Scrum."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Definition of Done wird für jeden Eintrag neu geschrieben",
+          "en": "The Definition of Done is written anew for each item",
+          "correct": false,
+          "explanation": {
+            "de": "Sie bleibt für alle Einträge gleich.",
+            "en": "It stays the same for all items."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T21-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie schafft die Definition of Done Transparenz?",
+        "en": "How does the Definition of Done create transparency?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie zeigt, wer welchen Fehler gemacht hat",
+          "en": "It shows who made which mistake",
+          "correct": false,
+          "explanation": {
+            "de": "Sie beschreibt Qualität und bewertet keine Personen.",
+            "en": "It describes quality and does not rate people."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie listet alle Aufgaben des Sprints auf",
+          "en": "It lists all tasks of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Aufgaben gehören zum Sprint Backlog.",
+            "en": "Tasks are part of the Sprint Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Alle verstehen dasselbe unter fertiger Arbeit",
+          "en": "Everyone has the same understanding of completed work",
+          "correct": true,
+          "explanation": {
+            "de": "Ohne sie würde jeder unter „fertig“ etwas anderes verstehen.",
+            "en": "Without it, \"done\" would mean something different to each person."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie nennt den Stakeholdern das Lieferdatum",
+          "en": "It tells stakeholders the release date",
+          "correct": false,
+          "explanation": {
+            "de": "Über Termine sagt sie nichts aus.",
+            "en": "It says nothing about dates."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "quiz_id": "TOPIC-16",
+  "topic": "The Sprint Retrospective and All Five Events",
+  "topic_de": "Die Sprint Retrospective und alle fünf Events",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T16-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was ist der Zweck der Sprint Retrospective?",
+        "en": "What is the purpose of the Sprint Retrospective?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Stakeholdern das Increment zu zeigen",
+          "en": "To present the Increment to stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Das passiert im Sprint Review.",
+            "en": "This happens at the Sprint Review."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Herauszufinden, wer Fehler verursacht hat",
+          "en": "To find out who caused mistakes",
+          "correct": false,
+          "explanation": {
+            "de": "Gesucht werden Verbesserungen und keine Schuldigen.",
+            "en": "The event looks for improvements, not for someone to blame."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wege zu mehr Qualität und Effektivität zu planen",
+          "en": "To plan ways to increase quality and effectiveness",
+          "correct": true,
+          "explanation": {
+            "de": "Das Scrum Team überprüft, wie der letzte Sprint gelaufen ist.",
+            "en": "The Scrum Team inspects how the last Sprint went."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Product Backlog für den nächsten Sprint zu ordnen",
+          "en": "To order the Product Backlog for the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Für das Ordnen ist der Product Owner verantwortlich, unabhängig von diesem Event.",
+            "en": "Ordering is the Product Owner's accountability and not tied to this event."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Jede Verbesserung aus der Sprint Retrospective muss in das nächste Sprint Backlog aufgenommen werden.",
+        "en": "True or false: Every improvement from the Sprint Retrospective must be added to the next Sprint Backlog."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Die wirkungsvollsten Verbesserungen werden so bald wie möglich angegangen. Sie können in das Sprint Backlog aufgenommen werden.",
+            "en": "The most impactful improvements are addressed as soon as possible. They may be added to the Sprint Backlog."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Die wirkungsvollsten Verbesserungen werden so bald wie möglich angegangen. Sie können in das Sprint Backlog aufgenommen werden.",
+            "en": "The most impactful improvements are addressed as soon as possible. They may be added to the Sprint Backlog."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer nimmt an der Sprint Retrospective teil?",
+        "en": "Who takes part in the Sprint Retrospective?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur die Developers",
+          "en": "Only the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Das gesamte Scrum Team nimmt teil.",
+            "en": "The whole Scrum Team takes part."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das gesamte Scrum Team",
+          "en": "The whole Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Dazu gehört auch der Product Owner.",
+            "en": "This includes the Product Owner."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Developers und Scrum Master, ohne den Product Owner",
+          "en": "The Developers and the Scrum Master, without the Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner gehört zum Scrum Team.",
+            "en": "The Product Owner is a member of the Scrum Team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Scrum Team und wichtige Stakeholder",
+          "en": "The Scrum Team and the key stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder nehmen am Sprint Review teil.",
+            "en": "Stakeholders attend the Sprint Review."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche drei Dinge überprüft das Scrum Team in der Sprint Retrospective?",
+        "en": "Which three things does the Scrum Team inspect in the Sprint Retrospective?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Interaktionen",
+          "en": "Interactions",
+          "correct": true,
+          "explanation": {
+            "de": "Dazu gehört, wie die Menschen zusammenarbeiten.",
+            "en": "How people work together is part of it."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Werkzeuge",
+          "en": "Tools",
+          "correct": true,
+          "explanation": {
+            "de": "Werkzeuge, die ständig ausfallen, kosten Zeit und Qualität.",
+            "en": "Tools that keep failing cost time and quality."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Definition of Done",
+          "en": "The Definition of Done",
+          "correct": true,
+          "explanation": {
+            "de": "Sie wird hier überprüft und kann verbessert werden.",
+            "en": "It is inspected here and can be improved."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Gehälter der Teammitglieder",
+          "en": "The salaries of the team members",
+          "correct": false,
+          "explanation": {
+            "de": "Gehälter sind kein Thema von Scrum.",
+            "en": "Salaries are not a Scrum topic."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Der Marktpreis des Produkts",
+          "en": "The market price of the product",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event betrachtet die Arbeitsweise, nicht den Markt.",
+            "en": "The event looks at the way of working, not at the market."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-05",
+      "type": "single_choice",
+      "question": {
+        "de": "An Tag drei merkt das Team, dass Code Reviews zu lange dauern. Wann sollte es das verbessern?",
+        "en": "On day three the team notices that code reviews take too long. When should it improve this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "So bald wie möglich",
+          "en": "As soon as possible",
+          "correct": true,
+          "explanation": {
+            "de": "Eine Anpassung muss nicht auf ein Event warten.",
+            "en": "Adaptation does not have to wait for an event."
+          }
+        },
+        {
+          "id": "B",
+          "de": "In der Sprint Retrospective, nicht früher",
+          "en": "In the Sprint Retrospective, not before",
+          "correct": false,
+          "explanation": {
+            "de": "Die Retrospective ist eine Gelegenheit, aber nicht die einzige.",
+            "en": "The Retrospective is one opportunity, not the only one."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nach der Freigabe durch den Scrum Master",
+          "en": "After approval by the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team managt sich selbst.",
+            "en": "The team manages itself."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Im nächsten Sprint Planning",
+          "en": "In the next Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Das würde unnötig Zeit kosten.",
+            "en": "That would waste time without need."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Welches Event schließt den Sprint ab, und wie lang ist seine Timebox bei einem einmonatigen Sprint?",
+        "en": "Which event concludes the Sprint, and what is its timebox for a one-month Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sprint Review, höchstens 4 Stunden",
+          "en": "Sprint Review, a maximum of 4 hours",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Review ist das vorletzte Event.",
+            "en": "The Sprint Review is the second to last event."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sprint Retrospective, höchstens 4 Stunden",
+          "en": "Sprint Retrospective, a maximum of 4 hours",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event stimmt, aber vier Stunden sind die Timebox des Reviews.",
+            "en": "The event is right, but four hours is the timebox of the Review."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sprint Planning, höchstens 8 Stunden",
+          "en": "Sprint Planning, a maximum of 8 hours",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Planning startet den Sprint.",
+            "en": "Sprint Planning starts the Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sprint Retrospective, höchstens 3 Stunden",
+          "en": "Sprint Retrospective, a maximum of 3 hours",
+          "correct": true,
+          "explanation": {
+            "de": "Sie ist das letzte Event des Sprints.",
+            "en": "It is the last event of the Sprint."
+          }
+        }
+      ],
+      "source_section": "Scrum Events"
+    }
+  ]
+}

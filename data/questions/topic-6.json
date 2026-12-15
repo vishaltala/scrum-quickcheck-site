@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-6",
+  "topic": "The Scrum Team",
+  "topic_de": "Das Scrum Team",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T6-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer gehört zu einem Scrum Team?",
+        "en": "Who belongs to a Scrum Team?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Scrum Master, ein Product Owner und Developers",
+          "en": "One Scrum Master, one Product Owner and Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Diese drei Verantwortlichkeiten bilden das Scrum Team.",
+            "en": "These three accountabilities make up the Scrum Team."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ein Scrum Master, zwei Product Owner und Developers",
+          "en": "One Scrum Master, two Product Owners and Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Es gibt genau einen Product Owner, damit Entscheidungen eindeutig bleiben.",
+            "en": "There is exactly one Product Owner, so that decisions stay clear."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eine Projektleitung, ein Product Owner und Developers",
+          "en": "A project manager, a Product Owner and Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum kennt keine Projektleitung, und der Scrum Master fehlt.",
+            "en": "Scrum does not define a project manager, and the Scrum Master is missing."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Developers und alle wichtigen Stakeholder",
+          "en": "The Developers and all key stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder arbeiten mit dem Scrum Team zusammen, gehören aber nicht dazu.",
+            "en": "Stakeholders work with the Scrum Team but are not part of it."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Interdisziplinär bedeutet, dass jeder Developer alle Fähigkeiten haben muss, die das Produkt braucht.",
+        "en": "True or false: Cross-functional means that every Developer must have all the skills the product needs."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team als Ganzes hat alle Fähigkeiten. Einzelne Mitglieder dürfen spezialisiert sein.",
+            "en": "The team as a whole has all the skills. Individual members can be specialists."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team als Ganzes hat alle Fähigkeiten. Einzelne Mitglieder dürfen spezialisiert sein.",
+            "en": "The team as a whole has all the skills. Individual members can be specialists."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer entscheidet in einem Scrum Team, wer was wann und wie macht?",
+        "en": "Who decides within a Scrum Team who does what, when and how?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master coacht das Selbstmanagement, verteilt aber keine Arbeit.",
+            "en": "The Scrum Master coaches self-management but does not assign work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Scrum Team selbst",
+          "en": "The Scrum Team itself",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum Teams managen sich selbst und entscheiden das intern.",
+            "en": "Scrum Teams are self-managing, so they decide this internally."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Führungskraft der Developers",
+          "en": "The line manager of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Niemand außerhalb des Scrum Teams entscheidet das.",
+            "en": "Nobody outside the Scrum Team decides this."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der erfahrenste Developer",
+          "en": "The most experienced Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Innerhalb eines Scrum Teams gibt es keine Hierarchien.",
+            "en": "There are no hierarchies within a Scrum Team."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Konstellationen widersprechen dem Scrum Guide?",
+        "en": "Which two setups contradict the Scrum Guide?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Team Lead weist den Developers Aufgaben zu",
+          "en": "A team lead assigns tasks to the Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Das schafft eine Hierarchie und verhindert Selbstmanagement.",
+            "en": "This creates a hierarchy and takes away self-management."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Tester bilden eine eigene Gruppe, die erst nach der Übergabe beginnt",
+          "en": "The testers form their own group that starts after the handover",
+          "correct": true,
+          "explanation": {
+            "de": "Das ist ein Teilteam. In Scrum Teams gibt es keine Teilteams.",
+            "en": "That is a sub-team. Scrum Teams have no sub-teams."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eine UX-Designerin und ein Tester sind im selben Scrum Team",
+          "en": "A UX designer and a tester are in the same Scrum Team",
+          "correct": false,
+          "explanation": {
+            "de": "Verschiedene Fähigkeiten in einem Team sind genau das, was interdisziplinär meint.",
+            "en": "Different skills in one team are exactly what cross-functional means."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Developers entscheiden gemeinsam, wer welche Aufgabe übernimmt",
+          "en": "The Developers decide together who takes which task",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist Selbstmanagement und passt zu Scrum.",
+            "en": "This is self-management and fits Scrum."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Welchen Begriff verwendet der Scrum Guide 2020 für Product Owner, Scrum Master und Developers?",
+        "en": "Which word does the 2020 Scrum Guide use for Product Owner, Scrum Master and Developers?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Berufsbezeichnungen",
+          "en": "Job titles",
+          "correct": false,
+          "explanation": {
+            "de": "Über Berufsbezeichnungen in einem Unternehmen sagt Scrum nichts.",
+            "en": "Scrum says nothing about job titles in a company."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Hierarchiestufen",
+          "en": "Hierarchy levels",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Scrum Team hat keine Hierarchien.",
+            "en": "A Scrum Team has no hierarchies."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Verantwortlichkeiten",
+          "en": "Accountabilities",
+          "correct": true,
+          "explanation": {
+            "de": "Der Guide von 2020 hat das ältere Wort „Rollen“ durch „Verantwortlichkeiten“ ersetzt.",
+            "en": "The 2020 guide replaced the older word \"roles\" with \"accountabilities\"."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Abteilungen",
+          "en": "Departments",
+          "correct": false,
+          "explanation": {
+            "de": "Alle drei gehören zu einem Team und nicht zu getrennten Abteilungen.",
+            "en": "All three belong to one team, not to separate departments."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein fertiges Feature wartet regelmäßig drei Wochen auf eine eigene Testabteilung. Was zeigt das?",
+        "en": "A finished feature regularly waits three weeks for a separate test department. What does this show?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Sprints sind zu kurz",
+          "en": "The Sprints are too short",
+          "correct": false,
+          "explanation": {
+            "de": "Längere Sprints würden das Problem verdecken. Im Team würde weiterhin eine nötige Fähigkeit fehlen.",
+            "en": "Longer Sprints would hide the problem. A needed skill would still be missing in the team."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Scrum Team ist nicht interdisziplinär",
+          "en": "The Scrum Team is not cross-functional",
+          "correct": true,
+          "explanation": {
+            "de": "Dem Team fehlt die Fähigkeit zu testen. Deshalb kann es ohne Hilfe von außen nicht in jedem Sprint Wert schaffen.",
+            "en": "The team cannot create value each Sprint without outside help, because testing skills are missing."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner hat das Product Backlog schlecht geordnet",
+          "en": "The Product Owner ordered the Product Backlog badly",
+          "correct": false,
+          "explanation": {
+            "de": "Die Reihenfolge der Einträge ist nicht die Ursache der Wartezeit.",
+            "en": "The order of the items does not cause the waiting time."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Testabteilung muss ein Teilteam des Scrum Teams werden",
+          "en": "The test department must become a sub-team of the Scrum Team",
+          "correct": false,
+          "explanation": {
+            "de": "Teilteams sind nicht vorgesehen. Die Fähigkeiten gehören in das eine Team.",
+            "en": "Sub-teams are not allowed. The skills belong in the one team."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    }
+  ]
+}

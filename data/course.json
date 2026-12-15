@@ -11,6 +11,7 @@
     "passPercent": 85
   },
   "quickCheckQuestions": 5,
+  "questionCount": 182,
   "chapters": [
     {
       "id": 1,
@@ -41,7 +42,13 @@
         "en": "The Scrum Team",
         "de": "Das Scrum Team"
       },
-      "lessons": []
+      "lessons": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     },
     {
       "id": 4,
@@ -49,7 +56,14 @@
         "en": "Scrum Events",
         "de": "Scrum Events"
       },
-      "lessons": []
+      "lessons": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
     },
     {
       "id": 5,
@@ -57,7 +71,14 @@
         "en": "Scrum Artifacts",
         "de": "Scrum-Artefakte"
       },
-      "lessons": []
+      "lessons": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
     }
   ],
   "lessons": [
@@ -533,6 +554,1360 @@
           "type": "tip",
           "en": "These are not Scrum values: transparency, trust, collaboration, communication, honesty, simplicity, feedback and self-organization.",
           "de": "Das sind keine Scrum-Werte: Transparenz, Vertrauen, Zusammenarbeit, Kommunikation, Ehrlichkeit, Einfachheit, Feedback und Selbstorganisation."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "en": "The Scrum Team",
+        "de": "Das Scrum Team"
+      },
+      "summary": {
+        "en": "Who belongs to a Scrum Team, and what cross-functional and self-managing really mean.",
+        "de": "Wer zu einem Scrum Team gehört und was interdisziplinär und selbstmanagend wirklich bedeuten."
+      },
+      "seconds": 179,
+      "video": {
+        "en": "videos/t3_v1_en.mp4",
+        "de": "videos/t3_v1_de.mp4"
+      },
+      "poster": "images/t3_v1.jpg",
+      "transcript": "data/transcripts/topic-6.json",
+      "questions": "data/questions/topic-6.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Everything in Scrum is done by one small unit: the Scrum Team. It has no boss inside and no smaller groups. It works toward one objective at a time, the Product Goal.",
+          "de": "Alles in Scrum erledigt eine kleine Einheit: das Scrum Team. Es hat intern keinen Chef und keine kleineren Gruppen. Es arbeitet immer auf ein Ziel hin, das Product Goal."
+        },
+        {
+          "type": "h",
+          "en": "Who is in the team",
+          "de": "Wer zum Team gehört"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**One Scrum Master**",
+            "**One Product Owner:** a single person, never a committee",
+            "**Developers:** everyone who creates any part of the Increment"
+          ],
+          "de": [
+            "**Ein Scrum Master**",
+            "**Ein Product Owner:** eine einzelne Person, nie ein Komitee",
+            "**Developers:** alle, die an einem Teil des Increments arbeiten"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "The 2020 Scrum Guide calls these three accountabilities. Older versions called them roles. Being accountable means that you answer for the result, even if others help with the work.",
+          "de": "Der Scrum Guide 2020 nennt diese drei Verantwortlichkeiten. Ältere Fassungen sprachen von Rollen. Verantwortlich zu sein heißt, für das Ergebnis einzustehen, auch wenn andere bei der Arbeit helfen."
+        },
+        {
+          "type": "h",
+          "en": "No sub-teams, no hierarchy",
+          "de": "Keine Teilteams, keine Hierarchie"
+        },
+        {
+          "type": "p",
+          "en": "A frontend group, a QA group or a team lead who hands out tasks does not fit into a Scrum Team. People can still have special skills. They just work on the same goal as one team.",
+          "de": "Eine Frontend-Gruppe, eine QA-Gruppe oder ein Team Lead, der Aufgaben verteilt, passt nicht in ein Scrum Team. Spezialwissen ist trotzdem erlaubt. Alle arbeiten nur als ein Team am selben Ziel."
+        },
+        {
+          "type": "h",
+          "en": "Two properties to know",
+          "de": "Zwei Eigenschaften, die du kennen solltest"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Cross-functional:** the team as a whole has all the skills needed to create value each Sprint.",
+            "**Self-managing:** the team decides internally who does what, when and how."
+          ],
+          "de": [
+            "**Interdisziplinär:** Das Team als Ganzes hat alle Fähigkeiten, um in jedem Sprint Wert zu schaffen.",
+            "**Selbstmanagend:** Das Team entscheidet intern, wer was wann und wie macht."
+          ]
+        },
+        {
+          "type": "example",
+          "en": "The digital car key team needs app development, backend, security and testing. If a finished feature waits three weeks for an outside test department, the team is not cross-functional.",
+          "de": "Das Team für den digitalen Autoschlüssel braucht App-Entwicklung, Backend, Sicherheit und Testen. Wartet ein fertiges Feature drei Wochen auf eine externe Testabteilung, ist das Team nicht interdisziplinär."
+        },
+        {
+          "type": "tip",
+          "en": "\"Every Developer must have all skills\" is false. Only the team as a whole needs them.",
+          "de": "„Jeder Developer muss alle Fähigkeiten haben“ ist falsch. Nur das Team als Ganzes braucht sie."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "en": "Team Size and the Developers",
+        "de": "Teamgröße und die Developers"
+      },
+      "summary": {
+        "en": "How big a Scrum Team should be, and the four things Developers are always accountable for.",
+        "de": "Wie groß ein Scrum Team sein sollte und für welche vier Dinge die Developers immer verantwortlich sind."
+      },
+      "seconds": 199,
+      "video": {
+        "en": "videos/t3_v2_en.mp4",
+        "de": "videos/t3_v2_de.mp4"
+      },
+      "poster": "images/t3_v2.jpg",
+      "transcript": "data/transcripts/topic-7.json",
+      "questions": "data/questions/topic-7.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "A Scrum Team is small enough to stay nimble and large enough to finish significant work within a Sprint. Typically that means 10 or fewer people. This number includes the Product Owner and the Scrum Master. It is a guideline, not a hard limit.",
+          "de": "Ein Scrum Team ist klein genug, um flexibel zu bleiben, und groß genug, um in einem Sprint bedeutende Arbeit fertigzustellen. Typischerweise sind das höchstens 10 Personen. Product Owner und Scrum Master zählen mit. Die Zahl ist eine Richtlinie, keine feste Grenze."
+        },
+        {
+          "type": "p",
+          "en": "Smaller teams generally communicate better. Four people have 6 possible connections between them, fifteen people already have 105.",
+          "de": "Kleinere Teams kommunizieren in der Regel besser. Zwischen vier Personen gibt es 6 mögliche Verbindungen, zwischen fünfzehn schon 105."
+        },
+        {
+          "type": "h",
+          "en": "When a team gets too large",
+          "de": "Wenn ein Team zu groß wird"
+        },
+        {
+          "type": "p",
+          "en": "It should consider splitting into several Scrum Teams that work on the same product.",
+          "de": "Dann sollte es überlegen, sich in mehrere Scrum Teams aufzuteilen, die am selben Produkt arbeiten."
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Shared by all teams:** Product Goal, Product Backlog and Product Owner",
+            "**Separate for each team:** Developers, Sprint Backlog and Daily Scrum"
+          ],
+          "de": [
+            "**Für alle Teams gemeinsam:** Product Goal, Product Backlog und Product Owner",
+            "**Pro Team eigen:** Developers, Sprint Backlog und Daily Scrum"
+          ]
+        },
+        {
+          "type": "h",
+          "en": "What the Developers are accountable for",
+          "de": "Wofür die Developers verantwortlich sind"
+        },
+        {
+          "type": "steps",
+          "en": [
+            "**Plan:** creating the plan for the Sprint, the Sprint Backlog",
+            "**Quality:** adhering to a Definition of Done",
+            "**Adapt:** adapting their plan each day toward the Sprint Goal",
+            "**Each other:** holding each other accountable as professionals"
+          ],
+          "de": [
+            "**Plan:** den Plan für den Sprint erstellen, das Sprint Backlog",
+            "**Qualität:** eine Definition of Done einhalten",
+            "**Anpassen:** den eigenen Plan jeden Tag auf das Sprint Goal ausrichten",
+            "**Miteinander:** sich gegenseitig als Fachleute in die Verantwortung nehmen"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "Developers are not only programmers. Testers, designers and analysts are Developers too if they help create the Increment.",
+          "de": "Developers sind nicht nur Programmierer. Auch Tester, Designer und Analysten sind Developers, wenn sie am Increment mitarbeiten."
+        },
+        {
+          "type": "tip",
+          "en": "Who is accountable for a valuable, useful Increment every Sprint? The entire Scrum Team, not only the Developers.",
+          "de": "Wer ist in jedem Sprint für ein wertvolles, nützliches Increment verantwortlich? Das gesamte Scrum Team, nicht nur die Developers."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "en": "The Product Owner",
+        "de": "Der Product Owner"
+      },
+      "summary": {
+        "en": "What the Product Owner decides, what can be delegated and what belongs to the Developers.",
+        "de": "Was der Product Owner entscheidet, was sich delegieren lässt und was den Developers gehört."
+      },
+      "seconds": 200,
+      "video": {
+        "en": "videos/t3_v3_en.mp4",
+        "de": "videos/t3_v3_de.mp4"
+      },
+      "poster": "images/t3_v3.jpg",
+      "transcript": "data/transcripts/topic-8.json",
+      "questions": "data/questions/topic-8.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Product Owner is accountable for maximizing the value of the product that results from the work of the Scrum Team. Value is the key word. Many features or a high velocity are not the goal.",
+          "de": "Der Product Owner ist dafür verantwortlich, den Wert des Produkts zu maximieren, das aus der Arbeit des Scrum Teams entsteht. Das wichtige Wort ist Wert. Viele Features oder eine hohe Velocity sind nicht das Ziel."
+        },
+        {
+          "type": "example",
+          "en": "Marketing wants a fancy unlock animation. At the same time, 5 % of users cannot open their car in cold weather. Lena orders the bug first, because it matters more to users.",
+          "de": "Das Marketing wünscht sich eine schicke Entsperr-Animation. Gleichzeitig können 5 % der Nutzer ihr Auto bei Kälte nicht öffnen. Lena ordnet den Bug an die erste Stelle, weil er für die Nutzer wichtiger ist."
+        },
+        {
+          "type": "h",
+          "en": "Managing the Product Backlog",
+          "de": "Das Product Backlog managen"
+        },
+        {
+          "type": "list",
+          "en": [
+            "Developing and communicating the Product Goal",
+            "Creating and clearly communicating Product Backlog items",
+            "Ordering Product Backlog items",
+            "Making sure the Product Backlog is transparent, visible and understood"
+          ],
+          "de": [
+            "Das Product Goal entwickeln und kommunizieren",
+            "Product-Backlog-Einträge erstellen und klar kommunizieren",
+            "Product-Backlog-Einträge ordnen",
+            "Dafür sorgen, dass das Product Backlog transparent, sichtbar und verstanden ist"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "The Product Owner may delegate this work, for example by asking the Developers to write technical items. The accountability stays with the Product Owner.",
+          "de": "Der Product Owner darf diese Arbeit delegieren und zum Beispiel die Developers bitten, technische Einträge zu schreiben. Die Verantwortung bleibt beim Product Owner."
+        },
+        {
+          "type": "h",
+          "en": "One person, respected decisions",
+          "de": "Eine Person, respektierte Entscheidungen"
+        },
+        {
+          "type": "p",
+          "en": "The Product Owner is one person, not a committee. The whole organization must respect the decisions, which are visible in the Product Backlog and in the Increment at the Sprint Review. Anyone who wants to change the Product Backlog has to convince the Product Owner.",
+          "de": "Der Product Owner ist eine Person, kein Komitee. Die gesamte Organisation muss die Entscheidungen respektieren. Sie sind im Product Backlog und beim Sprint Review im Increment sichtbar. Wer das Product Backlog ändern möchte, muss den Product Owner überzeugen."
+        },
+        {
+          "type": "h",
+          "en": "What the Product Owner does not do",
+          "de": "Was der Product Owner nicht tut"
+        },
+        {
+          "type": "list",
+          "en": [
+            "Create the Sprint Backlog",
+            "Decide how the work is built",
+            "Assign tasks to Developers"
+          ],
+          "de": [
+            "Das Sprint Backlog erstellen",
+            "Entscheiden, wie die Arbeit umgesetzt wird",
+            "Den Developers Aufgaben zuweisen"
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "The Product Owner decides what and why. The Developers decide how.",
+          "de": "Der Product Owner entscheidet über das Was und das Warum. Die Developers entscheiden über das Wie."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": {
+        "en": "The Scrum Master, Part 1",
+        "de": "Der Scrum Master, Teil 1"
+      },
+      "summary": {
+        "en": "The two accountabilities of the Scrum Master and four ways to serve the Scrum Team.",
+        "de": "Die zwei Verantwortlichkeiten des Scrum Masters und vier Arten, dem Scrum Team zu dienen."
+      },
+      "seconds": 205,
+      "video": {
+        "en": "videos/t3_v4_en.mp4",
+        "de": "videos/t3_v4_de.mp4"
+      },
+      "poster": "images/t3_v4.jpg",
+      "transcript": "data/transcripts/topic-9.json",
+      "questions": "data/questions/topic-9.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Scrum Master teaches, coaches and enables. Giving orders, deciding for the team or doing its work is not part of the job.",
+          "de": "Der Scrum Master lehrt, coacht und ermöglicht. Befehle geben, für das Team entscheiden oder dessen Arbeit erledigen gehört nicht dazu."
+        },
+        {
+          "type": "h",
+          "en": "Two accountabilities",
+          "de": "Zwei Verantwortlichkeiten"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Establishing Scrum** as defined in the Scrum Guide, by helping everyone understand its theory and practice",
+            "**The Scrum Team's effectiveness,** by enabling the team to improve its practices within the Scrum framework"
+          ],
+          "de": [
+            "**Scrum etablieren,** wie es im Scrum Guide steht, indem alle die Theorie und Praxis verstehen",
+            "**Die Effektivität des Scrum Teams,** indem das Team seine Praktiken innerhalb von Scrum verbessern kann"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "Scrum Masters are true leaders who serve the Scrum Team and the larger organization. Think of a football coach: the coach trains the players, but the players decide during the match.",
+          "de": "Scrum Master sind echte Führungskräfte, die dem Scrum Team und der gesamten Organisation dienen. Denk an einen Fußballtrainer: Er trainiert die Spieler, aber während des Spiels entscheiden die Spieler."
+        },
+        {
+          "type": "h",
+          "en": "Serving the Scrum Team",
+          "de": "Dem Scrum Team dienen"
+        },
+        {
+          "type": "steps",
+          "en": [
+            "Coaching the members in self-management and cross-functionality",
+            "Helping the team focus on high-value Increments that meet the Definition of Done",
+            "Causing the removal of impediments",
+            "Ensuring that all Scrum events take place and are positive, productive and within the timebox"
+          ],
+          "de": [
+            "Die Mitglieder in Selbstmanagement und Interdisziplinarität coachen",
+            "Dem Team helfen, sich auf wertvolle Increments zu konzentrieren, die der Definition of Done entsprechen",
+            "Dafür sorgen, dass Hindernisse beseitigt werden",
+            "Sicherstellen, dass alle Scrum Events stattfinden und positiv, produktiv und innerhalb der Timebox sind"
+          ]
+        },
+        {
+          "type": "example",
+          "en": "The team needs access to a test bench, but IT says it takes six weeks. Max talks to IT management and access comes in two days. If two Developers disagree about a technical solution, however, they try to solve it themselves first.",
+          "de": "Das Team braucht Zugang zum Prüfstand, doch die IT nennt sechs Wochen Wartezeit. Max spricht mit der IT-Leitung, und der Zugang kommt in zwei Tagen. Sind sich zwei Developers über eine technische Lösung uneinig, klären sie das dagegen zuerst selbst."
+        },
+        {
+          "type": "tip",
+          "en": "The Scrum Master ensures that the Daily Scrum takes place. Running or facilitating it is not required, because it is the Developers' event.",
+          "de": "Der Scrum Master stellt sicher, dass das Daily Scrum stattfindet. Es zu leiten oder zu moderieren ist nicht vorgeschrieben, denn es ist das Event der Developers."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": {
+        "en": "The Scrum Master, Part 2",
+        "de": "Der Scrum Master, Teil 2"
+      },
+      "summary": {
+        "en": "How the Scrum Master serves the Product Owner and the organization, and how to solve scenario questions.",
+        "de": "Wie der Scrum Master dem Product Owner und der Organisation dient und wie du Szenariofragen löst."
+      },
+      "seconds": 206,
+      "video": {
+        "en": "videos/t3_v5_en.mp4",
+        "de": "videos/t3_v5_de.mp4"
+      },
+      "poster": "images/t3_v5.jpg",
+      "transcript": "data/transcripts/topic-10.json",
+      "questions": "data/questions/topic-10.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Scrum Master also serves the Product Owner and the whole organization. In both cases the goal is to help others do their part well.",
+          "de": "Der Scrum Master dient auch dem Product Owner und der gesamten Organisation. In beiden Fällen geht es darum, dass andere ihre Aufgabe gut erfüllen können."
+        },
+        {
+          "type": "h",
+          "en": "Serving the Product Owner",
+          "de": "Dem Product Owner dienen"
+        },
+        {
+          "type": "list",
+          "en": [
+            "Helping find techniques for defining the Product Goal and managing the Product Backlog",
+            "Helping the Scrum Team understand the need for clear and concise Product Backlog items",
+            "Helping establish empirical product planning for a complex environment",
+            "Facilitating stakeholder collaboration as requested or needed"
+          ],
+          "de": [
+            "Bei der Suche nach Techniken für Product Goal und Product-Backlog-Management helfen",
+            "Dem Scrum Team vermitteln, warum klare und knappe Product-Backlog-Einträge wichtig sind",
+            "Helfen, eine empirische Produktplanung für ein komplexes Umfeld zu etablieren",
+            "Die Zusammenarbeit mit Stakeholdern nach Wunsch oder Bedarf fördern"
+          ]
+        },
+        {
+          "type": "h",
+          "en": "Serving the organization",
+          "de": "Der Organisation dienen"
+        },
+        {
+          "type": "list",
+          "en": [
+            "Leading, training and coaching the organization in its Scrum adoption",
+            "Planning and advising Scrum implementations",
+            "Helping employees and stakeholders understand and use an empirical approach",
+            "Removing barriers between stakeholders and Scrum Teams"
+          ],
+          "de": [
+            "Die Organisation bei der Einführung von Scrum führen, schulen und coachen",
+            "Die Umsetzung von Scrum planen und dazu beraten",
+            "Mitarbeitenden und Stakeholdern helfen, einen empirischen Ansatz zu verstehen und anzuwenden",
+            "Barrieren zwischen Stakeholdern und Scrum Teams abbauen"
+          ]
+        },
+        {
+          "type": "h",
+          "en": "Solving scenario questions",
+          "de": "Szenariofragen lösen"
+        },
+        {
+          "type": "p",
+          "en": "The best answer usually teaches, coaches or enables. If the Developers ask for someone to assign tasks, coach them in self-management. If a stakeholder gives work directly to the Developers, explain that changes go through the Product Owner.",
+          "de": "Die beste Antwort lehrt, coacht oder ermöglicht meistens. Bitten die Developers darum, dass jemand Aufgaben verteilt, coachst du sie im Selbstmanagement. Gibt ein Stakeholder den Developers direkt Arbeit, erklärst du, dass Änderungen über den Product Owner laufen."
+        },
+        {
+          "type": "h",
+          "en": "The three accountabilities side by side",
+          "de": "Die drei Verantwortlichkeiten im Vergleich"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Developers:** how do we build it? They own the Sprint Backlog.",
+            "**Product Owner:** what and why? Accountable for the Product Goal and Product Backlog management.",
+            "**Scrum Master:** is Scrum working well? Accountable for establishing Scrum and for the team's effectiveness."
+          ],
+          "de": [
+            "**Developers:** Wie bauen wir es? Ihnen gehört das Sprint Backlog.",
+            "**Product Owner:** Was und warum? Verantwortlich für Product Goal und Product-Backlog-Management.",
+            "**Scrum Master:** Funktioniert Scrum gut? Verantwortlich für die Etablierung von Scrum und die Effektivität des Teams."
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "If the Product Owner is busy, the Scrum Master still does not order the Product Backlog. Helping is fine, deciding is not.",
+          "de": "Auch wenn der Product Owner keine Zeit hat, ordnet der Scrum Master nicht das Product Backlog. Helfen ist in Ordnung, entscheiden nicht."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": {
+        "en": "Events Overview and the Sprint",
+        "de": "Die Events im Überblick und der Sprint"
+      },
+      "summary": {
+        "en": "The five Scrum events, their timeboxes and why every Sprint has a fixed length.",
+        "de": "Die fünf Scrum Events, ihre Timeboxen und warum jeder Sprint eine feste Länge hat."
+      },
+      "seconds": 178,
+      "video": {
+        "en": "videos/t4_v1_en.mp4",
+        "de": "videos/t4_v1_de.mp4"
+      },
+      "poster": "images/t4_v1.jpg",
+      "transcript": "data/transcripts/topic-11.json",
+      "questions": "data/questions/topic-11.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Scrum has exactly five events. The Sprint is the container for the other four. Each event is a formal opportunity to inspect and adapt Scrum artifacts.",
+          "de": "Scrum hat genau fünf Events. Der Sprint ist der Container für die anderen vier. Jedes Event ist eine formale Gelegenheit, Scrum-Artefakte zu überprüfen und anzupassen."
+        },
+        {
+          "type": "h",
+          "en": "The timeboxes for a one-month Sprint",
+          "de": "Die Timeboxen bei einem einmonatigen Sprint"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Sprint Planning:** up to 8 hours",
+            "**Daily Scrum:** 15 minutes, for any Sprint length",
+            "**Sprint Review:** up to 4 hours",
+            "**Sprint Retrospective:** up to 3 hours"
+          ],
+          "de": [
+            "**Sprint Planning:** höchstens 8 Stunden",
+            "**Daily Scrum:** 15 Minuten, bei jeder Sprintlänge",
+            "**Sprint Review:** höchstens 4 Stunden",
+            "**Sprint Retrospective:** höchstens 3 Stunden"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "A timebox is a maximum. An event may end earlier once its purpose is reached. For shorter Sprints, Planning, Review and Retrospective are usually shorter too.",
+          "de": "Eine Timebox ist ein Höchstwert. Ist der Zweck erreicht, darf ein Event früher enden. Bei kürzeren Sprints sind Planning, Review und Retrospective in der Regel auch kürzer."
+        },
+        {
+          "type": "h",
+          "en": "The Sprint",
+          "de": "Der Sprint"
+        },
+        {
+          "type": "list",
+          "en": [
+            "It lasts one month or less, and the length stays the same.",
+            "A new Sprint starts immediately after the previous one.",
+            "It is never extended because work is unfinished.",
+            "All work needed to reach the Product Goal happens within Sprints."
+          ],
+          "de": [
+            "Er dauert höchstens einen Monat, und die Länge bleibt gleich.",
+            "Ein neuer Sprint beginnt sofort nach dem vorherigen.",
+            "Er wird nie verlängert, weil Arbeit noch nicht fertig ist.",
+            "Die gesamte Arbeit für das Product Goal findet innerhalb von Sprints statt."
+          ]
+        },
+        {
+          "type": "p",
+          "en": "That is why Scrum has no setup-only \"Sprint Zero\", no hardening Sprint for bugs and no separate testing Sprint.",
+          "de": "Deshalb kennt Scrum keinen „Sprint Null“ nur für die Vorbereitung, keinen Hardening Sprint für Bugs und keinen eigenen Test-Sprint."
+        },
+        {
+          "type": "example",
+          "en": "Before Scrum, the team had a status meeting on Monday, a management sync on Wednesday and many extra calls. Now the Daily Scrum and the Sprint Review replace them.",
+          "de": "Vor Scrum hatte das Team montags ein Status-Meeting, mittwochs ein Management-Treffen und viele zusätzliche Anrufe. Jetzt ersetzen das Daily Scrum und das Sprint Review diese Termine."
+        },
+        {
+          "type": "tip",
+          "en": "Product Backlog refinement is an ongoing activity, not a sixth event.",
+          "de": "Das Product Backlog Refinement ist eine fortlaufende Aktivität und kein sechstes Event."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": {
+        "en": "Rules During the Sprint",
+        "de": "Regeln während des Sprints"
+      },
+      "summary": {
+        "en": "What may change during a Sprint, what may not, and who can cancel it.",
+        "de": "Was sich während eines Sprints ändern darf, was nicht und wer ihn abbrechen kann."
+      },
+      "seconds": 195,
+      "video": {
+        "en": "videos/t4_v2_en.mp4",
+        "de": "videos/t4_v2_de.mp4"
+      },
+      "poster": "images/t4_v2.jpg",
+      "transcript": "data/transcripts/topic-12.json",
+      "questions": "data/questions/topic-12.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Once a Sprint is running, its goal is fixed but the exact work stays flexible. Four rules describe this.",
+          "de": "Läuft ein Sprint, steht sein Ziel fest, aber die genaue Arbeit bleibt flexibel. Vier Regeln beschreiben das."
+        },
+        {
+          "type": "steps",
+          "en": [
+            "No changes are made that would endanger the Sprint Goal.",
+            "Quality does not decrease.",
+            "The Product Backlog is refined as needed.",
+            "Scope may be clarified and renegotiated with the Product Owner as more is learned."
+          ],
+          "de": [
+            "Es gibt keine Änderungen, die das Sprint Goal gefährden.",
+            "Die Qualität sinkt nicht.",
+            "Das Product Backlog wird nach Bedarf verfeinert.",
+            "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden, sobald man mehr weiß."
+          ]
+        },
+        {
+          "type": "example",
+          "en": "On a trip to Munich you can take another road because of a traffic jam. If you drive to Berlin instead, the goal is gone.",
+          "de": "Auf einer Fahrt nach München kannst du wegen eines Staus eine andere Straße nehmen. Fährst du stattdessen nach Berlin, ist das Ziel weg."
+        },
+        {
+          "type": "h",
+          "en": "Why one month or less?",
+          "de": "Warum höchstens ein Monat?"
+        },
+        {
+          "type": "p",
+          "en": "Progress toward the Product Goal is inspected at least every calendar month. If a Sprint is too long, the Sprint Goal may become invalid, complexity may rise and risk may increase. Shorter Sprints create more learning cycles.",
+          "de": "Der Fortschritt zum Product Goal wird mindestens jeden Kalendermonat überprüft. Ist ein Sprint zu lang, kann das Sprint Goal ungültig werden, und Komplexität und Risiko können steigen. Kürzere Sprints bringen mehr Lernzyklen."
+        },
+        {
+          "type": "p",
+          "en": "Burn-down charts, burn-up charts and cumulative flows can help with forecasting. They are optional and do not replace empiricism.",
+          "de": "Burn-down-Charts, Burn-up-Charts und Cumulative Flows können bei Prognosen helfen. Sie sind freiwillig und ersetzen keine Empirie."
+        },
+        {
+          "type": "h",
+          "en": "Cancelling a Sprint",
+          "de": "Einen Sprint abbrechen"
+        },
+        {
+          "type": "p",
+          "en": "A Sprint can be cancelled if the Sprint Goal becomes obsolete. Only the Product Owner has the authority to do this. Others can give advice.",
+          "de": "Ein Sprint kann abgebrochen werden, wenn das Sprint Goal hinfällig wird. Nur der Product Owner darf das entscheiden. Andere können beraten."
+        },
+        {
+          "type": "tip",
+          "en": "Being behind schedule, a sick team member or a new stakeholder wish are not reasons to cancel a Sprint.",
+          "de": "Ein Rückstand, ein krankes Teammitglied oder ein neuer Stakeholder-Wunsch sind keine Gründe, einen Sprint abzubrechen."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": {
+        "en": "Sprint Planning",
+        "de": "Sprint Planning"
+      },
+      "summary": {
+        "en": "Why, what and how: the three topics of Sprint Planning and who decides each one.",
+        "de": "Warum, Was und Wie: die drei Themen des Sprint Plannings und wer jeweils entscheidet."
+      },
+      "seconds": 181,
+      "video": {
+        "en": "videos/t4_v3_en.mp4",
+        "de": "videos/t4_v3_de.mp4"
+      },
+      "poster": "images/t4_v3.jpg",
+      "transcript": "data/transcripts/topic-13.json",
+      "questions": "data/questions/topic-13.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Sprint Planning starts the Sprint. The entire Scrum Team creates the plan together. It may invite other people for advice, for example a security expert.",
+          "de": "Das Sprint Planning startet den Sprint. Das gesamte Scrum Team erstellt den Plan gemeinsam. Es darf andere Personen als Berater einladen, zum Beispiel eine Sicherheitsexpertin."
+        },
+        {
+          "type": "h",
+          "en": "Topic 1: Why is this Sprint valuable?",
+          "de": "Thema 1: Warum ist dieser Sprint wertvoll?"
+        },
+        {
+          "type": "p",
+          "en": "The Product Owner proposes how the product could increase its value. The whole Scrum Team then defines the Sprint Goal. It must be finalized before Sprint Planning ends.",
+          "de": "Der Product Owner schlägt vor, wie das Produkt seinen Wert steigern könnte. Danach formuliert das gesamte Scrum Team das Sprint Goal. Es muss vor dem Ende des Sprint Plannings feststehen."
+        },
+        {
+          "type": "h",
+          "en": "Topic 2: What can be done this Sprint?",
+          "de": "Thema 2: Was ist in diesem Sprint machbar?"
+        },
+        {
+          "type": "p",
+          "en": "The Developers select Product Backlog items in discussion with the Product Owner. Three things make their forecast more confident: past performance, upcoming capacity and the Definition of Done.",
+          "de": "Die Developers wählen im Gespräch mit dem Product Owner Product-Backlog-Einträge aus. Drei Dinge machen ihre Prognose sicherer: die bisherige Leistung, die kommende Kapazität und die Definition of Done."
+        },
+        {
+          "type": "h",
+          "en": "Topic 3: How will the chosen work get done?",
+          "de": "Thema 3: Wie wird die ausgewählte Arbeit erledigt?"
+        },
+        {
+          "type": "p",
+          "en": "The Developers plan the work, often by breaking items into pieces of one day or less. How they do this is entirely up to them.",
+          "de": "Die Developers planen die Arbeit und zerlegen Einträge dafür oft in Teile von höchstens einem Tag. Wie sie das machen, entscheiden allein sie."
+        },
+        {
+          "type": "p",
+          "en": "The result is the Sprint Backlog: Sprint Goal, selected items and the plan for delivering them. The timebox is at most 8 hours for a one-month Sprint.",
+          "de": "Das Ergebnis ist das Sprint Backlog: Sprint Goal, ausgewählte Einträge und der Plan für ihre Lieferung. Die Timebox beträgt bei einem einmonatigen Sprint höchstens 8 Stunden."
+        },
+        {
+          "type": "example",
+          "en": "The team finished about six items in each of the last Sprints. Jonas is on vacation for three days, and every item must be tested on iOS and Android. So the Developers select fewer items this time.",
+          "de": "Das Team hat in den letzten Sprints jeweils etwa sechs Einträge geschafft. Jonas hat drei Tage Urlaub, und jeder Eintrag muss auf iOS und Android getestet werden. Deshalb wählen die Developers diesmal weniger Einträge aus."
+        },
+        {
+          "type": "tip",
+          "en": "The selection of items is a forecast, not a promise. And the Product Owner does not create the Sprint Goal alone.",
+          "de": "Die Auswahl der Einträge ist eine Prognose und kein Versprechen. Und der Product Owner legt das Sprint Goal nicht allein fest."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": {
+        "en": "The Daily Scrum",
+        "de": "Das Daily Scrum"
+      },
+      "summary": {
+        "en": "Fifteen minutes for the Developers: purpose, rules and typical exam scenarios.",
+        "de": "Fünfzehn Minuten für die Developers: Zweck, Regeln und typische Prüfungsszenarien."
+      },
+      "seconds": 187,
+      "video": {
+        "en": "videos/t4_v4_en.mp4",
+        "de": "videos/t4_v4_de.mp4"
+      },
+      "poster": "images/t4_v4.jpg",
+      "transcript": "data/transcripts/topic-14.json",
+      "questions": "data/questions/topic-14.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "In the Daily Scrum the Developers inspect progress toward the Sprint Goal and adapt the Sprint Backlog as needed. The result is an actionable plan for the next working day.",
+          "de": "Im Daily Scrum überprüfen die Developers den Fortschritt zum Sprint Goal und passen bei Bedarf das Sprint Backlog an. Das Ergebnis ist ein umsetzbarer Plan für den nächsten Arbeitstag."
+        },
+        {
+          "type": "h",
+          "en": "The rules",
+          "de": "Die Regeln"
+        },
+        {
+          "type": "list",
+          "en": [
+            "It lasts 15 minutes, no matter how long the Sprint is.",
+            "It takes place every working day, at the same time and place.",
+            "It is for the Developers.",
+            "The Product Owner and Scrum Master take part as Developers if they actively work on Sprint Backlog items."
+          ],
+          "de": [
+            "Es dauert 15 Minuten, egal wie lang der Sprint ist.",
+            "Es findet an jedem Arbeitstag zur gleichen Zeit am gleichen Ort statt.",
+            "Es ist für die Developers.",
+            "Product Owner und Scrum Master nehmen als Developers teil, wenn sie aktiv an Einträgen des Sprint Backlogs arbeiten."
+          ]
+        },
+        {
+          "type": "h",
+          "en": "The structure is up to the Developers",
+          "de": "Die Struktur bestimmen die Developers"
+        },
+        {
+          "type": "p",
+          "en": "The three questions about yesterday, today and impediments come from older guides and are not required. Some teams walk through their board from right to left instead.",
+          "de": "Die drei Fragen nach gestern, heute und Hindernissen stammen aus älteren Guides und sind nicht vorgeschrieben. Manche Teams gehen stattdessen ihr Board von rechts nach links durch."
+        },
+        {
+          "type": "p",
+          "en": "Daily Scrums improve communication, identify impediments, promote quick decisions and reduce the need for other meetings.",
+          "de": "Daily Scrums verbessern die Kommunikation, machen Hindernisse sichtbar, fördern schnelle Entscheidungen und machen andere Meetings überflüssig."
+        },
+        {
+          "type": "example",
+          "en": "Jonas and Ben find a code conflict. They do not discuss it in front of everyone but right after the Daily Scrum. Adapting the plan is allowed at any time of day.",
+          "de": "Jonas und Ben entdecken einen Code-Konflikt. Sie besprechen ihn nicht vor allen, sondern direkt nach dem Daily Scrum. Den Plan anzupassen ist jederzeit am Tag erlaubt."
+        },
+        {
+          "type": "tip",
+          "en": "If the Scrum Master is ill, the Daily Scrum still takes place. It is not a status report to the Scrum Master or a manager.",
+          "de": "Ist der Scrum Master krank, findet das Daily Scrum trotzdem statt. Es ist kein Statusbericht an den Scrum Master oder eine Führungskraft."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": {
+        "en": "The Sprint Review",
+        "de": "Das Sprint Review"
+      },
+      "summary": {
+        "en": "Inspecting the product with stakeholders, and why the Review is not an approval meeting.",
+        "de": "Das Produkt mit Stakeholdern überprüfen und warum das Review kein Abnahmetermin ist."
+      },
+      "seconds": 165,
+      "video": {
+        "en": "videos/t4_v5_en.mp4",
+        "de": "videos/t4_v5_de.mp4"
+      },
+      "poster": "images/t4_v5.jpg",
+      "transcript": "data/transcripts/topic-15.json",
+      "questions": "data/questions/topic-15.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Sprint Review inspects the outcome of the Sprint and determines future adaptations. The Scrum Team presents its results to key stakeholders, and progress toward the Product Goal is discussed.",
+          "de": "Das Sprint Review überprüft das Ergebnis des Sprints und legt künftige Anpassungen fest. Das Scrum Team zeigt wichtigen Stakeholdern seine Ergebnisse, und der Fortschritt zum Product Goal wird besprochen."
+        },
+        {
+          "type": "h",
+          "en": "A working session",
+          "de": "Eine Arbeitssitzung"
+        },
+        {
+          "type": "p",
+          "en": "The group looks at what was accomplished and what has changed in its environment. Then everyone works on what to do next. The Product Backlog may be adjusted to meet new opportunities.",
+          "de": "Die Gruppe schaut sich an, was erreicht wurde und was sich im Umfeld verändert hat. Dann überlegen alle gemeinsam, was als Nächstes zu tun ist. Das Product Backlog kann angepasst werden, um neue Chancen zu nutzen."
+        },
+        {
+          "type": "example",
+          "en": "Stakeholders try the cold weather unlock on real phones. Sales reports that a competitor has launched key sharing, and Legal mentions a new rule. Lena moves both topics up in the Product Backlog.",
+          "de": "Stakeholder testen das Entsperren bei Kälte auf echten Handys. Der Vertrieb berichtet, dass ein Wettbewerber Key Sharing anbietet, und die Rechtsabteilung nennt eine neue Vorschrift. Lena schiebt beide Themen im Product Backlog nach oben."
+        },
+        {
+          "type": "h",
+          "en": "The rules",
+          "de": "Die Regeln"
+        },
+        {
+          "type": "list",
+          "en": [
+            "It is the second to last event of the Sprint.",
+            "The timebox is at most 4 hours for a one-month Sprint.",
+            "Work that does not meet the Definition of Done is not presented.",
+            "The Sprint Review is never a gate to releasing value."
+          ],
+          "de": [
+            "Es ist das vorletzte Event des Sprints.",
+            "Die Timebox beträgt bei einem einmonatigen Sprint höchstens 4 Stunden.",
+            "Arbeit, die der Definition of Done nicht entspricht, wird nicht gezeigt.",
+            "Das Sprint Review ist nie eine Freigabestelle für die Auslieferung."
+          ]
+        },
+        {
+          "type": "p",
+          "en": "If something is done on day six, the team can release it on day six. At the Review it can then also show the first user feedback.",
+          "de": "Ist etwas an Tag sechs fertig, darf das Team es an Tag sechs ausliefern. Im Review kann es dann schon das erste Nutzerfeedback zeigen."
+        },
+        {
+          "type": "tip",
+          "en": "\"Stakeholders approve the Increment at the Sprint Review\" is false. Scrum has no such approval.",
+          "de": "„Stakeholder nehmen das Increment im Sprint Review ab“ ist falsch. Eine solche Abnahme gibt es in Scrum nicht."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": {
+        "en": "The Sprint Retrospective and All Five Events",
+        "de": "Die Sprint Retrospective und alle fünf Events"
+      },
+      "summary": {
+        "en": "How the team improves its way of working, and how Review and Retrospective differ.",
+        "de": "Wie das Team seine Arbeitsweise verbessert und worin sich Review und Retrospective unterscheiden."
+      },
+      "seconds": 178,
+      "video": {
+        "en": "videos/t4_v6_en.mp4",
+        "de": "videos/t4_v6_de.mp4"
+      },
+      "poster": "images/t4_v6.jpg",
+      "transcript": "data/transcripts/topic-16.json",
+      "questions": "data/questions/topic-16.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness. It concludes the Sprint. The whole Scrum Team takes part, including the Product Owner.",
+          "de": "Die Sprint Retrospective dient dazu, Wege zu mehr Qualität und Effektivität zu planen. Sie schließt den Sprint ab. Das gesamte Scrum Team nimmt teil, auch der Product Owner."
+        },
+        {
+          "type": "h",
+          "en": "What the team inspects",
+          "de": "Was das Team überprüft"
+        },
+        {
+          "type": "list",
+          "en": [
+            "Individuals",
+            "Interactions",
+            "Processes",
+            "Tools",
+            "The Definition of Done"
+          ],
+          "de": [
+            "Individuen",
+            "Interaktionen",
+            "Prozesse",
+            "Werkzeuge",
+            "Die Definition of Done"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "The team also looks at assumptions that led it astray and asks where they came from. It then picks the most helpful changes and addresses the most impactful ones as soon as possible. They may be added to the next Sprint Backlog, but this is not mandatory.",
+          "de": "Das Team betrachtet auch Annahmen, die es in die Irre geführt haben, und fragt nach ihrem Ursprung. Dann wählt es die hilfreichsten Änderungen aus und geht die wirkungsvollsten so bald wie möglich an. Sie können in das nächste Sprint Backlog aufgenommen werden, müssen es aber nicht."
+        },
+        {
+          "type": "example",
+          "en": "Three bugs reached production. In the Retrospective the team decides to add a security scan to its Definition of Done.",
+          "de": "Drei Bugs sind bis in die Produktion gelangt. In der Retrospective beschließt das Team, einen Sicherheitsscan in die Definition of Done aufzunehmen."
+        },
+        {
+          "type": "h",
+          "en": "Review or Retrospective?",
+          "de": "Review oder Retrospective?"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Sprint Review:** looks at the product, with key stakeholders, adapts the Product Backlog, at most 4 hours",
+            "**Sprint Retrospective:** looks at the way of working, with the Scrum Team, at most 3 hours"
+          ],
+          "de": [
+            "**Sprint Review:** betrachtet das Produkt, mit wichtigen Stakeholdern, passt das Product Backlog an, höchstens 4 Stunden",
+            "**Sprint Retrospective:** betrachtet die Arbeitsweise, mit dem Scrum Team, höchstens 3 Stunden"
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "Improvements do not have to wait for the Retrospective. The team adapts as soon as it learns something new.",
+          "de": "Verbesserungen müssen nicht bis zur Retrospective warten. Das Team passt sich an, sobald es etwas Neues lernt."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": {
+        "en": "Artifacts and the Product Backlog",
+        "de": "Artefakte und das Product Backlog"
+      },
+      "summary": {
+        "en": "The three artifacts with their commitments, and why there is only one Product Backlog.",
+        "de": "Die drei Artefakte mit ihren Commitments und warum es nur ein Product Backlog gibt."
+      },
+      "seconds": 177,
+      "video": {
+        "en": "videos/t5_v1_en.mp4",
+        "de": "videos/t5_v1_de.mp4"
+      },
+      "poster": "images/t5_v1.jpg",
+      "transcript": "data/transcripts/topic-17.json",
+      "questions": "data/questions/topic-17.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Scrum's artifacts represent work or value. They are designed to make key information as transparent as possible, so that everyone has the same basis for decisions.",
+          "de": "Die Scrum-Artefakte stehen für Arbeit oder Wert. Sie sollen wichtige Informationen so transparent wie möglich machen, damit alle dieselbe Entscheidungsgrundlage haben."
+        },
+        {
+          "type": "h",
+          "en": "Three artifacts, three commitments",
+          "de": "Drei Artefakte, drei Commitments"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Product Backlog:** Product Goal",
+            "**Sprint Backlog:** Sprint Goal",
+            "**Increment:** Definition of Done"
+          ],
+          "de": [
+            "**Product Backlog:** Product Goal",
+            "**Sprint Backlog:** Sprint Goal",
+            "**Increment:** Definition of Done"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "Each commitment gives its artifact a target, so that progress can be measured. A commitment is part of its artifact and not an artifact of its own.",
+          "de": "Jedes Commitment gibt seinem Artefakt ein Ziel, an dem sich der Fortschritt messen lässt. Es gehört zum Artefakt und ist kein eigenes Artefakt. In den Videos heißt es auf Deutsch „Verpflichtung“."
+        },
+        {
+          "type": "h",
+          "en": "The Product Backlog",
+          "de": "Das Product Backlog"
+        },
+        {
+          "type": "p",
+          "en": "The Product Backlog is an emergent, ordered list of what is needed to improve the product. Emergent means that it keeps changing and is never complete. Ordered means that there is a clear sequence, set by the Product Owner.",
+          "de": "Das Product Backlog ist eine emergente, geordnete Liste dessen, was zur Verbesserung des Produkts nötig ist. Emergent heißt, dass es sich ständig weiterentwickelt und nie vollständig ist. Geordnet heißt, dass es eine klare Reihenfolge gibt, die der Product Owner festlegt."
+        },
+        {
+          "type": "p",
+          "en": "It is the single source of work for the Scrum Team. Bugs, requests and ideas all belong in this one list.",
+          "de": "Es ist die einzige Quelle für die Arbeit des Scrum Teams. Bugs, Anfragen und Ideen gehören alle in diese eine Liste."
+        },
+        {
+          "type": "example",
+          "en": "\"Build the complete digital key ecosystem\" is far too big for one Sprint. \"A driver can share the key with one family member for 24 hours\" fits, so it is ready for selection in Sprint Planning.",
+          "de": "„Das komplette digitale Schlüssel-Ökosystem bauen“ ist viel zu groß für einen Sprint. „Ein Fahrer kann den Schlüssel 24 Stunden lang mit einem Familienmitglied teilen“ passt hinein und ist damit bereit für das Sprint Planning."
+        },
+        {
+          "type": "tip",
+          "en": "A \"Definition of Ready\" does not appear in the Scrum Guide. Teams may use one, but Scrum does not require it.",
+          "de": "Eine „Definition of Ready“ kommt im Scrum Guide nicht vor. Teams dürfen sie nutzen, aber Scrum verlangt sie nicht."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": {
+        "en": "Refinement and the Product Goal",
+        "de": "Refinement und das Product Goal"
+      },
+      "summary": {
+        "en": "How large items become small ones, who sizes them, and what the Product Goal is for.",
+        "de": "Wie aus großen Einträgen kleine werden, wer sie schätzt und wofür das Product Goal da ist."
+      },
+      "seconds": 204,
+      "video": {
+        "en": "videos/t5_v2_en.mp4",
+        "de": "videos/t5_v2_de.mp4"
+      },
+      "poster": "images/t5_v2.jpg",
+      "transcript": "data/transcripts/topic-18.json",
+      "questions": "data/questions/topic-18.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Product Backlog refinement means breaking items down and defining them more precisely. The team adds details such as a description, order and size. Refinement is an ongoing activity. It is not an event and has no timebox.",
+          "de": "Product Backlog Refinement heißt, Einträge zu zerlegen und genauer zu beschreiben. Das Team ergänzt Details wie Beschreibung, Reihenfolge und Größe. Refinement ist eine fortlaufende Aktivität. Es ist kein Event und hat keine Timebox."
+        },
+        {
+          "type": "example",
+          "en": "\"Key sharing\" is too big. The team splits it: share the key for 24 hours, revoke it at any time, see the remaining time and get a notification when it is used.",
+          "de": "„Key Sharing“ ist zu groß. Das Team teilt es auf: den Schlüssel 24 Stunden lang teilen, ihn jederzeit widerrufen, die Restzeit sehen und bei Nutzung eine Benachrichtigung bekommen."
+        },
+        {
+          "type": "h",
+          "en": "Who does what?",
+          "de": "Wer macht was?"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Sizing:** the Developers who will do the work. The Product Owner may influence them by helping them understand trade-offs.",
+            "**Creating items:** the Product Owner is accountable but may delegate the writing.",
+            "**Stakeholders:** they convince the Product Owner instead of adding items themselves."
+          ],
+          "de": [
+            "**Schätzen:** die Developers, die die Arbeit erledigen. Der Product Owner darf sie beeinflussen, indem er hilft, Kompromisse zu verstehen.",
+            "**Einträge erstellen:** Verantwortlich ist der Product Owner, das Schreiben lässt sich delegieren.",
+            "**Stakeholder:** Sie überzeugen den Product Owner, statt selbst Einträge hinzuzufügen."
+          ]
+        },
+        {
+          "type": "h",
+          "en": "The Product Goal",
+          "de": "Das Product Goal"
+        },
+        {
+          "type": "p",
+          "en": "The Product Goal describes a future state of the product. It is the long-term objective of the Scrum Team and part of the Product Backlog. The rest of the Product Backlog emerges to define what will fulfill it.",
+          "de": "Das Product Goal beschreibt einen künftigen Zustand des Produkts. Es ist das langfristige Ziel des Scrum Teams und Teil des Product Backlogs. Das übrige Product Backlog entsteht nach und nach und legt fest, was dieses Ziel erfüllt."
+        },
+        {
+          "type": "p",
+          "en": "A product is a vehicle to deliver value. It has a clear boundary, known stakeholders and well-defined users or customers. It can be a service, a physical product or something more abstract.",
+          "de": "Ein Produkt ist ein Mittel, um Wert zu liefern. Es hat eine klare Grenze, bekannte Stakeholder und klar definierte Nutzer oder Kunden. Es kann eine Dienstleistung, ein physisches Produkt oder etwas Abstrakteres sein."
+        },
+        {
+          "type": "tip",
+          "en": "A Scrum Team works on one Product Goal at a time. It must fulfill or abandon that goal before taking on the next one.",
+          "de": "Ein Scrum Team verfolgt immer nur ein Product Goal. Es muss dieses Ziel erreichen oder aufgeben, bevor es das nächste angeht."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": {
+        "en": "The Sprint Backlog",
+        "de": "Das Sprint Backlog"
+      },
+      "summary": {
+        "en": "Why, what and how in one plan that the Developers update throughout the Sprint.",
+        "de": "Warum, Was und Wie in einem Plan, den die Developers den ganzen Sprint über aktualisieren."
+      },
+      "seconds": 172,
+      "video": {
+        "en": "videos/t5_v3_en.mp4",
+        "de": "videos/t5_v3_de.mp4"
+      },
+      "poster": "images/t5_v3.jpg",
+      "transcript": "data/transcripts/topic-19.json",
+      "questions": "data/questions/topic-19.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Sprint Backlog consists of three parts.",
+          "de": "Das Sprint Backlog besteht aus drei Teilen."
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Why:** the Sprint Goal",
+            "**What:** the Product Backlog items selected for the Sprint",
+            "**How:** an actionable plan for delivering the Increment"
+          ],
+          "de": [
+            "**Warum:** das Sprint Goal",
+            "**Was:** die für den Sprint ausgewählten Product-Backlog-Einträge",
+            "**Wie:** ein umsetzbarer Plan für die Lieferung des Increments"
+          ]
+        },
+        {
+          "type": "h",
+          "en": "A plan by and for the Developers",
+          "de": "Ein Plan von den Developers für die Developers"
+        },
+        {
+          "type": "p",
+          "en": "The Developers create the plan because it helps them work. It is not a report for controlling people. During the Sprint only the Developers change it. Nobody else adds tasks or assigns them.",
+          "de": "Die Developers erstellen den Plan, weil er ihnen bei der Arbeit hilft. Er ist kein Kontrollbericht. Während des Sprints ändern ihn nur die Developers. Niemand sonst fügt Aufgaben hinzu oder weist sie zu."
+        },
+        {
+          "type": "example",
+          "en": "On day four Lena asks for an extra unlock animation. The Developers explain that it would put the Sprint Goal at risk. Lena puts the idea in the Product Backlog for later.",
+          "de": "An Tag vier wünscht sich Lena zusätzlich eine Entsperr-Animation. Die Developers erklären, dass das Sprint Goal dadurch in Gefahr wäre. Lena nimmt die Idee für später in das Product Backlog auf."
+        },
+        {
+          "type": "h",
+          "en": "It changes every day",
+          "de": "Es ändert sich jeden Tag"
+        },
+        {
+          "type": "p",
+          "en": "The Sprint Backlog is a highly visible, real-time picture of the planned work. It is updated throughout the Sprint as more is learned. It needs enough detail for the Developers to inspect their progress in the Daily Scrum.",
+          "de": "Das Sprint Backlog ist ein gut sichtbares Echtzeitbild der geplanten Arbeit. Es wird während des Sprints aktualisiert, sobald man mehr weiß. Es braucht genug Details, damit die Developers im Daily Scrum ihren Fortschritt überprüfen können."
+        },
+        {
+          "type": "tip",
+          "en": "Not all tasks have to be known at the end of Sprint Planning. The plan may change often, as long as the Sprint Goal stays the same.",
+          "de": "Am Ende des Sprint Plannings müssen nicht alle Aufgaben bekannt sein. Der Plan darf sich oft ändern, solange das Sprint Goal gleich bleibt."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": {
+        "en": "The Sprint Goal",
+        "de": "Das Sprint Goal"
+      },
+      "summary": {
+        "en": "One objective for the Sprint that gives focus and still leaves room for changes.",
+        "de": "Ein Ziel für den Sprint, das Fokus gibt und trotzdem Spielraum lässt."
+      },
+      "seconds": 164,
+      "video": {
+        "en": "videos/t5_v4_en.mp4",
+        "de": "videos/t5_v4_de.mp4"
+      },
+      "poster": "images/t5_v4.jpg",
+      "transcript": "data/transcripts/topic-20.json",
+      "questions": "data/questions/topic-20.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "The Sprint Goal is the single objective for the Sprint. \"Finish items 12, 15 and 17\" is only a list. \"Drivers can reliably unlock their car in cold weather\" is a goal, because it says why the work matters.",
+          "de": "Das Sprint Goal ist das eine Ziel des Sprints. „Einträge 12, 15 und 17 fertigstellen“ ist nur eine Liste. „Fahrer können ihr Auto bei Kälte zuverlässig entsperren“ ist ein Ziel, denn es sagt, warum die Arbeit wichtig ist."
+        },
+        {
+          "type": "h",
+          "en": "Who creates it, who commits to it?",
+          "de": "Wer erstellt es, wer verpflichtet sich?"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Created by** the whole Scrum Team in Sprint Planning",
+            "**Commitment by** the Developers"
+          ],
+          "de": [
+            "**Erstellt** vom gesamten Scrum Team im Sprint Planning",
+            "**Commitment** der Developers"
+          ]
+        },
+        {
+          "type": "p",
+          "en": "The Developers commit to the goal, not to every single item. That gives them flexibility in the exact work. The goal also creates focus and encourages the team to work together instead of on separate initiatives.",
+          "de": "Die Developers verpflichten sich auf das Ziel, nicht auf jeden einzelnen Eintrag. Dadurch bleiben sie bei der genauen Arbeit flexibel. Außerdem schafft das Ziel Fokus und fördert, dass alle zusammenarbeiten statt an getrennten Vorhaben."
+        },
+        {
+          "type": "h",
+          "en": "When the work turns out differently",
+          "de": "Wenn die Arbeit anders verläuft"
+        },
+        {
+          "type": "p",
+          "en": "The Developers negotiate the scope of the Sprint Backlog with the Product Owner, without affecting the Sprint Goal.",
+          "de": "Die Developers verhandeln den Umfang des Sprint Backlogs mit dem Product Owner, ohne das Sprint Goal zu beeinträchtigen."
+        },
+        {
+          "type": "example",
+          "en": "On day six, the low-battery warning turns out to need a new backend interface. Together with Lena, the Developers move it back to the Product Backlog. The cold weather goal is still reachable.",
+          "de": "An Tag sechs zeigt sich, dass die Akkuwarnung eine neue Backend-Schnittstelle braucht. Gemeinsam mit Lena verschieben die Developers sie zurück ins Product Backlog. Das Ziel für kaltes Wetter bleibt erreichbar."
+        },
+        {
+          "type": "h",
+          "en": "Product Goal or Sprint Goal?",
+          "de": "Product Goal oder Sprint Goal?"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Product Goal:** long-term, for the whole product, commitment for the Product Backlog",
+            "**Sprint Goal:** for one Sprint, commitment for the Sprint Backlog"
+          ],
+          "de": [
+            "**Product Goal:** langfristig, für das ganze Produkt, Commitment zum Product Backlog",
+            "**Sprint Goal:** für einen Sprint, Commitment zum Sprint Backlog"
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "A Sprint has exactly one Sprint Goal. If the work is bigger than expected, the scope changes and the goal stays.",
+          "de": "Ein Sprint hat genau ein Sprint Goal. Ist die Arbeit größer als erwartet, ändert sich der Umfang, und das Ziel bleibt."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": {
+        "en": "The Increment and the Definition of Done",
+        "de": "Das Increment und die Definition of Done"
+      },
+      "summary": {
+        "en": "When work counts as done, and what happens to work that is not.",
+        "de": "Wann Arbeit als fertig gilt und was mit nicht fertiger Arbeit passiert."
+      },
+      "seconds": 183,
+      "video": {
+        "en": "videos/t5_v5_en.mp4",
+        "de": "videos/t5_v5_de.mp4"
+      },
+      "poster": "images/t5_v5.jpg",
+      "transcript": "data/transcripts/topic-21.json",
+      "questions": "data/questions/topic-21.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "An Increment is a concrete stepping stone toward the Product Goal. Each Increment builds on all earlier ones and is thoroughly verified, so that everything works together. To provide value, it must be usable.",
+          "de": "Ein Increment ist ein konkreter Schritt in Richtung Product Goal. Jedes Increment baut auf allen früheren auf und ist gründlich geprüft, damit alles zusammen funktioniert. Um Wert zu liefern, muss es nutzbar sein."
+        },
+        {
+          "type": "h",
+          "en": "More than one per Sprint",
+          "de": "Mehr als eines pro Sprint"
+        },
+        {
+          "type": "p",
+          "en": "A team can create several Increments within a Sprint and deliver them before the Sprint ends. The sum of the Increments is presented at the Sprint Review.",
+          "de": "Ein Team kann innerhalb eines Sprints mehrere Increments erstellen und sie schon vor dem Sprintende ausliefern. Im Sprint Review wird die Summe der Increments gezeigt."
+        },
+        {
+          "type": "h",
+          "en": "The Definition of Done",
+          "de": "Die Definition of Done"
+        },
+        {
+          "type": "p",
+          "en": "The Definition of Done is a formal description of the state of the Increment when it meets the quality measures required for the product. It gives everyone the same understanding of \"done\". An Increment is born the moment a Product Backlog item meets it.",
+          "de": "Die Definition of Done beschreibt formal, in welchem Zustand das Increment ist, wenn es die Qualitätsanforderungen an das Produkt erfüllt. So verstehen alle dasselbe unter „fertig“. Sobald ein Product-Backlog-Eintrag sie erfüllt, entsteht ein Increment."
+        },
+        {
+          "type": "example",
+          "en": "Code reviewed, automated tests passed, tested on iOS and Android, security scan passed and help text updated: only when every point is met is the item done.",
+          "de": "Code geprüft, automatische Tests bestanden, auf iOS und Android getestet, Sicherheitsscan bestanden und Hilfetext aktualisiert: Erst wenn jeder Punkt erfüllt ist, ist der Eintrag fertig."
+        },
+        {
+          "type": "h",
+          "en": "Work that is not done",
+          "de": "Nicht fertige Arbeit"
+        },
+        {
+          "type": "p",
+          "en": "It cannot be released or even presented at the Sprint Review. It returns to the Product Backlog for future consideration and does not move into the next Sprint automatically.",
+          "de": "Sie darf weder ausgeliefert noch im Sprint Review gezeigt werden. Sie kommt zurück ins Product Backlog, wo später über sie entschieden wird. In den nächsten Sprint wandert sie nicht automatisch."
+        },
+        {
+          "type": "tip",
+          "en": "Acceptance criteria belong to one item. The Definition of Done is the same quality bar for every item.",
+          "de": "Akzeptanzkriterien gehören zu einem einzelnen Eintrag. Die Definition of Done gilt als gleicher Qualitätsmaßstab für alle Einträge."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": {
+        "en": "Who Creates the Definition of Done",
+        "de": "Wer die Definition of Done erstellt"
+      },
+      "summary": {
+        "en": "Organizational standards, stricter team rules and several teams on one product.",
+        "de": "Standards der Organisation, strengere Teamregeln und mehrere Teams an einem Produkt."
+      },
+      "seconds": 177,
+      "video": {
+        "en": "videos/t5_v6_en.mp4",
+        "de": "videos/t5_v6_de.mp4"
+      },
+      "poster": "images/t5_v6.jpg",
+      "transcript": "data/transcripts/topic-22.json",
+      "questions": "data/questions/topic-22.json",
+      "sharedQuestions": null,
+      "reading": [
+        {
+          "type": "p",
+          "en": "Who creates the Definition of Done depends on whether the organization already has a standard.",
+          "de": "Wer die Definition of Done erstellt, hängt davon ab, ob die Organisation schon einen Standard hat."
+        },
+        {
+          "type": "list",
+          "en": [
+            "**The organization has a standard:** all Scrum Teams must follow it as a minimum.",
+            "**There is no standard:** the Scrum Team must create a Definition of Done appropriate for the product."
+          ],
+          "de": [
+            "**Es gibt einen Standard der Organisation:** Alle Scrum Teams müssen ihn mindestens einhalten.",
+            "**Es gibt keinen Standard:** Das Scrum Team muss eine Definition of Done erstellen, die zum Produkt passt."
+          ]
+        },
+        {
+          "type": "p",
+          "en": "\"As a minimum\" means that a team can be stricter, but never weaker. \"The Scrum Team\" means the Product Owner, the Scrum Master and the Developers together.",
+          "de": "„Mindestens“ heißt, dass ein Team strenger sein darf, aber nie weniger streng. Mit „Scrum Team“ sind Product Owner, Scrum Master und Developers gemeinsam gemeint."
+        },
+        {
+          "type": "example",
+          "en": "The car company requires a cybersecurity check for all software. The car key team includes it and adds its own rules: tests on iOS and Android, and passed regression tests.",
+          "de": "Das Autounternehmen verlangt für jede Software eine Cybersicherheitsprüfung. Das Autoschlüssel-Team übernimmt sie und ergänzt eigene Regeln: Tests auf iOS und Android sowie bestandene Regressionstests."
+        },
+        {
+          "type": "h",
+          "en": "Who has to follow it?",
+          "de": "Wer muss sie einhalten?"
+        },
+        {
+          "type": "p",
+          "en": "The Developers are required to conform to the Definition of Done. If several Scrum Teams work on one product, they must define the same Definition of Done together and all comply with it.",
+          "de": "Die Developers müssen sich an die Definition of Done halten. Arbeiten mehrere Scrum Teams an einem Produkt, müssen sie gemeinsam dieselbe Definition of Done festlegen und alle einhalten."
+        },
+        {
+          "type": "h",
+          "en": "When does it change?",
+          "de": "Wann ändert sie sich?"
+        },
+        {
+          "type": "p",
+          "en": "The Sprint Retrospective is the natural place, because the team inspects its Definition of Done there. It usually becomes stricter over time.",
+          "de": "Die Sprint Retrospective bietet sich an, weil das Team dort seine Definition of Done überprüft. Meistens wird sie mit der Zeit strenger."
+        },
+        {
+          "type": "h",
+          "en": "All three artifacts",
+          "de": "Alle drei Artefakte"
+        },
+        {
+          "type": "list",
+          "en": [
+            "**Product Backlog:** emergent, ordered list. Commitment: Product Goal. Accountable: Product Owner.",
+            "**Sprint Backlog:** Sprint Goal, selected items and plan. Commitment: Sprint Goal. It belongs to the Developers.",
+            "**Increment:** usable stepping stone. Commitment: Definition of Done. Accountable: the entire Scrum Team."
+          ],
+          "de": [
+            "**Product Backlog:** emergente, geordnete Liste. Commitment: Product Goal. Verantwortlich: Product Owner.",
+            "**Sprint Backlog:** Sprint Goal, ausgewählte Einträge und Plan. Commitment: Sprint Goal. Es gehört den Developers.",
+            "**Increment:** nutzbarer Schritt. Commitment: Definition of Done. Verantwortlich: das gesamte Scrum Team."
+          ]
+        },
+        {
+          "type": "tip",
+          "en": "Neither the Scrum Master nor the Product Owner creates the Definition of Done alone.",
+          "de": "Weder der Scrum Master noch der Product Owner erstellt die Definition of Done allein."
         }
       ]
     }

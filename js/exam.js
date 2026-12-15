@@ -42,7 +42,7 @@ let minutes = selectedMode.minutes;
     /* Same number of questions from every topic, in random order */
 
     function drawQuestions() {
-        const piles = perTopic.map(shuffle);
+        const piles = shuffle(perTopic.map(shuffle));   // random video order, so short exams cover all chapters
         const picked = [];
         while (picked.length < total && piles.some(p => p.length)) {
             for (const pile of piles) if (pile.length && picked.length < total) picked.push(pile.pop());

@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-22",
+  "topic": "Who Creates the Definition of Done",
+  "topic_de": "Wer die Definition of Done erstellt",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T22-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Die Organisation hat keinen Standard für die Definition of Done. Wer muss sie erstellen?",
+        "en": "The organization has no standard for the Definition of Done. Who must create it?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master hilft, erstellt sie aber nicht allein.",
+            "en": "The Scrum Master helps but does not create it alone."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Scrum Team",
+          "en": "The Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Sie muss zum Produkt passen.",
+            "en": "It must be appropriate for the product."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ist als ein Mitglied des Teams beteiligt.",
+            "en": "The Product Owner takes part as one member of the team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Qualitätsabteilung",
+          "en": "The quality department",
+          "correct": false,
+          "explanation": {
+            "de": "Ohne Standard der Organisation ist das Sache des Scrum Teams.",
+            "en": "Without an organizational standard, this is up to the Scrum Team."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Ein Scrum Team darf die Definition of Done der Organisation um strengere Kriterien ergänzen.",
+        "en": "True or false: A Scrum Team may add stricter criteria to the organization's Definition of Done."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Der Standard ist ein Minimum. Strenger ist erlaubt, weniger streng nicht.",
+            "en": "The standard is a minimum. Stricter is allowed, weaker is not."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Der Standard ist ein Minimum. Strenger ist erlaubt, weniger streng nicht.",
+            "en": "The standard is a minimum. Stricter is allowed, weaker is not."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Drei Scrum Teams arbeiten am selben Produkt. Was gilt für die Definition of Done?",
+        "en": "Three Scrum Teams work on the same product. What applies to the Definition of Done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Jedes Team nutzt nur seine eigene",
+          "en": "Each team uses only its own",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde „fertig“ in jedem Team etwas anderes bedeuten.",
+            "en": "Then \"done\" would mean something different in each team."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das größte Team entscheidet für alle",
+          "en": "The largest team decides for all",
+          "correct": false,
+          "explanation": {
+            "de": "Die Teams legen sie gemeinsam fest.",
+            "en": "The teams define it together."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner schreibt für jedes Team eine eigene",
+          "en": "The Product Owner writes one for each team",
+          "correct": false,
+          "explanation": {
+            "de": "Es gibt eine gemeinsame Definition of Done.",
+            "en": "There is one shared Definition of Done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie legen gemeinsam dieselbe fest und halten sie alle ein",
+          "en": "They define the same one together and all comply with it",
+          "correct": true,
+          "explanation": {
+            "de": "Nur dann ist das gesamte Produkt wirklich fertig.",
+            "en": "Only then is the combined product really done."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer muss sich an die Definition of Done halten?",
+        "en": "Who is required to conform to the Definition of Done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Stakeholder",
+          "en": "The stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder bauen das Produkt nicht.",
+            "en": "Stakeholders do not build the product."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur die Tester im Team",
+          "en": "Only the testers in the team",
+          "correct": false,
+          "explanation": {
+            "de": "Qualität ist Sache aller Developers.",
+            "en": "Quality is a matter for all Developers."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Developers",
+          "en": "The Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Das gehört zu ihrer Verantwortung für Qualität.",
+            "en": "It is part of their accountability for quality."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Management",
+          "en": "The management",
+          "correct": false,
+          "explanation": {
+            "de": "Das Management kann einen Standard setzen, erstellt aber das Increment nicht.",
+            "en": "Management may set a standard but does not build the Increment."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Termin rückt näher. Darf das Team einen Punkt der Definition of Done der Organisation weglassen?",
+        "en": "A deadline is close. May the team skip one point of the organization's Definition of Done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nein, der Standard ist das Minimum",
+          "en": "No, the standard is the minimum",
+          "correct": true,
+          "explanation": {
+            "de": "Der Umfang ist verhandelbar, die Qualität wird nicht gesenkt.",
+            "en": "The scope can be negotiated, but quality cannot be lowered."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ja, wenn der Product Owner zustimmt",
+          "en": "Yes, if the Product Owner agrees",
+          "correct": false,
+          "explanation": {
+            "de": "Auch der Product Owner kann den Standard nicht aufheben.",
+            "en": "The Product Owner cannot override the standard either."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ja, wenn es im nächsten Sprint nachgeholt wird",
+          "en": "Yes, if it is made up for in the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Dann ist die Arbeit in diesem Sprint nicht fertig.",
+            "en": "Then the work is not done in this Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ja, wenn der Scrum Master es dokumentiert",
+          "en": "Yes, if the Scrum Master documents it",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Dokumentation ändert nichts an der Qualität.",
+            "en": "Documentation does not change the quality."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T22-06",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Paare aus Artefakt und Commitment sind richtig?",
+        "en": "Which two pairs of artifact and commitment are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Product Backlog und Product Goal",
+          "en": "Product Backlog and Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Das Product Goal ist das langfristige Ziel.",
+            "en": "The Product Goal is the long-term target."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sprint Backlog und Sprint Goal",
+          "en": "Sprint Backlog and Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Goal ist das Ziel des Sprints.",
+            "en": "The Sprint Goal is the objective of the Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Increment und Sprint Goal",
+          "en": "Increment and Sprint Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Zum Increment gehört die Definition of Done.",
+            "en": "The Definition of Done belongs to the Increment."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sprint Backlog und Definition of Done",
+          "en": "Sprint Backlog and Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Zum Sprint Backlog gehört das Sprint Goal.",
+            "en": "The Sprint Goal belongs to the Sprint Backlog."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    }
+  ]
+}

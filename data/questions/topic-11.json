@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-11",
+  "topic": "Events Overview and the Sprint",
+  "topic_de": "Die Events im Überblick und der Sprint",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T11-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie lang ist die Timebox des Sprint Plannings bei einem einmonatigen Sprint?",
+        "en": "What is the timebox of Sprint Planning for a one-month Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Genau 8 Stunden",
+          "en": "Exactly 8 hours",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Timebox ist ein Höchstwert. Das Event darf früher enden.",
+            "en": "A timebox is a maximum. The event may end earlier."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Höchstens 8 Stunden",
+          "en": "A maximum of 8 hours",
+          "correct": true,
+          "explanation": {
+            "de": "Bei kürzeren Sprints ist das Event in der Regel kürzer.",
+            "en": "For shorter Sprints the event is usually shorter."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Höchstens 4 Stunden",
+          "en": "A maximum of 4 hours",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist die Timebox des Sprint Reviews.",
+            "en": "This is the timebox of the Sprint Review."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Höchstens 3 Stunden",
+          "en": "A maximum of 3 hours",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist die Timebox der Sprint Retrospective.",
+            "en": "This is the timebox of the Sprint Retrospective."
+          }
+        }
+      ],
+      "source_section": "Scrum Events"
+    },
+    {
+      "id": "T11-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Product Backlog Refinement ist eines der fünf Scrum Events.",
+        "en": "True or false: Product Backlog refinement is one of the five Scrum events."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Refinement ist eine fortlaufende Aktivität. Die fünf Events sind Sprint, Sprint Planning, Daily Scrum, Sprint Review und Sprint Retrospective.",
+            "en": "Refinement is an ongoing activity. The five events are the Sprint, Sprint Planning, the Daily Scrum, the Sprint Review and the Sprint Retrospective."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Refinement ist eine fortlaufende Aktivität. Die fünf Events sind Sprint, Sprint Planning, Daily Scrum, Sprint Review und Sprint Retrospective.",
+            "en": "Refinement is an ongoing activity. The five events are the Sprint, Sprint Planning, the Daily Scrum, the Sprint Review and the Sprint Retrospective."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T11-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Die Developers brauchen zwei Tage mehr, um ihre Arbeit fertigzustellen. Was passiert mit dem Sprint?",
+        "en": "The Developers need two more days to finish their work. What happens to the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Er wird um zwei Tage verlängert",
+          "en": "It is extended by two days",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints haben eine feste Länge.",
+            "en": "Sprints have a fixed length."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Er wird verlängert, wenn der Product Owner zustimmt",
+          "en": "It is extended if the Product Owner agrees",
+          "correct": false,
+          "explanation": {
+            "de": "Niemand kann einen Sprint verlängern.",
+            "en": "Nobody can extend a Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Sprint Review entfällt, um Zeit zu sparen",
+          "en": "The Sprint Review is skipped to save time",
+          "correct": false,
+          "explanation": {
+            "de": "Alle Events finden in jedem Sprint statt.",
+            "en": "All events take place in every Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Er endet wie geplant",
+          "en": "It ends as planned",
+          "correct": true,
+          "explanation": {
+            "de": "Nicht fertige Arbeit kommt zurück ins Product Backlog.",
+            "en": "Unfinished work returns to the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T11-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Wann beginnt ein neuer Sprint?",
+        "en": "When does a new Sprint start?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sofort nach dem Ende des vorherigen Sprints",
+          "en": "Immediately after the previous Sprint ends",
+          "correct": true,
+          "explanation": {
+            "de": "Zwischen den Sprints gibt es keine Pausen.",
+            "en": "There are no breaks between Sprints."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nachdem die Stakeholder das Increment abgenommen haben",
+          "en": "After the stakeholders have approved the Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Abnahme gibt es in Scrum nicht.",
+            "en": "Scrum has no such approval."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nach einer kurzen Vorbereitungsphase",
+          "en": "After a short preparation phase",
+          "correct": false,
+          "explanation": {
+            "de": "Die gesamte Arbeit für das Product Goal findet innerhalb von Sprints statt.",
+            "en": "All work toward the Product Goal happens within Sprints."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Am ersten Montag des nächsten Monats",
+          "en": "On the first Monday of the next month",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum schreibt keinen Wochentag vor.",
+            "en": "Scrum does not set a weekday."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T11-05",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen über Sprints sind richtig?",
+        "en": "Which two statements about Sprints are correct?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie dauern höchstens einen Monat",
+          "en": "They last one month or less",
+          "correct": true,
+          "explanation": {
+            "de": "Ein Monat ist die Obergrenze.",
+            "en": "One month is the upper limit."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie enthalten alle anderen Scrum Events",
+          "en": "They contain all other Scrum events",
+          "correct": true,
+          "explanation": {
+            "de": "Der Sprint ist der Container für die anderen Events.",
+            "en": "The Sprint is the container for the other events."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der erste ist ein „Sprint Null“ für die Vorbereitung",
+          "en": "The first one is a \"Sprint Zero\" for the setup",
+          "correct": false,
+          "explanation": {
+            "de": "Einen solchen Sprint gibt es im Scrum Guide nicht.",
+            "en": "The Scrum Guide has no such Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Auf jeden Entwicklungs-Sprint folgt ein eigener Test-Sprint",
+          "en": "A separate testing Sprint follows every development Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Tests für die Definition of Done finden im selben Sprint statt.",
+            "en": "Testing needed for the Definition of Done happens in the same Sprint."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T11-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie lang ist das Daily Scrum in einem zweiwöchigen Sprint?",
+        "en": "How long is the Daily Scrum in a two-week Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "7,5 Minuten",
+          "en": "7.5 minutes",
+          "correct": false,
+          "explanation": {
+            "de": "Die Timebox hängt nicht von der Sprintlänge ab.",
+            "en": "The timebox does not depend on the Sprint length."
+          }
+        },
+        {
+          "id": "B",
+          "de": "10 Minuten",
+          "en": "10 minutes",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide legt 15 Minuten fest.",
+            "en": "The Scrum Guide sets 15 minutes."
+          }
+        },
+        {
+          "id": "C",
+          "de": "15 Minuten",
+          "en": "15 minutes",
+          "correct": true,
+          "explanation": {
+            "de": "Es sind 15 Minuten bei jeder Sprintlänge.",
+            "en": "It is 15 minutes for every Sprint length."
+          }
+        },
+        {
+          "id": "D",
+          "de": "So lange, wie das Team braucht",
+          "en": "As long as the team needs",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum hat eine Timebox.",
+            "en": "The Daily Scrum has a timebox."
+          }
+        }
+      ],
+      "source_section": "Scrum Events"
+    }
+  ]
+}

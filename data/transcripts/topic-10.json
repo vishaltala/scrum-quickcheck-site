@@ -1,0 +1,394 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    7.69,
+    "The Scrum Master serves the Scrum Team, but also the Product Owner and the whole organization."
+   ]
+  ],
+  [
+   [
+    8.04,
+    11.48,
+    "Four ways to serve the Product Owner."
+   ],
+   [
+    11.48,
+    19.79,
+    "One: helping find techniques for effective Product Goal definition and Product Backlog management."
+   ],
+   [
+    19.79,
+    28.59,
+    "Lena struggles to order two hundred items, and Max shows her techniques like grouping by value and risk."
+   ],
+   [
+    28.59,
+    36.42,
+    "Two: helping the Scrum Team understand the need for clear and concise Product Backlog items."
+   ],
+   [
+    36.42,
+    43.14,
+    "Three: helping establish empirical product planning for a complex environment."
+   ],
+   [
+    43.14,
+    49.13,
+    "Instead of a fixed twelve-month plan: plan, deliver, inspect, update."
+   ],
+   [
+    49.13,
+    55.05,
+    "Four: facilitating stakeholder collaboration as requested or needed."
+   ]
+  ],
+  [
+   [
+    55.4,
+    64.59,
+    "Exam trap: when the Product Owner is busy, the Scrum Master orders the Product Backlog: false."
+   ],
+   [
+    64.59,
+    67.35,
+    "Max helps, Lena decides."
+   ]
+  ],
+  [
+   [
+    67.7,
+    71.14,
+    "Four ways to serve the organization."
+   ],
+   [
+    71.14,
+    81.46,
+    "One: leading, training and coaching the organization in its Scrum adoption, for example a workshop for department heads."
+   ],
+   [
+    81.46,
+    85.97,
+    "Two: planning and advising Scrum implementations."
+   ],
+   [
+    85.97,
+    94.82,
+    "Three: helping employees and stakeholders understand and enact an empirical approach for complex work."
+   ],
+   [
+    94.82,
+    103.25,
+    "When management asks why the team cannot promise every feature by March, Max explains empiricism."
+   ],
+   [
+    103.25,
+    113.98,
+    "Four: removing barriers between stakeholders and Scrum Teams, for example letting real users join the Sprint Review directly."
+   ]
+  ],
+  [
+   [
+    114.33,
+    119.74,
+    "The exam pattern: the best answer teaches, coaches or enables."
+   ],
+   [
+    119.74,
+    121.41,
+    "Let's practice."
+   ],
+   [
+    121.41,
+    124.98,
+    "The Developers ask Max to assign tasks."
+   ],
+   [
+    124.98,
+    128.64,
+    "Right answer: coach them to self-manage."
+   ],
+   [
+    128.64,
+    133.49,
+    "A manager wants a performance report on each Developer."
+   ],
+   [
+    133.49,
+    138.73,
+    "Right answer: explain that the team is accountable together."
+   ],
+   [
+    138.73,
+    143.34,
+    "A stakeholder gives work directly to the Developers."
+   ],
+   [
+    143.34,
+    149.46,
+    "Right answer: coach everyone that changes go through the Product Owner."
+   ],
+   [
+    149.46,
+    152.8,
+    "The Daily Scrum takes forty minutes."
+   ],
+   [
+    152.8,
+    158.44,
+    "Right answer: coach the Developers to keep it within its timebox."
+   ]
+  ],
+  [
+   [
+    158.79,
+    161.94,
+    "Finally, all three side by side."
+   ],
+   [
+    161.94,
+    165.68,
+    "The Developers ask: how do we build it?"
+   ],
+   [
+    165.68,
+    168.5,
+    "They own the Sprint Backlog."
+   ],
+   [
+    168.5,
+    172.07,
+    "The Product Owner asks: what and why?"
+   ],
+   [
+    172.07,
+    176.72,
+    "She owns the Product Backlog and the Product Goal."
+   ],
+   [
+    176.72,
+    180.95,
+    "The Scrum Master asks: is Scrum working well?"
+   ],
+   [
+    180.95,
+    187.59,
+    "He is accountable for establishing Scrum and for the team's effectiveness."
+   ],
+   [
+    187.59,
+    196.14,
+    "And together, the entire Scrum Team is accountable for a valuable, useful Increment every Sprint."
+   ]
+  ],
+  [
+   [
+    196.49,
+    199.29,
+    "That completes Topic three."
+   ],
+   [
+    199.29,
+    202.26,
+    "Next topic: the Scrum events."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    7.69,
+    "Der Scrum Master dient dem Scrum Team, aber auch dem Product Owner und der gesamten Organisation."
+   ]
+  ],
+  [
+   [
+    8.04,
+    11.01,
+    "Vier Arten, dem Product Owner zu dienen."
+   ],
+   [
+    11.01,
+    20.39,
+    "Erstens: Unterstützung bei der Suche nach Techniken für eine effektive Definition des Product Goals und für das Product Backlog Management."
+   ],
+   [
+    20.39,
+    28.28,
+    "Lena kämpft damit, zweihundert Items zu ordnen, und Max zeigt ihr Techniken wie das Gruppieren nach Wert und Risiko."
+   ],
+   [
+    28.28,
+    36.36,
+    "Zweitens: Unterstützung des Scrum Teams beim Verständnis der Notwendigkeit klarer und prägnanter Product Backlog Items."
+   ],
+   [
+    36.36,
+    43.35,
+    "Drittens: Unterstützung bei der Etablierung einer empirischen Produktplanung für ein komplexes Umfeld."
+   ],
+   [
+    43.35,
+    48.71,
+    "Statt eines festen Zwölf-Monats-Plans: planen, liefern, überprüfen, anpassen."
+   ],
+   [
+    48.71,
+    55.05,
+    "Viertens: Ermöglichung der Zusammenarbeit mit Stakeholdern, wie gewünscht oder erforderlich."
+   ]
+  ],
+  [
+   [
+    55.4,
+    64.59,
+    "Prüfungsfalle: Wenn der Product Owner beschäftigt ist, ordnet der Scrum Master das Product Backlog: falsch."
+   ],
+   [
+    64.59,
+    67.35,
+    "Max hilft, Lena entscheidet."
+   ]
+  ],
+  [
+   [
+    67.7,
+    70.69,
+    "Vier Arten, der Organisation zu dienen."
+   ],
+   [
+    70.69,
+    79.85,
+    "Erstens: Führung, Schulung und Coaching der Organisation bei ihrer Scrum-Einführung, zum Beispiel ein Workshop für Abteilungsleiter."
+   ],
+   [
+    79.85,
+    85.96,
+    "Zweitens: Planung und Beratung von Scrum-Implementierungen innerhalb der Organisation."
+   ],
+   [
+    85.96,
+    95.99,
+    "Drittens: Unterstützung der Mitarbeitenden und Stakeholder beim Verständnis und bei der Umsetzung eines empirischen Ansatzes für komplexe Arbeit."
+   ],
+   [
+    95.99,
+    103.89,
+    "Wenn das Management fragt, warum das Team nicht jedes Feature bis März versprechen kann, erklärt Max die Empirie."
+   ],
+   [
+    103.89,
+    113.99,
+    "Viertens: Beseitigung von Hindernissen zwischen Stakeholdern und Scrum Teams, zum Beispiel echte Nutzer direkt am Sprint Review teilnehmen lassen."
+   ]
+  ],
+  [
+   [
+    114.33,
+    119.66,
+    "Das Prüfungsmuster: Die beste Antwort lehrt, coacht oder ermöglicht."
+   ],
+   [
+    119.66,
+    120.74,
+    "Üben wir."
+   ],
+   [
+    120.74,
+    124.55,
+    "Die Developers bitten Max, Aufgaben zuzuweisen."
+   ],
+   [
+    124.55,
+    128.58,
+    "Richtige Antwort: Coache sie zum Selbstmanagement."
+   ],
+   [
+    128.58,
+    133.4,
+    "Ein Manager will einen Leistungsbericht über jeden Developer."
+   ],
+   [
+    133.4,
+    138.87,
+    "Richtige Antwort: Erkläre, dass das Team gemeinsam verantwortlich ist."
+   ],
+   [
+    138.87,
+    143.11,
+    "Ein Stakeholder gibt Arbeit direkt an die Developers."
+   ],
+   [
+    143.11,
+    149.09,
+    "Richtige Antwort: Coache alle, dass Änderungen über den Product Owner laufen."
+   ],
+   [
+    149.09,
+    152.32,
+    "Das Daily Scrum dauert vierzig Minuten."
+   ],
+   [
+    152.32,
+    158.44,
+    "Richtige Antwort: Coache die Developers, es innerhalb seiner Timebox zu halten."
+   ]
+  ],
+  [
+   [
+    158.79,
+    161.96,
+    "Zum Schluss alle drei nebeneinander."
+   ],
+   [
+    161.96,
+    165.43,
+    "Die Developers fragen: Wie bauen wir es?"
+   ],
+   [
+    165.43,
+    168.3,
+    "Ihnen gehört das Sprint Backlog."
+   ],
+   [
+    168.3,
+    171.69,
+    "Der Product Owner fragt: Was und warum?"
+   ],
+   [
+    171.69,
+    176.14,
+    "Ihr gehören das Product Backlog und das Product Goal."
+   ],
+   [
+    176.14,
+    180.14,
+    "Der Scrum Master fragt: Funktioniert Scrum gut?"
+   ],
+   [
+    180.14,
+    187.16,
+    "Er ist verantwortlich für die Etablierung von Scrum und für die Effektivität des Teams."
+   ],
+   [
+    187.16,
+    196.14,
+    "Und gemeinsam ist das gesamte Scrum Team für ein wertvolles, nützliches Increment in jedem Sprint verantwortlich."
+   ]
+  ],
+  [
+   [
+    196.49,
+    199.13,
+    "Das schließt Thema drei ab."
+   ],
+   [
+    199.13,
+    202.26,
+    "Nächstes Thema: die Scrum Events."
+   ]
+  ]
+ ]
+}

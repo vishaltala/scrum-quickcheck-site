@@ -1,0 +1,344 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    4.55,
+    "The Sprint Goal is the single objective for the Sprint."
+   ],
+   [
+    4.55,
+    10.37,
+    "Bad: finish items twelve, fifteen, seventeen, twenty-two and thirty-one."
+   ],
+   [
+    10.37,
+    13.28,
+    "That is just a list, with no why."
+   ],
+   [
+    13.28,
+    18.2,
+    "Good: drivers can reliably unlock their car in cold weather."
+   ],
+   [
+    18.2,
+    21.86,
+    "One objective that ties the items together."
+   ]
+  ],
+  [
+   [
+    22.21,
+    32.32,
+    "Although the Sprint Goal is a commitment by the Developers, it provides flexibility in terms of the exact work needed to achieve it."
+   ],
+   [
+    32.32,
+    37.22,
+    "The Developers commit to the goal, not to every item or task."
+   ],
+   [
+    37.22,
+    47.11,
+    "Careful with two words: the whole Scrum Team creates the Sprint Goal in Sprint Planning, but the commitment is by the Developers."
+   ]
+  ],
+  [
+   [
+    47.46,
+    57.81,
+    "The Sprint Goal also creates coherence and focus, encouraging the Scrum Team to work together rather than on separate initiatives."
+   ],
+   [
+    57.81,
+    66.11,
+    "Bad: Aylin works on payments, Jonas on animations, and at the end there are three half-finished things."
+   ],
+   [
+    66.11,
+    73.41,
+    "Good: everyone works on cold weather unlock, and when Jonas finishes, he helps Aylin test."
+   ]
+  ],
+  [
+   [
+    73.76,
+    87.21,
+    "If the work turns out to be different than expected, the Developers collaborate with the Product Owner to negotiate the scope of the Sprint Backlog without affecting the Sprint Goal."
+   ],
+   [
+    87.21,
+    93.65,
+    "On day six, the low-battery warning needs a new backend interface that takes a week."
+   ],
+   [
+    93.65,
+    97.8,
+    "With Lena, they move it back to the Product Backlog."
+   ],
+   [
+    97.8,
+    101.16,
+    "The cold weather goal is still reachable."
+   ],
+   [
+    101.16,
+    107.38,
+    "And if the Sprint Goal becomes obsolete, the Product Owner may cancel the Sprint."
+   ]
+  ],
+  [
+   [
+    107.73,
+    111.63,
+    "Exam traps: a Sprint can have several Sprint Goals?"
+   ],
+   [
+    111.63,
+    112.45,
+    "False."
+   ],
+   [
+    112.45,
+    115.32,
+    "The Developers commit to every item?"
+   ],
+   [
+    115.32,
+    116.14,
+    "False."
+   ],
+   [
+    116.14,
+    120.37,
+    "The work is bigger, so the team changes the Sprint Goal?"
+   ],
+   [
+    120.37,
+    121.19,
+    "False."
+   ],
+   [
+    121.19,
+    124.54,
+    "Scope is negotiated with the Product Owner."
+   ]
+  ],
+  [
+   [
+    124.89,
+    128.02,
+    "Product Backlog versus Sprint Backlog."
+   ],
+   [
+    128.02,
+    133.57,
+    "The Product Backlog is the emergent, ordered list for the whole product."
+   ],
+   [
+    133.57,
+    137.19,
+    "Its commitment is the long-term Product Goal."
+   ],
+   [
+    137.19,
+    143.31,
+    "The Product Owner is accountable for it, and others change it by convincing her."
+   ],
+   [
+    143.31,
+    147.01,
+    "The Sprint Backlog is the plan for one Sprint."
+   ],
+   [
+    147.01,
+    150.35,
+    "Its commitment is the single Sprint Goal."
+   ],
+   [
+    150.35,
+    155.89,
+    "It belongs to the Developers, and only they change it during the Sprint."
+   ]
+  ],
+  [
+   [
+    156.24,
+    160.67,
+    "Next: the Increment and the Definition of Done."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    4.09,
+    "Das Sprint Goal ist das einzige Ziel für den Sprint."
+   ],
+   [
+    4.09,
+    10.86,
+    "Schlecht: Items zwölf, fünfzehn, siebzehn, zweiundzwanzig und einunddreißig fertigstellen."
+   ],
+   [
+    10.86,
+    13.75,
+    "Das ist nur eine Liste, ohne Warum."
+   ],
+   [
+    13.75,
+    19.04,
+    "Gut: Fahrer können ihr Auto bei kaltem Wetter zuverlässig entsperren."
+   ],
+   [
+    19.04,
+    21.86,
+    "Ein Ziel, das die Items verbindet."
+   ]
+  ],
+  [
+   [
+    22.21,
+    32.29,
+    "Obwohl das Sprint Goal eine Verpflichtung der Developers ist, bietet es Flexibilität in Bezug auf die genaue Arbeit, die erforderlich ist, um es zu erreichen."
+   ],
+   [
+    32.29,
+    37.95,
+    "Die Developers verpflichten sich auf das Ziel, nicht auf jedes Item oder jede Aufgabe."
+   ],
+   [
+    37.95,
+    47.11,
+    "Vorsicht bei zwei Wörtern: Das gesamte Scrum Team erstellt das Sprint Goal im Sprint Planning, aber die Verpflichtung liegt bei den Developers."
+   ]
+  ],
+  [
+   [
+    47.46,
+    57.84,
+    "Das Sprint Goal schafft auch Kohärenz und Fokus und ermutigt das Scrum Team, zusammenzuarbeiten, anstatt an separaten Initiativen zu arbeiten."
+   ],
+   [
+    57.84,
+    65.56,
+    "Schlecht: Aylin arbeitet an Zahlungen, Jonas an Animationen, und am Ende gibt es drei halbfertige Dinge."
+   ],
+   [
+    65.56,
+    73.41,
+    "Gut: Alle arbeiten am Entsperren bei kaltem Wetter, und wenn Jonas fertig ist, hilft er Aylin beim Testen."
+   ]
+  ],
+  [
+   [
+    73.76,
+    86.78,
+    "Wenn sich die Arbeit als anders herausstellt als erwartet, arbeiten die Developers mit dem Product Owner zusammen, um den Umfang des Sprint Backlogs auszuhandeln, ohne das Sprint Goal zu beeinflussen."
+   ],
+   [
+    86.78,
+    93.92,
+    "An Tag sechs braucht die Warnung bei niedrigem Akku eine neue Backend-Schnittstelle, die eine Woche dauert."
+   ],
+   [
+    93.92,
+    98.03,
+    "Mit Lena verschieben sie sie zurück in das Product Backlog."
+   ],
+   [
+    98.03,
+    101.76,
+    "Das Ziel für kaltes Wetter ist immer noch erreichbar."
+   ],
+   [
+    101.76,
+    107.38,
+    "Und wenn das Sprint Goal obsolet wird, kann der Product Owner den Sprint abbrechen."
+   ]
+  ],
+  [
+   [
+    107.73,
+    111.62,
+    "Prüfungsfallen: Ein Sprint kann mehrere Sprint Goals haben?"
+   ],
+   [
+    111.62,
+    112.4,
+    "Falsch."
+   ],
+   [
+    112.4,
+    115.63,
+    "Die Developers verpflichten sich auf jedes Item?"
+   ],
+   [
+    115.63,
+    116.41,
+    "Falsch."
+   ],
+   [
+    116.41,
+    120.36,
+    "Die Arbeit ist größer, also ändert das Team das Sprint Goal?"
+   ],
+   [
+    120.36,
+    121.13,
+    "Falsch."
+   ],
+   [
+    121.13,
+    124.54,
+    "Der Umfang wird mit dem Product Owner ausgehandelt."
+   ]
+  ],
+  [
+   [
+    124.89,
+    127.8,
+    "Product Backlog versus Sprint Backlog."
+   ],
+   [
+    127.8,
+    133.42,
+    "Das Product Backlog ist die emergente, geordnete Liste für das gesamte Produkt."
+   ],
+   [
+    133.42,
+    137.39,
+    "Seine Verpflichtung ist das langfristige Product Goal."
+   ],
+   [
+    137.39,
+    143.8,
+    "Der Product Owner ist dafür verantwortlich, und andere ändern es, indem sie ihn überzeugen."
+   ],
+   [
+    143.8,
+    147.43,
+    "Das Sprint Backlog ist der Plan für einen Sprint."
+   ],
+   [
+    147.43,
+    151.0,
+    "Seine Verpflichtung ist das einzige Sprint Goal."
+   ],
+   [
+    151.0,
+    155.89,
+    "Es gehört den Developers, und nur sie ändern es während des Sprints."
+   ]
+  ],
+  [
+   [
+    156.24,
+    160.67,
+    "Als Nächstes: das Increment und die Definition of Done."
+   ]
+  ]
+ ]
+}

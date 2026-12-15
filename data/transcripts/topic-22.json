@@ -1,0 +1,322 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    3.29,
+    "Who creates the Definition of Done?"
+   ],
+   [
+    3.29,
+    9.15,
+    "This is one of the most tested questions in the whole PSM one exam."
+   ]
+  ],
+  [
+   [
+    9.5,
+    20.55,
+    "If the Definition of Done for an Increment is part of the standards of the organization, all Scrum Teams must follow it as a minimum."
+   ],
+   [
+    20.55,
+    30.32,
+    "If it is not an organizational standard, the Scrum Team must create a Definition of Done appropriate for the product."
+   ],
+   [
+    30.32,
+    35.8,
+    "As a minimum means the team can make it stricter, never weaker."
+   ],
+   [
+    35.8,
+    42.4,
+    "And the Scrum Team means Product Owner, Scrum Master and Developers together."
+   ]
+  ],
+  [
+   [
+    42.75,
+    48.53,
+    "Our car company requires a cybersecurity check for all software."
+   ],
+   [
+    48.53,
+    59.75,
+    "The car key team must include it as a minimum, and it adds its own rules: tested on iOS and Android, and regression tests passing."
+   ]
+  ],
+  [
+   [
+    60.1,
+    67.28,
+    "Exam traps: the Scrum Master or the Product Owner creates the Definition of Done alone?"
+   ],
+   [
+    67.28,
+    68.21,
+    "False."
+   ],
+   [
+    68.21,
+    74.16,
+    "The team may skip parts of the organizational standard when in a hurry?"
+   ],
+   [
+    74.16,
+    75.08,
+    "False."
+   ],
+   [
+    75.08,
+    78.25,
+    "The team may add stricter criteria?"
+   ],
+   [
+    78.25,
+    79.1,
+    "True."
+   ]
+  ],
+  [
+   [
+    79.45,
+    84.84,
+    "The Developers are required to conform to the Definition of Done."
+   ],
+   [
+    84.84,
+    91.15,
+    "Remember Topic three: instilling quality by adhering to a Definition of Done."
+   ]
+  ],
+  [
+   [
+    91.5,
+    101.87,
+    "If multiple Scrum Teams work together on a product, they must mutually define and comply with the same Definition of Done."
+   ],
+   [
+    101.87,
+    111.75,
+    "Otherwise, team A's done includes security tests and team B's does not, and the combined product is not really done."
+   ],
+   [
+    111.75,
+    119.45,
+    "Shared by all teams: Product Goal, Product Backlog, Product Owner and Definition of Done."
+   ]
+  ],
+  [
+   [
+    119.8,
+    123.24,
+    "When does the Definition of Done change?"
+   ],
+   [
+    123.24,
+    130.04,
+    "The natural place is the Sprint Retrospective, which inspects the Definition of Done."
+   ],
+   [
+    130.04,
+    133.1,
+    "Usually it gets stricter over time."
+   ]
+  ],
+  [
+   [
+    133.45,
+    136.29,
+    "Finally, all three artifacts."
+   ],
+   [
+    136.29,
+    145.86,
+    "The Product Backlog: an emergent, ordered list, with the Product Goal as commitment, owned by the Product Owner."
+   ],
+   [
+    145.86,
+    155.92,
+    "The Sprint Backlog: Sprint Goal, selected items and plan, with the Sprint Goal as commitment, owned by the Developers."
+   ],
+   [
+    155.92,
+    168.98,
+    "The Increment: a usable stepping stone toward the Product Goal, with the Definition of Done as commitment, and the entire Scrum Team is accountable for it."
+   ],
+   [
+    168.98,
+    170.85,
+    "Goal, goal, done."
+   ]
+  ],
+  [
+   [
+    171.2,
+    173.9,
+    "That completes Topic five."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    3.05,
+    "Wer erstellt die Definition of Done?"
+   ],
+   [
+    3.05,
+    9.15,
+    "Das ist eine der am häufigsten geprüften Fragen in der gesamten PSM-I-Prüfung."
+   ]
+  ],
+  [
+   [
+    9.5,
+    20.34,
+    "Wenn die Definition of Done für ein Increment Teil der Standards der Organisation ist, müssen alle Scrum Teams ihr als Minimum folgen."
+   ],
+   [
+    20.34,
+    29.7,
+    "Ist es kein Organisationsstandard, muss das Scrum Team eine für das Produkt geeignete Definition of Done erstellen."
+   ],
+   [
+    29.7,
+    35.67,
+    "Als Minimum bedeutet: Das Team kann sie strenger machen, nie schwächer."
+   ],
+   [
+    35.67,
+    42.4,
+    "Und das Scrum Team bedeutet Product Owner, Scrum Master und Developers gemeinsam."
+   ]
+  ],
+  [
+   [
+    42.75,
+    48.39,
+    "Unser Autounternehmen verlangt eine Cybersecurity-Prüfung für alle Software."
+   ],
+   [
+    48.39,
+    59.75,
+    "Das Team für den Autoschlüssel muss sie als Minimum aufnehmen und fügt seine eigenen Regeln hinzu: auf iOS und Android getestet und Regressionstests bestanden."
+   ]
+  ],
+  [
+   [
+    60.1,
+    67.1,
+    "Prüfungsfallen: Der Scrum Master oder der Product Owner erstellt die Definition of Done allein?"
+   ],
+   [
+    67.1,
+    68.01,
+    "Falsch."
+   ],
+   [
+    68.01,
+    73.9,
+    "Das Team darf Teile des Organisationsstandards überspringen, wenn es eilig ist?"
+   ],
+   [
+    73.9,
+    74.8,
+    "Falsch."
+   ],
+   [
+    74.8,
+    78.34,
+    "Das Team darf strengere Kriterien hinzufügen?"
+   ],
+   [
+    78.34,
+    79.1,
+    "Wahr."
+   ]
+  ],
+  [
+   [
+    79.45,
+    84.72,
+    "Die Developers sind verpflichtet, sich an die Definition of Done zu halten."
+   ],
+   [
+    84.72,
+    91.15,
+    "Erinnert euch an Thema drei: Qualität durch das Einhalten einer Definition of Done verankern."
+   ]
+  ],
+  [
+   [
+    91.5,
+    101.95,
+    "Wenn mehrere Scrum Teams zusammen an einem Produkt arbeiten, müssen sie gemeinsam dieselbe Definition of Done definieren und einhalten."
+   ],
+   [
+    101.95,
+    112.11,
+    "Sonst enthält das Fertig von Team A Security-Tests und das von Team B nicht, und das kombinierte Produkt ist nicht wirklich fertig."
+   ],
+   [
+    112.11,
+    119.45,
+    "Von allen Teams geteilt: Product Goal, Product Backlog, Product Owner und Definition of Done."
+   ]
+  ],
+  [
+   [
+    119.8,
+    123.04,
+    "Wann ändert sich die Definition of Done?"
+   ],
+   [
+    123.04,
+    129.51,
+    "Der natürliche Ort ist die Sprint Retrospective, die die Definition of Done überprüft."
+   ],
+   [
+    129.51,
+    133.1,
+    "Normalerweise wird sie mit der Zeit strenger."
+   ]
+  ],
+  [
+   [
+    133.45,
+    136.23,
+    "Zum Schluss alle drei Artefakte."
+   ],
+   [
+    136.23,
+    146.26,
+    "Das Product Backlog: eine emergente, geordnete Liste, mit dem Product Goal als Verpflichtung, verantwortlich ist der Product Owner."
+   ],
+   [
+    146.26,
+    156.58,
+    "Das Sprint Backlog: Sprint Goal, ausgewählte Items und Plan, mit dem Sprint Goal als Verpflichtung, verantwortlich sind die Developers."
+   ],
+   [
+    156.58,
+    169.17,
+    "Das Increment: ein nutzbarer Schritt in Richtung des Product Goals, mit der Definition of Done als Verpflichtung, und das gesamte Scrum Team ist dafür verantwortlich."
+   ],
+   [
+    169.17,
+    170.85,
+    "Goal, Goal, Done."
+   ]
+  ],
+  [
+   [
+    171.2,
+    173.9,
+    "Das schließt Thema fünf ab."
+   ]
+  ]
+ ]
+}

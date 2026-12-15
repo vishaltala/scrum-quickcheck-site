@@ -1,0 +1,310 @@
+{
+  "quiz_id": "TOPIC-13",
+  "topic": "Sprint Planning",
+  "topic_de": "Sprint Planning",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T13-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer erstellt das Sprint Goal?",
+        "en": "Who creates the Sprint Goal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner allein",
+          "en": "The Product Owner alone",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner macht Vorschläge zur Wertsteigerung, entscheidet aber nicht allein.",
+            "en": "The Product Owner proposes how to increase value but does not decide alone."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master ist als ein Mitglied des Scrum Teams beteiligt.",
+            "en": "The Scrum Master takes part as one member of the Scrum Team."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Stakeholder",
+          "en": "The stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder können beratend eingeladen werden, legen das Ziel aber nicht fest.",
+            "en": "Stakeholders can be invited for advice but do not set the goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das gesamte Scrum Team",
+          "en": "The whole Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team formuliert es gemeinsam, bevor das Sprint Planning endet.",
+            "en": "The team defines it together before Sprint Planning ends."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Mit der Auswahl im Sprint Planning versprechen die Developers, alle Einträge fertigzustellen.",
+        "en": "True or false: By selecting items in Sprint Planning, the Developers promise to finish all of them."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Die Auswahl ist eine Prognose. Die Developers verpflichten sich auf das Sprint Goal, nicht auf jeden Eintrag.",
+            "en": "The selection is a forecast. The Developers commit to the Sprint Goal, not to every item."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Die Auswahl ist eine Prognose. Die Developers verpflichten sich auf das Sprint Goal, nicht auf jeden Eintrag.",
+            "en": "The selection is a forecast. The Developers commit to the Sprint Goal, not to every item."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-03",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche drei Informationen machen die Prognose der Developers sicherer?",
+        "en": "Which three pieces of information make the Developers' forecast more confident?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ihre bisherige Leistung",
+          "en": "Their past performance",
+          "correct": true,
+          "explanation": {
+            "de": "Sie zeigt, wie viel sie wirklich geschafft haben.",
+            "en": "It shows how much they really finished."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ihre kommende Kapazität",
+          "en": "Their upcoming capacity",
+          "correct": true,
+          "explanation": {
+            "de": "Urlaube zum Beispiel verringern, was möglich ist.",
+            "en": "Vacations, for example, reduce what is possible."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ihre Definition of Done",
+          "en": "Their Definition of Done",
+          "correct": true,
+          "explanation": {
+            "de": "Sie zeigt, wie viel Arbeit bis zum fertigen Eintrag nötig ist.",
+            "en": "It shows how much work is needed until an item is done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Leistung anderer Teams",
+          "en": "The performance of other teams",
+          "correct": false,
+          "explanation": {
+            "de": "Andere Teams arbeiten unter anderen Bedingungen.",
+            "en": "Other teams work under different conditions."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Der Wunschtermin des Managements",
+          "en": "The date management would like",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Wunsch ändert nicht, was das Team schaffen kann.",
+            "en": "A wish does not change what the team can do."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer entscheidet, wie die ausgewählte Arbeit umgesetzt wird?",
+        "en": "Who decides how the selected work will be done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Beim Product Owner geht es um das Was und das Warum.",
+            "en": "The Product Owner focuses on what and why."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers",
+          "en": "The Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Das liegt allein in ihrem Ermessen.",
+            "en": "This is at their sole discretion."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master entscheidet keine technischen Fragen.",
+            "en": "The Scrum Master does not decide technical questions."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Softwarearchitekt des Unternehmens",
+          "en": "The software architect of the company",
+          "correct": false,
+          "explanation": {
+            "de": "Personen außerhalb des Teams dürfen beraten, aber nicht entscheiden.",
+            "en": "People outside the team may advise but not decide."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Bei den nächsten Einträgen geht es um Verschlüsselung. Das Team möchte eine externe Sicherheitsexpertin zum Sprint Planning einladen. Ist das erlaubt?",
+        "en": "The next items involve encryption. The team wants to invite an outside security expert to Sprint Planning. Is that allowed?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nein, nur das Scrum Team darf teilnehmen",
+          "en": "No, only the Scrum Team may attend",
+          "correct": false,
+          "explanation": {
+            "de": "Das Scrum Team darf andere Personen einladen.",
+            "en": "The Scrum Team may invite other people."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ja, und sie entscheidet dann über den Plan",
+          "en": "Yes, and she then decides on the plan",
+          "correct": false,
+          "explanation": {
+            "de": "Den Plan macht das Scrum Team.",
+            "en": "The plan is made by the Scrum Team."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ja, als Beraterin",
+          "en": "Yes, to give advice",
+          "correct": true,
+          "explanation": {
+            "de": "Sie kann beraten, und das Team macht den Plan trotzdem selbst.",
+            "en": "She can advise, and the team still makes the plan itself."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur wenn das Management zustimmt",
+          "en": "Only if management approves",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide verlangt keine Genehmigung.",
+            "en": "The Scrum Guide does not ask for approval."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Was ist das Ergebnis des Sprint Plannings?",
+        "en": "What is the result of Sprint Planning?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Backlog",
+          "en": "The Sprint Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Es enthält das Sprint Goal, die ausgewählten Einträge und den Plan.",
+            "en": "It contains the Sprint Goal, the selected items and the plan."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Goal",
+          "en": "The Product Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Goal ist langfristig und gehört zum Product Backlog.",
+            "en": "The Product Goal is long-term and belongs to the Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ein fertiges Increment",
+          "en": "A finished Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Das Increment entsteht während des Sprints.",
+            "en": "The Increment is created during the Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine feste Aufgabenliste mit Namen",
+          "en": "A fixed list of all tasks with names",
+          "correct": false,
+          "explanation": {
+            "de": "Der Plan verändert sich während des Sprints.",
+            "en": "The plan keeps changing during the Sprint."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    }
+  ]
+}

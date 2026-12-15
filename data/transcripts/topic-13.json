@@ -1,0 +1,398 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    6.65,
+    "Sprint Planning initiates the Sprint by laying out the work to be performed for the Sprint."
+   ],
+   [
+    6.65,
+    15.64,
+    "The resulting plan is created by the collaborative work of the entire Scrum Team: Product Owner, Scrum Master and Developers."
+   ]
+  ],
+  [
+   [
+    15.99,
+    27.95,
+    "Before Planning, the Product Owner ensures that attendees are prepared to discuss the most important Product Backlog items and how they map to the Product Goal."
+   ],
+   [
+    27.95,
+    32.2,
+    "The team may also invite other people to give advice."
+   ],
+   [
+    32.2,
+    38.18,
+    "Our team invites a security expert because the next items involve encryption."
+   ],
+   [
+    38.18,
+    41.78,
+    "She advises, but she does not make the plan."
+   ]
+  ],
+  [
+   [
+    42.13,
+    47.27,
+    "Sprint Planning answers three questions: why, what and how."
+   ]
+  ],
+  [
+   [
+    47.62,
+    50.91,
+    "Topic one: why is this Sprint valuable?"
+   ],
+   [
+    50.91,
+    56.33,
+    "The Product Owner proposes how the product could increase its value."
+   ],
+   [
+    56.33,
+    60.13,
+    "Lena says: many users cannot unlock in winter."
+   ],
+   [
+    60.13,
+    69.71,
+    "Then the whole Scrum Team defines the Sprint Goal: drivers can reliably unlock their car via Bluetooth, even in cold weather."
+   ],
+   [
+    69.71,
+    74.54,
+    "Exam traps: the Product Owner creates the Sprint Goal alone?"
+   ],
+   [
+    74.54,
+    77.4,
+    "False, the whole Scrum Team does."
+   ],
+   [
+    77.4,
+    82.66,
+    "And the Sprint Goal must be finalized before Sprint Planning ends."
+   ]
+  ],
+  [
+   [
+    83.01,
+    86.21,
+    "Topic two: what can be done this Sprint?"
+   ],
+   [
+    86.21,
+    93.31,
+    "Through discussion with the Product Owner, the Developers select items from the Product Backlog."
+   ],
+   [
+    93.31,
+    96.65,
+    "They may refine items during this process."
+   ],
+   [
+    96.65,
+    98.04,
+    "How much fits?"
+   ],
+   [
+    98.04,
+    108.68,
+    "The more the Developers know about their past performance, their upcoming capacity and their Definition of Done, the more confident their forecast."
+   ],
+   [
+    108.68,
+    112.85,
+    "In the last three Sprints we finished about six items."
+   ],
+   [
+    112.85,
+    115.77,
+    "Jonas is on vacation for three days."
+   ],
+   [
+    115.77,
+    119.32,
+    "Every item must be tested on iOS and Android."
+   ],
+   [
+    119.32,
+    121.48,
+    "Notice the word forecast."
+   ],
+   [
+    121.48,
+    123.29,
+    "It is not a promise."
+   ]
+  ],
+  [
+   [
+    123.64,
+    127.44,
+    "Topic three: how will the chosen work get done?"
+   ],
+   [
+    127.44,
+    138.62,
+    "The Developers plan the work to create an Increment that meets the Definition of Done, often by breaking items into smaller pieces of one day or less."
+   ],
+   [
+    138.62,
+    140.55,
+    "Often, not mandatory."
+   ],
+   [
+    140.55,
+    145.35,
+    "How this is done is at the sole discretion of the Developers."
+   ],
+   [
+    145.35,
+    147.72,
+    "No one else tells them how."
+   ]
+  ],
+  [
+   [
+    148.07,
+    157.07,
+    "The output is the Sprint Backlog: the Sprint Goal, the selected Product Backlog items, and the plan for delivering them."
+   ],
+   [
+    157.07,
+    158.78,
+    "Why, what and how."
+   ],
+   [
+    158.78,
+    163.56,
+    "The timebox: a maximum of eight hours for a one-month Sprint."
+   ],
+   [
+    163.56,
+    166.63,
+    "For shorter Sprints, usually shorter."
+   ],
+   [
+    166.63,
+    169.71,
+    "Not exactly four hours for two weeks."
+   ]
+  ],
+  [
+   [
+    170.06,
+    175.33,
+    "Whole team, why what how, Sprint Backlog, eight hours maximum."
+   ],
+   [
+    175.33,
+    177.51,
+    "Next: the Daily Scrum."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    6.48,
+    "Das Sprint Planning startet den Sprint, indem es die für den Sprint zu erledigende Arbeit darlegt."
+   ],
+   [
+    6.48,
+    15.64,
+    "Der daraus resultierende Plan wird durch die gemeinsame Arbeit des gesamten Scrum Teams erstellt: Product Owner, Scrum Master und Developers."
+   ]
+  ],
+  [
+   [
+    15.99,
+    28.3,
+    "Vor dem Planning stellt der Product Owner sicher, dass die Teilnehmenden vorbereitet sind, die wichtigsten Product Backlog Items zu besprechen und wie sie auf das Product Goal abgebildet werden."
+   ],
+   [
+    28.3,
+    32.73,
+    "Das Team kann auch andere Personen einladen, um Beratung zu geben."
+   ],
+   [
+    32.73,
+    38.89,
+    "Unser Team lädt eine Security-Expertin ein, weil die nächsten Items Verschlüsselung betreffen."
+   ],
+   [
+    38.89,
+    41.78,
+    "Sie berät, aber sie macht den Plan nicht."
+   ]
+  ],
+  [
+   [
+    42.13,
+    47.27,
+    "Das Sprint Planning beantwortet drei Fragen: Warum, Was und Wie."
+   ]
+  ],
+  [
+   [
+    47.62,
+    50.92,
+    "Thema eins: Warum ist dieser Sprint wertvoll?"
+   ],
+   [
+    50.92,
+    56.17,
+    "Der Product Owner schlägt vor, wie das Produkt seinen Wert steigern könnte."
+   ],
+   [
+    56.17,
+    60.32,
+    "Lena sagt: Viele Nutzer können im Winter nicht entsperren."
+   ],
+   [
+    60.32,
+    69.71,
+    "Dann definiert das gesamte Scrum Team das Sprint Goal: Fahrer können ihr Auto zuverlässig per Bluetooth entsperren, auch bei kaltem Wetter."
+   ],
+   [
+    69.71,
+    74.37,
+    "Prüfungsfallen: Der Product Owner erstellt das Sprint Goal allein?"
+   ],
+   [
+    74.37,
+    77.22,
+    "Falsch, das gesamte Scrum Team tut es."
+   ],
+   [
+    77.22,
+    82.66,
+    "Und das Sprint Goal muss vor dem Ende des Sprint Plannings finalisiert werden."
+   ]
+  ],
+  [
+   [
+    83.01,
+    86.78,
+    "Thema zwei: Was kann in diesem Sprint erledigt werden?"
+   ],
+   [
+    86.78,
+    93.11,
+    "Durch Diskussion mit dem Product Owner wählen die Developers Items aus dem Product Backlog aus."
+   ],
+   [
+    93.11,
+    96.81,
+    "Sie können Items während dieses Prozesses verfeinern."
+   ],
+   [
+    96.81,
+    98.13,
+    "Wie viel passt?"
+   ],
+   [
+    98.13,
+    108.61,
+    "Je mehr die Developers über ihre vergangene Leistung, ihre bevorstehende Kapazität und ihre Definition of Done wissen, desto sicherer sind sie in ihrer Prognose."
+   ],
+   [
+    108.61,
+    113.38,
+    "In den letzten drei Sprints haben wir etwa sechs Items fertiggestellt."
+   ],
+   [
+    113.38,
+    115.63,
+    "Jonas ist drei Tage im Urlaub."
+   ],
+   [
+    115.63,
+    119.27,
+    "Jedes Item muss auf iOS und Android getestet werden."
+   ],
+   [
+    119.27,
+    121.41,
+    "Achte auf das Wort Prognose."
+   ],
+   [
+    121.41,
+    123.29,
+    "Es ist kein Versprechen."
+   ]
+  ],
+  [
+   [
+    123.64,
+    127.07,
+    "Thema drei: Wie wird die gewählte Arbeit erledigt?"
+   ],
+   [
+    127.07,
+    139.32,
+    "Die Developers planen die Arbeit, um ein Increment zu erstellen, das der Definition of Done entspricht, oft durch die Zerlegung der Items in kleinere Arbeitseinheiten von einem Tag oder weniger."
+   ],
+   [
+    139.32,
+    141.22,
+    "Oft, nicht verpflichtend."
+   ],
+   [
+    141.22,
+    145.51,
+    "Wie dies geschieht, liegt im alleinigen Ermessen der Developers."
+   ],
+   [
+    145.51,
+    147.72,
+    "Niemand sonst sagt ihnen, wie."
+   ]
+  ],
+  [
+   [
+    148.07,
+    156.88,
+    "Das Ergebnis ist das Sprint Backlog: das Sprint Goal, die ausgewählten Product Backlog Items und der Plan für deren Lieferung."
+   ],
+   [
+    156.88,
+    158.55,
+    "Warum, Was und Wie."
+   ],
+   [
+    158.55,
+    163.43,
+    "Die Timebox: maximal acht Stunden für einen Sprint von einem Monat."
+   ],
+   [
+    163.43,
+    166.57,
+    "Bei kürzeren Sprints in der Regel kürzer."
+   ],
+   [
+    166.57,
+    169.7,
+    "Nicht genau vier Stunden für zwei Wochen."
+   ]
+  ],
+  [
+   [
+    170.06,
+    175.0,
+    "Ganzes Team, Warum Was Wie, Sprint Backlog, maximal acht Stunden."
+   ],
+   [
+    175.0,
+    177.51,
+    "Als Nächstes: das Daily Scrum."
+   ]
+  ]
+ ]
+}

@@ -28,7 +28,7 @@ Die Kapitel stehen in `data/course.json` unter `chapters`. Ein Kapitel ohne Vide
 
 ## Fragen ergänzen
 
-Neue Fragen kommen in die passende Datei in `data/questions/`, im selben Format wie die vorhandenen. Sind mehr als 80 Fragen vorhanden, zieht der Prüfungsmodus zufällig 80 davon, gleichmäßig verteilt auf die Themen.
+Neue Fragen kommen in die passende Datei in `data/questions/`, im selben Format wie die vorhandenen. Sind mehr als 80 Fragen vorhanden, zieht der Prüfungsmodus zufällig 80 davon, gleichmäßig verteilt auf die Videos. Danach in `data/course.json` die Gesamtzahl `questionCount` anpassen, sie wird auf der Kursseite angezeigt.
 
 ## Quelle
 

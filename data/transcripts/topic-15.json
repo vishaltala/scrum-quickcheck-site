@@ -1,0 +1,368 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    5.35,
+    "At the end of every Sprint come two events the exam loves to mix up."
+   ],
+   [
+    5.35,
+    8.61,
+    "The Sprint Review inspects the product."
+   ],
+   [
+    8.61,
+    12.88,
+    "The Sprint Retrospective inspects the way of working."
+   ],
+   [
+    12.88,
+    15.12,
+    "First, the Sprint Review."
+   ]
+  ],
+  [
+   [
+    15.47,
+    23.85,
+    "The purpose of the Sprint Review is to inspect the outcome of the Sprint and determine future adaptations."
+   ],
+   [
+    23.85,
+    33.34,
+    "The Scrum Team presents the results of their work to key stakeholders, and progress toward the Product Goal is discussed."
+   ],
+   [
+    33.34,
+    38.35,
+    "The outcome means the real result, not a slide deck about it."
+   ]
+  ],
+  [
+   [
+    38.7,
+    46.92,
+    "The Scrum Team and stakeholders review what was accomplished and what has changed in their environment."
+   ],
+   [
+    46.92,
+    50.46,
+    "Then they collaborate on what to do next."
+   ],
+   [
+    50.46,
+    55.13,
+    "Stakeholders try the cold weather unlock on real phones."
+   ],
+   [
+    55.13,
+    59.35,
+    "Sales says a competitor just launched key sharing."
+   ],
+   [
+    59.35,
+    64.1,
+    "Legal says a new rule requires a consent screen by March."
+   ],
+   [
+    64.1,
+    70.36,
+    "Lena adjusts the Product Backlog: key sharing and the consent screen move up."
+   ]
+  ],
+  [
+   [
+    70.71,
+    78.19,
+    "The Sprint Review is a working session, and the team should avoid limiting it to a presentation."
+   ],
+   [
+    78.19,
+    84.42,
+    "Bad: forty slides, only the team talks, stakeholders sign off, nothing changes."
+   ],
+   [
+    84.42,
+    92.27,
+    "Good: stakeholders use the real product, everyone discusses, and the Product Backlog may be adjusted."
+   ]
+  ],
+  [
+   [
+    92.62,
+    97.79,
+    "The Sprint Review is the second to last event of the Sprint."
+   ],
+   [
+    97.79,
+    105.55,
+    "Timebox: a maximum of four hours for a one-month Sprint, usually shorter for shorter Sprints."
+   ]
+  ],
+  [
+   [
+    105.9,
+    107.44,
+    "Two more rules."
+   ],
+   [
+    107.44,
+    117.07,
+    "If a Product Backlog item does not meet the Definition of Done, it cannot be released or even presented at the Sprint Review."
+   ],
+   [
+    117.07,
+    123.02,
+    "And the Sprint Review should never be considered a gate to releasing value."
+   ],
+   [
+    123.02,
+    129.05,
+    "The cold weather fix is done on day six, so the team releases it on day six."
+   ],
+   [
+    129.05,
+    133.75,
+    "At the Review, they show the result and the user feedback."
+   ]
+  ],
+  [
+   [
+    134.1,
+    140.39,
+    "Exam traps: the Sprint Review is a demo where stakeholders approve the Increment?"
+   ],
+   [
+    140.39,
+    141.26,
+    "False."
+   ],
+   [
+    141.26,
+    145.24,
+    "Releases can only happen after the Sprint Review?"
+   ],
+   [
+    145.24,
+    146.1,
+    "False."
+   ],
+   [
+    146.1,
+    150.08,
+    "Undone work may be shown if stakeholders want it?"
+   ],
+   [
+    150.08,
+    150.95,
+    "False."
+   ],
+   [
+    150.95,
+    152.76,
+    "What gets adjusted?"
+   ],
+   [
+    152.76,
+    154.64,
+    "The Product Backlog."
+   ]
+  ],
+  [
+   [
+    154.99,
+    159.1,
+    "Real product, real feedback, four hours maximum."
+   ],
+   [
+    159.1,
+    161.91,
+    "Next: the Sprint Retrospective."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    5.67,
+    "Am Ende jedes Sprints kommen zwei Events, die die Prüfung gern verwechselt."
+   ],
+   [
+    5.67,
+    8.89,
+    "Das Sprint Review überprüft das Produkt."
+   ],
+   [
+    8.89,
+    12.95,
+    "Die Sprint Retrospective überprüft die Arbeitsweise."
+   ],
+   [
+    12.95,
+    15.12,
+    "Zuerst das Sprint Review."
+   ]
+  ],
+  [
+   [
+    15.47,
+    23.27,
+    "Der Zweck des Sprint Reviews ist es, das Ergebnis des Sprints zu überprüfen und zukünftige Anpassungen festzulegen."
+   ],
+   [
+    23.27,
+    33.39,
+    "Das Scrum Team präsentiert die Ergebnisse seiner Arbeit den wichtigsten Stakeholdern und der Fortschritt in Richtung des Product Goals wird besprochen."
+   ],
+   [
+    33.39,
+    38.35,
+    "Das Ergebnis bedeutet das echte Resultat, nicht ein Foliensatz darüber."
+   ]
+  ],
+  [
+   [
+    38.7,
+    45.98,
+    "Das Scrum Team und die Stakeholder überprüfen, was erreicht wurde und was sich in ihrer Umgebung verändert hat."
+   ],
+   [
+    45.98,
+    50.77,
+    "Anschließend arbeiten sie gemeinsam daran, was als Nächstes zu tun ist."
+   ],
+   [
+    50.77,
+    55.68,
+    "Stakeholder probieren das Entsperren bei kaltem Wetter auf echten Handys."
+   ],
+   [
+    55.68,
+    59.97,
+    "Sales sagt, ein Wettbewerber hat gerade Key Sharing eingeführt."
+   ],
+   [
+    59.97,
+    64.57,
+    "Legal sagt, eine neue Regel erfordert bis März einen Consent Screen."
+   ],
+   [
+    64.57,
+    70.36,
+    "Lena passt das Product Backlog an: Key Sharing und der Consent Screen rücken nach oben."
+   ]
+  ],
+  [
+   [
+    70.71,
+    78.73,
+    "Das Sprint Review ist eine Arbeitssitzung und das Scrum Team sollte vermeiden, es auf eine Präsentation zu beschränken."
+   ],
+   [
+    78.73,
+    85.02,
+    "Schlecht: vierzig Folien, nur das Team spricht, Stakeholder zeichnen ab, nichts ändert sich."
+   ],
+   [
+    85.02,
+    92.27,
+    "Gut: Stakeholder nutzen das echte Produkt, alle diskutieren, und das Product Backlog kann angepasst werden."
+   ]
+  ],
+  [
+   [
+    92.62,
+    97.16,
+    "Das Sprint Review ist das vorletzte Event des Sprints."
+   ],
+   [
+    97.16,
+    105.55,
+    "Timebox: maximal vier Stunden für einen Sprint von einem Monat, bei kürzeren Sprints in der Regel kürzer."
+   ]
+  ],
+  [
+   [
+    105.9,
+    107.36,
+    "Noch zwei Regeln."
+   ],
+   [
+    107.36,
+    117.24,
+    "Wenn ein Product Backlog Item nicht der Definition of Done entspricht, kann es nicht veröffentlicht oder sogar beim Sprint Review präsentiert werden."
+   ],
+   [
+    117.24,
+    123.04,
+    "Und das Sprint Review sollte niemals als Tor zur Freigabe von Wert betrachtet werden."
+   ],
+   [
+    123.04,
+    129.61,
+    "Der Fix für kaltes Wetter ist an Tag sechs fertig, also veröffentlicht das Team ihn an Tag sechs."
+   ],
+   [
+    129.61,
+    133.75,
+    "Beim Review zeigen sie das Ergebnis und das Nutzerfeedback."
+   ]
+  ],
+  [
+   [
+    134.1,
+    140.4,
+    "Prüfungsfallen: Das Sprint Review ist eine Demo, bei der Stakeholder das Increment genehmigen?"
+   ],
+   [
+    140.4,
+    141.22,
+    "Falsch."
+   ],
+   [
+    141.22,
+    145.06,
+    "Releases können nur nach dem Sprint Review stattfinden?"
+   ],
+   [
+    145.06,
+    145.88,
+    "Falsch."
+   ],
+   [
+    145.88,
+    150.61,
+    "Nicht fertige Arbeit darf gezeigt werden, wenn Stakeholder es wollen?"
+   ],
+   [
+    150.61,
+    151.42,
+    "Falsch."
+   ],
+   [
+    151.42,
+    153.0,
+    "Was wird angepasst?"
+   ],
+   [
+    153.0,
+    154.64,
+    "Das Product Backlog."
+   ]
+  ],
+  [
+   [
+    154.99,
+    158.94,
+    "Echtes Produkt, echtes Feedback, maximal vier Stunden."
+   ],
+   [
+    158.94,
+    161.91,
+    "Als Nächstes: die Sprint Retrospective."
+   ]
+  ]
+ ]
+}

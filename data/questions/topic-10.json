@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-10",
+  "topic": "The Scrum Master, Part 2",
+  "topic_de": "Der Scrum Master, Teil 2",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T10-01",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Auf welche zwei Arten dient der Scrum Master dem Product Owner?",
+        "en": "In which two ways does the Scrum Master serve the Product Owner?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Bei der Suche nach Techniken für das Product-Backlog-Management helfen",
+          "en": "Helping find techniques for Product Backlog management",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master zeigt Vorgehensweisen. Der Product Owner entscheidet.",
+            "en": "The Scrum Master shows ways of working. The Product Owner decides."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Helfen, eine empirische Produktplanung zu etablieren",
+          "en": "Helping establish empirical product planning",
+          "correct": true,
+          "explanation": {
+            "de": "Das heißt: planen, liefern, überprüfen und anpassen statt eines festen Langzeitplans.",
+            "en": "This means planning, delivering, inspecting and adapting instead of a fixed long-term plan."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Product Backlog ordnen, wenn die Zeit knapp ist",
+          "en": "Ordering the Product Backlog when time is short",
+          "correct": false,
+          "explanation": {
+            "de": "Die Reihenfolge bleibt Sache des Product Owners.",
+            "en": "The order stays with the Product Owner."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Product Goal freigeben",
+          "en": "Approving the Product Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Freigabe gibt es in Scrum nicht.",
+            "en": "Scrum has no such approval."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Wenn der Product Owner keine Zeit hat, ordnet der Scrum Master das Product Backlog.",
+        "en": "True or false: When the Product Owner is busy, the Scrum Master orders the Product Backlog."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master kann mit Techniken helfen, aber für die Reihenfolge bleibt der Product Owner verantwortlich.",
+            "en": "The Scrum Master can help with techniques, but the Product Owner remains accountable for the order."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master kann mit Techniken helfen, aber für die Reihenfolge bleibt der Product Owner verantwortlich.",
+            "en": "The Scrum Master can help with techniques, but the Product Owner remains accountable for the order."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Eine Führungskraft möchte vom Scrum Master einen Leistungsbericht über jeden Developer. Was ist die beste Antwort?",
+        "en": "A manager asks the Scrum Master for a performance report on each Developer. What is the best answer?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Bericht schreiben, weil die Führungskraft ein Stakeholder ist",
+          "en": "Write the report, because the manager is a stakeholder",
+          "correct": false,
+          "explanation": {
+            "de": "Solche Berichte arbeiten gegen gemeinsame Verantwortung und Offenheit.",
+            "en": "Such reports work against shared accountability and openness."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den Product Owner bitten, ihn zu schreiben",
+          "en": "Ask the Product Owner to write it",
+          "correct": false,
+          "explanation": {
+            "de": "Auch der Product Owner bewertet keine Personen.",
+            "en": "The Product Owner does not rate people either."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Erklären, dass das Scrum Team gemeinsam verantwortlich ist",
+          "en": "Explain that the Scrum Team is accountable together",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master vermittelt der Organisation, wie Scrum funktioniert.",
+            "en": "The Scrum Master teaches the organization how Scrum works."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Stattdessen die Velocity jedes Developers weitergeben",
+          "en": "Share each Developer's velocity instead",
+          "correct": false,
+          "explanation": {
+            "de": "Auch damit würden einzelne Personen bewertet.",
+            "en": "That would also rate individual people."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Das Management fragt, warum das Team nicht jedes Feature bis März versprechen kann. Wie hilft der Scrum Master?",
+        "en": "Management asks why the team cannot promise every feature by March. How can the Scrum Master help?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Indem er den empirischen Ansatz für komplexe Arbeit erklärt",
+          "en": "By explaining the empirical approach for complex work",
+          "correct": true,
+          "explanation": {
+            "de": "Stakeholdern die Empirie näherzubringen ist ein Dienst an der Organisation.",
+            "en": "Helping stakeholders understand empiricism is a service to the organization."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Indem er den Termin um des Friedens willen zusagt",
+          "en": "By promising the date to keep the peace",
+          "correct": false,
+          "explanation": {
+            "de": "Bei komplexer Arbeit kann das niemand seriös versprechen.",
+            "en": "In complex work nobody can seriously promise this."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Indem er die Developers bittet, am Wochenende zu arbeiten",
+          "en": "By asking the Developers to work on weekends",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum Teams arbeiten in einem nachhaltigen Tempo.",
+            "en": "Scrum Teams work at a sustainable pace."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Indem er das Management vom Sprint Review fernhält",
+          "en": "By keeping management away from the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Barrieren zwischen Stakeholdern und Team sollen abgebaut und nicht aufgebaut werden.",
+            "en": "Barriers between stakeholders and the team should be removed, not built."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Was tut der Scrum Master, um der Organisation zu dienen?",
+        "en": "What does the Scrum Master do to serve the organization?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Budget aller Scrum Teams verwalten",
+          "en": "Manage the budget of all Scrum Teams",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Aufgabe kommt im Scrum Guide nicht vor.",
+            "en": "The Scrum Guide does not mention this task."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Entscheiden, welche Produkte entwickelt werden",
+          "en": "Decide which products are developed",
+          "correct": false,
+          "explanation": {
+            "de": "Das entscheidet nicht der Scrum Master.",
+            "en": "This is not a Scrum Master decision."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wöchentliche Statusberichte der Teams einsammeln",
+          "en": "Collect weekly status reports from the teams",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum schafft Transparenz durch seine Artefakte und Events.",
+            "en": "Scrum creates transparency through its artifacts and events."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie bei der Einführung von Scrum führen, schulen und coachen",
+          "en": "Lead, train and coach it in its Scrum adoption",
+          "correct": true,
+          "explanation": {
+            "de": "Ein Workshop für Abteilungsleitungen ist ein Beispiel dafür.",
+            "en": "A workshop for department heads is one example."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-06",
+      "type": "single_choice",
+      "question": {
+        "de": "„Funktioniert Scrum hier gut?“ Zu wessen Verantwortlichkeit passt diese Frage am besten?",
+        "en": "\"Is Scrum working well here?\" Whose accountability fits this question best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Zu der des Product Owners",
+          "en": "The Product Owner's",
+          "correct": false,
+          "explanation": {
+            "de": "Beim Product Owner geht es um das Was und das Warum.",
+            "en": "The Product Owner focuses on what and why."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Zu der des Scrum Masters",
+          "en": "The Scrum Master's",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master ist für die Etablierung von Scrum und die Effektivität des Teams verantwortlich.",
+            "en": "The Scrum Master is accountable for establishing Scrum and for the team's effectiveness."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zu der der Developers",
+          "en": "The Developers'",
+          "correct": false,
+          "explanation": {
+            "de": "Bei den Developers geht es darum, wie das Produkt gebaut wird.",
+            "en": "The Developers focus on how the product is built."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Zu der der Stakeholder",
+          "en": "The stakeholders'",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder haben keine Verantwortlichkeit im Scrum Team.",
+            "en": "Stakeholders have no accountability within the Scrum Team."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    }
+  ]
+}

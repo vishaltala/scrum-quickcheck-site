@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-8",
+  "topic": "The Product Owner",
+  "topic_de": "Der Product Owner",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T8-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Wofür ist der Product Owner verantwortlich?",
+        "en": "What is the Product Owner accountable for?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Velocity der Developers zu maximieren",
+          "en": "Maximizing the velocity of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Velocity misst Output. Beim Product Owner geht es um Wert.",
+            "en": "Velocity measures output. The Product Owner focuses on value."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den Wert des Produkts zu maximieren",
+          "en": "Maximizing the value of the product",
+          "correct": true,
+          "explanation": {
+            "de": "Dieser Wert entsteht aus der Arbeit des Scrum Teams.",
+            "en": "This value results from the work of the Scrum Team."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Möglichst viele Features zu liefern",
+          "en": "Delivering as many features as possible",
+          "correct": false,
+          "explanation": {
+            "de": "Viele Features bringen nicht automatisch viel Wert.",
+            "en": "Many features do not automatically bring much value."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Aufgaben zu verteilen und Arbeitszeiten zu erfassen",
+          "en": "Assigning tasks and tracking working hours",
+          "correct": false,
+          "explanation": {
+            "de": "Die Developers organisieren ihre Arbeit selbst.",
+            "en": "The Developers organize their work themselves."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Der Product Owner darf die Developers bitten, Product-Backlog-Einträge zu schreiben, bleibt aber dafür verantwortlich.",
+        "en": "True or false: The Product Owner may ask the Developers to write Product Backlog items but remains accountable for them."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Die Arbeit lässt sich delegieren. Die Verantwortung bleibt beim Product Owner.",
+            "en": "The work can be delegated. The accountability stays with the Product Owner."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Die Arbeit lässt sich delegieren. Die Verantwortung bleibt beim Product Owner.",
+            "en": "The work can be delegated. The accountability stays with the Product Owner."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Stakeholder bittet einen Developer direkt um ein neues Feature. Was sollte der Developer tun?",
+        "en": "A stakeholder asks a Developer directly for a new feature. What should the Developer do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Feature in das Sprint Backlog aufnehmen",
+          "en": "Add the feature to the Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Das umgeht den Product Owner und kann das Sprint Goal gefährden.",
+            "en": "This bypasses the Product Owner and can endanger the Sprint Goal."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den Scrum Master entscheiden lassen",
+          "en": "Ask the Scrum Master to decide",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master entscheidet nicht über das Product Backlog.",
+            "en": "The Scrum Master does not decide about the Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Den Stakeholder an den Product Owner verweisen",
+          "en": "Refer the stakeholder to the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Wer das Product Backlog ändern möchte, muss den Product Owner überzeugen.",
+            "en": "Those who want to change the Product Backlog have to convince the Product Owner."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es bauen, wenn es weniger als einen Tag dauert",
+          "en": "Build it if it takes less than a day",
+          "correct": false,
+          "explanation": {
+            "de": "Die Größe spielt keine Rolle. Versteckte Arbeit verringert die Transparenz.",
+            "en": "The size does not matter. Hidden work reduces transparency."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Tätigkeiten gehören zum Product-Backlog-Management?",
+        "en": "Which two activities are part of Product Backlog management?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Product-Backlog-Einträge ordnen",
+          "en": "Ordering Product Backlog items",
+          "correct": true,
+          "explanation": {
+            "de": "Für die Reihenfolge ist der Product Owner verantwortlich.",
+            "en": "The Product Owner is accountable for the order."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Goal entwickeln und kommunizieren",
+          "en": "Developing and communicating the Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Das Product Goal ist Teil des Product Backlogs.",
+            "en": "The Product Goal is part of the Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Sprint Backlog erstellen",
+          "en": "Creating the Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Backlog erstellen die Developers.",
+            "en": "The Developers create the Sprint Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Über die technische Lösung entscheiden",
+          "en": "Deciding on the technical solution",
+          "correct": false,
+          "explanation": {
+            "de": "Wie die Arbeit umgesetzt wird, entscheiden die Developers.",
+            "en": "The Developers decide how the work is done."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Vertrieb, Rechtsabteilung und Marketing wollen jeweils ein anderes Feature zuerst. Wer entscheidet über die Reihenfolge?",
+        "en": "Sales, Legal and Marketing all want different features first. Who decides the order?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Komitee aus allen drei Abteilungen",
+          "en": "A committee of all three departments",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ist eine Person, kein Komitee.",
+            "en": "The Product Owner is one person, not a committee."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Abteilung mit dem größten Budget",
+          "en": "The department with the largest budget",
+          "correct": false,
+          "explanation": {
+            "de": "Die Reihenfolge richtet sich nach dem Wert, nicht nach dem Budget einer Abteilung.",
+            "en": "The order follows value, not the budget of a department."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Developers per Mehrheitsentscheid",
+          "en": "The Developers by majority vote",
+          "correct": false,
+          "explanation": {
+            "de": "Die Developers entscheiden über das Wie, nicht über die Reihenfolge der Einträge.",
+            "en": "The Developers decide how the work is done, not in which order items are listed."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Der Product Owner vertritt die Bedürfnisse vieler Stakeholder in einem geordneten Product Backlog.",
+            "en": "The Product Owner represents the needs of many stakeholders in one ordered Product Backlog."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Was braucht ein Product Owner, um erfolgreich zu sein?",
+        "en": "What does a Product Owner need in order to succeed?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die gesamte Organisation respektiert seine Entscheidungen",
+          "en": "The whole organization respects the Product Owner's decisions",
+          "correct": true,
+          "explanation": {
+            "de": "Ohne diesen Respekt ist die Reihenfolge im Product Backlog wertlos.",
+            "en": "Without this respect the order of the Product Backlog means nothing."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Er ist die Führungskraft der Developers",
+          "en": "The Product Owner is the Developers' line manager",
+          "correct": false,
+          "explanation": {
+            "de": "Innerhalb eines Scrum Teams gibt es keine Hierarchien.",
+            "en": "There are no hierarchies within a Scrum Team."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Jede Entscheidung wird zuerst vom Management genehmigt",
+          "en": "Every decision is approved by management first",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde das Management entscheiden und nicht der Product Owner.",
+            "en": "Then management would decide, and not the Product Owner."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Alle Anforderungen stehen zu Beginn fest",
+          "en": "All requirements are fixed at the start",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Backlog ist emergent und verändert sich ständig.",
+            "en": "The Product Backlog is emergent and keeps changing."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    }
+  ]
+}

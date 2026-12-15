@@ -1,0 +1,320 @@
+{
+  "quiz_id": "TOPIC-7",
+  "topic": "Team Size and the Developers",
+  "topic_de": "Teamgröße und die Developers",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T7-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was sagt der Scrum Guide 2020 zur Größe eines Scrum Teams?",
+        "en": "What does the 2020 Scrum Guide say about the size of a Scrum Team?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Drei bis neun Developers",
+          "en": "Three to nine Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Das stammt aus dem Guide von 2017.",
+            "en": "This comes from the 2017 guide."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Genau 10 Personen",
+          "en": "Exactly 10 people",
+          "correct": false,
+          "explanation": {
+            "de": "Der Guide nennt eine Richtlinie, keine genaue Zahl.",
+            "en": "The guide gives a guideline, not an exact number."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Typischerweise 10 oder weniger Personen",
+          "en": "Typically 10 or fewer people",
+          "correct": true,
+          "explanation": {
+            "de": "Product Owner und Scrum Master sind dabei mitgezählt.",
+            "en": "This includes the Product Owner and the Scrum Master."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Mindestens 10 Personen, damit alle Fähigkeiten abgedeckt sind",
+          "en": "At least 10 people so that all skills are covered",
+          "correct": false,
+          "explanation": {
+            "de": "Der Guide bevorzugt kleine Teams, weil sie besser kommunizieren.",
+            "en": "The guide prefers small teams, because they communicate better."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T7-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Nur die Developers sind dafür verantwortlich, in jedem Sprint ein wertvolles, nützliches Increment zu schaffen.",
+        "en": "True or false: Only the Developers are accountable for creating a valuable, useful Increment every Sprint."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Dafür ist das gesamte Scrum Team verantwortlich, also auch Product Owner und Scrum Master.",
+            "en": "The entire Scrum Team is accountable for this, including the Product Owner and the Scrum Master."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Dafür ist das gesamte Scrum Team verantwortlich, also auch Product Owner und Scrum Master.",
+            "en": "The entire Scrum Team is accountable for this, including the Product Owner and the Scrum Master."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T7-03",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Ein Produktteam mit 20 Personen teilt sich in drei Scrum Teams auf. Welche drei Dinge haben die Teams gemeinsam?",
+        "en": "A product team of 20 people splits into three Scrum Teams. Which three things do the teams share?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Product Goal",
+          "en": "The Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Alle Teams arbeiten auf dasselbe Product Goal hin.",
+            "en": "All teams work toward the same Product Goal."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Backlog",
+          "en": "The Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Ein Produkt hat ein Product Backlog.",
+            "en": "One product has one Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Den Product Owner",
+          "en": "The Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Mehrere Teams an einem Produkt teilen sich einen Product Owner.",
+            "en": "Several teams on one product share one Product Owner."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Sprint Backlog",
+          "en": "The Sprint Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Team plant seine Arbeit im eigenen Sprint Backlog.",
+            "en": "Each team plans its own work in its own Sprint Backlog."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Das Daily Scrum",
+          "en": "The Daily Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Die Developers jedes Teams halten ihr eigenes Daily Scrum ab.",
+            "en": "The Developers of each team hold their own Daily Scrum."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T7-04",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Für welche drei Dinge sind die Developers immer verantwortlich?",
+        "en": "Which three accountabilities do the Developers always have?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Plan für den Sprint erstellen",
+          "en": "Creating the plan for the Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Dieser Plan ist das Sprint Backlog.",
+            "en": "This plan is the Sprint Backlog."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Qualität sichern, indem sie eine Definition of Done einhalten",
+          "en": "Instilling quality by adhering to a Definition of Done",
+          "correct": true,
+          "explanation": {
+            "de": "Qualität gehört zu ihrer täglichen Arbeit.",
+            "en": "Quality is part of their daily work."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ihren Plan jeden Tag auf das Sprint Goal ausrichten",
+          "en": "Adapting their plan each day toward the Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Das Daily Scrum ist ein fester Anlass dafür.",
+            "en": "The Daily Scrum is a fixed occasion for this."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Product Backlog ordnen",
+          "en": "Ordering the Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Dafür ist der Product Owner verantwortlich.",
+            "en": "The Product Owner is accountable for this."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Scrum in der Organisation etablieren",
+          "en": "Establishing Scrum in the organization",
+          "correct": false,
+          "explanation": {
+            "de": "Dafür ist der Scrum Master verantwortlich.",
+            "en": "The Scrum Master is accountable for this."
+          }
+        }
+      ],
+      "source_section": "Developers"
+    },
+    {
+      "id": "T7-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer zählt in Scrum als Developer?",
+        "en": "Who counts as a Developer in Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur Personen, die Code schreiben",
+          "en": "Only people who write code",
+          "correct": false,
+          "explanation": {
+            "de": "Auch Tester, Designer und Analysten können Developers sein.",
+            "en": "Testers, designers and analysts can be Developers too."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Alle im Scrum Team, die an einem nutzbaren Increment mitarbeiten",
+          "en": "Anyone in the Scrum Team who helps create a usable Increment",
+          "correct": true,
+          "explanation": {
+            "de": "Entscheidend ist der Beitrag zum Increment, nicht die Berufsbezeichnung.",
+            "en": "What counts is the contribution to the Increment, not the job title."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Alle, die im Unternehmen arbeiten",
+          "en": "Everyone who works for the company",
+          "correct": false,
+          "explanation": {
+            "de": "Developers sind Mitglieder des Scrum Teams.",
+            "en": "Developers are members of the Scrum Team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur Angestellte mit technischem Abschluss",
+          "en": "Only employees with a technical degree",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum verlangt keinen Abschluss.",
+            "en": "Scrum does not ask for any degree."
+          }
+        }
+      ],
+      "source_section": "Developers"
+    },
+    {
+      "id": "T7-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Jonas hat ein Review, das er für gestern zugesagt hatte, nicht erledigt. Was passt am besten zu Scrum?",
+        "en": "Jonas has not finished a review he promised for yesterday. What fits Scrum best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master meldet es der Führungskraft",
+          "en": "The Scrum Master reports it to the line manager",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum Master coachen. Sie überwachen niemanden für Führungskräfte.",
+            "en": "Scrum Masters coach. They do not supervise people for managers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Product Owner gibt das Review jemand anderem",
+          "en": "The Product Owner assigns the review to someone else",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner weist keine Aufgaben zu.",
+            "en": "The Product Owner does not assign tasks."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Alle warten bis zur Sprint Retrospective",
+          "en": "Everyone waits for the Sprint Retrospective",
+          "correct": false,
+          "explanation": {
+            "de": "Warten verzögert die Arbeit. Probleme werden so bald wie möglich angesprochen.",
+            "en": "Waiting delays the work. Problems are addressed as soon as possible."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein anderer Developer spricht Jonas an und bietet Hilfe an",
+          "en": "Another Developer talks to Jonas and offers help",
+          "correct": true,
+          "explanation": {
+            "de": "Developers nehmen sich gegenseitig als Fachleute in die Verantwortung.",
+            "en": "Developers hold each other accountable as professionals."
+          }
+        }
+      ],
+      "source_section": "Developers"
+    }
+  ]
+}

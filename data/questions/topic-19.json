@@ -1,0 +1,310 @@
+{
+  "quiz_id": "TOPIC-19",
+  "topic": "The Sprint Backlog",
+  "topic_de": "Das Sprint Backlog",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T19-01",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Aus welchen drei Teilen besteht das Sprint Backlog?",
+        "en": "Which three parts make up the Sprint Backlog?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Dem Sprint Goal",
+          "en": "The Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Es beantwortet, warum der Sprint wertvoll ist.",
+            "en": "It answers why the Sprint is valuable."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den ausgewählten Product-Backlog-Einträgen",
+          "en": "The selected Product Backlog items",
+          "correct": true,
+          "explanation": {
+            "de": "Sie zeigen, was erledigt werden soll.",
+            "en": "They show what is to be done."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Einem Plan für die Lieferung des Increments",
+          "en": "A plan for delivering the Increment",
+          "correct": true,
+          "explanation": {
+            "de": "Er zeigt, wie die Arbeit erledigt wird.",
+            "en": "It shows how the work will be done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Dem Product Goal",
+          "en": "The Product Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Es gehört zum Product Backlog.",
+            "en": "It belongs to the Product Backlog."
+          }
+        },
+        {
+          "id": "E",
+          "de": "Den Arbeitszeiten jedes Developers",
+          "en": "The working hours of each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Backlog dient nicht der Kontrolle von Personen.",
+            "en": "The Sprint Backlog is not used to control people."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-02",
+      "type": "single_choice",
+      "question": {
+        "de": "Wer ändert das Sprint Backlog während des Sprints?",
+        "en": "Who changes the Sprint Backlog during the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Developers",
+          "en": "The Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist ein Plan von den Developers für die Developers.",
+            "en": "It is a plan by and for the Developers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner kann den Umfang mitverhandeln, ändert aber den Plan nicht.",
+            "en": "The Product Owner can negotiate the scope but does not change the plan."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master pflegt den Plan nicht für das Team.",
+            "en": "The Scrum Master does not update the plan for the team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Niemand, es steht nach dem Sprint Planning fest",
+          "en": "Nobody, it is fixed after Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Es wird während des gesamten Sprints aktualisiert.",
+            "en": "It is updated throughout the Sprint."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-03",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Am Ende des Sprint Plannings müssen alle Aufgaben des Sprints bekannt sein.",
+        "en": "True or false: All tasks of the Sprint must be known at the end of Sprint Planning."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Plan entwickelt sich während des Sprints. Die Developers ergänzen und streichen Aufgaben, sobald sie mehr wissen.",
+            "en": "The plan emerges during the Sprint. The Developers add and remove tasks as they learn more."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Plan entwickelt sich während des Sprints. Die Developers ergänzen und streichen Aufgaben, sobald sie mehr wissen.",
+            "en": "The plan emerges during the Sprint. The Developers add and remove tasks as they learn more."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-04",
+      "type": "single_choice",
+      "question": {
+        "de": "An Tag vier wünscht sich der Product Owner ein zusätzliches Feature, das das Sprint Goal gefährden würde. Was passt am besten zu Scrum?",
+        "en": "On day four the Product Owner asks for an extra feature that would put the Sprint Goal at risk. What fits Scrum best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Developers müssen es aufnehmen, weil der Product Owner entscheidet",
+          "en": "The Developers must add it, because the Product Owner decides",
+          "correct": false,
+          "explanation": {
+            "de": "Über ihren Plan für den Sprint entscheiden die Developers.",
+            "en": "The Developers decide about their plan for the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Scrum Master bricht den Sprint ab",
+          "en": "The Scrum Master cancels the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Nur der Product Owner kann einen Sprint abbrechen, und nur wenn das Ziel hinfällig ist.",
+            "en": "Only the Product Owner can cancel a Sprint, and only if the goal is obsolete."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Developers erklären das Risiko, und die Idee kommt ins Product Backlog",
+          "en": "The Developers explain the risk, and the idea goes into the Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "So bleibt das Sprint Goal geschützt, und die Idee geht nicht verloren.",
+            "en": "This protects the Sprint Goal and the idea is not lost."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Sprint wird verlängert, um Platz für das Feature zu schaffen",
+          "en": "The Sprint is extended to make room for the feature",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints haben eine feste Länge.",
+            "en": "Sprints have a fixed length."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie detailliert muss das Sprint Backlog sein?",
+        "en": "How much detail does the Sprint Backlog need?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Jede Aufgabe braucht einen Namen und eine Stundenschätzung",
+          "en": "Every task must have a name and an hour estimate",
+          "correct": false,
+          "explanation": {
+            "de": "Das verlangt der Scrum Guide nicht.",
+            "en": "The Scrum Guide does not ask for this."
+          }
+        },
+        {
+          "id": "B",
+          "de": "So sehr, dass sich der Fortschritt im Daily Scrum überprüfen lässt",
+          "en": "Enough to inspect progress in the Daily Scrum",
+          "correct": true,
+          "explanation": {
+            "de": "Was das konkret heißt, entscheiden die Developers.",
+            "en": "The Developers decide what this means for them."
+          }
+        },
+        {
+          "id": "C",
+          "de": "So sehr, dass das Management jeden Developer verfolgen kann",
+          "en": "Enough for management to track each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Backlog ist kein Kontrollbericht.",
+            "en": "The Sprint Backlog is not a control report."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Gar nicht, das Sprint Goal genügt",
+          "en": "No detail at all, the Sprint Goal is sufficient",
+          "correct": false,
+          "explanation": {
+            "de": "Auch der Plan und die ausgewählten Einträge gehören dazu.",
+            "en": "The plan and the selected items are part of it."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-06",
+      "type": "single_choice",
+      "question": {
+        "de": "In einem Sprint hat sich der Plan oft geändert, das Sprint Goal aber nicht. Wie bewertest du das?",
+        "en": "During a Sprint the plan changed many times, but the Sprint Goal stayed the same. How do you judge this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Planning war schlecht",
+          "en": "The Sprint Planning was poor",
+          "correct": false,
+          "explanation": {
+            "de": "Änderungen sind normal, weil das Team während des Sprints dazulernt.",
+            "en": "Changes are normal, because the team learns during the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Scrum Master hätte die Änderungen stoppen müssen",
+          "en": "The Scrum Master should have stopped the changes",
+          "correct": false,
+          "explanation": {
+            "de": "Die Developers dürfen ihren Plan jederzeit anpassen.",
+            "en": "The Developers may adapt their plan at any time."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Sprint hätte abgebrochen werden müssen",
+          "en": "The Sprint should have been cancelled",
+          "correct": false,
+          "explanation": {
+            "de": "Das Ziel war nicht hinfällig, also gab es keinen Grund.",
+            "en": "The goal was not obsolete, so there was no reason."
+          }
+        },
+        {
+          "id": "D",
+          "de": "So ist Scrum gedacht",
+          "en": "This is how Scrum is meant to work",
+          "correct": true,
+          "explanation": {
+            "de": "Das Ziel steht fest, und der Weg dorthin ist flexibel.",
+            "en": "The goal is fixed, and the work to reach it is flexible."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    7.22,
+    "The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness."
+   ]
+  ],
+  [
+   [
+    7.57,
+    19.43,
+    "The Scrum Team inspects how the last Sprint went with regards to individuals, interactions, processes, tools, and their Definition of Done."
+   ],
+   [
+    19.43,
+    23.76,
+    "Individuals: Jonas was overloaded with reviews."
+   ],
+   [
+    23.76,
+    28.75,
+    "Interactions: communication with another team was slow."
+   ],
+   [
+    28.75,
+    32.35,
+    "Processes: code review takes two days."
+   ],
+   [
+    32.35,
+    36.93,
+    "Tools: the test bench booking tool keeps crashing."
+   ],
+   [
+    36.93,
+    46.41,
+    "Definition of Done: three bugs reached production, so the team adds a security scan to its Definition of Done."
+   ],
+   [
+    46.41,
+    48.87,
+    "Memory trick: I I P T D."
+   ],
+   [
+    48.87,
+    56.8,
+    "And remember: the Definition of Done is inspected and can be improved at the Retrospective."
+   ]
+  ],
+  [
+   [
+    57.15,
+    63.15,
+    "Assumptions that led the team astray are identified and their origins explored."
+   ],
+   [
+    63.15,
+    68.1,
+    "The team assumed Bluetooth works the same on all Android phones."
+   ],
+   [
+    68.1,
+    70.0,
+    "That cost three days."
+   ],
+   [
+    70.0,
+    77.07,
+    "In the Retrospective they ask why they believed it, and how to check such assumptions earlier."
+   ]
+  ],
+  [
+   [
+    77.42,
+    81.4,
+    "The team identifies the most helpful changes."
+   ],
+   [
+    81.4,
+    92.49,
+    "The most impactful improvements are addressed as soon as possible, and they may even be added to the Sprint Backlog for the next Sprint."
+   ],
+   [
+    92.49,
+    94.05,
+    "May, not must."
+   ],
+   [
+    94.05,
+    99.13,
+    "From tomorrow, every code review is done within four hours."
+   ]
+  ],
+  [
+   [
+    99.48,
+    100.76,
+    "Who attends?"
+   ],
+   [
+    100.76,
+    106.58,
+    "The Scrum Team: the Developers, the Scrum Master, and the Product Owner too."
+   ],
+   [
+    106.58,
+    110.27,
+    "The Sprint Retrospective concludes the Sprint."
+   ],
+   [
+    110.27,
+    114.74,
+    "Timebox: a maximum of three hours for a one-month Sprint."
+   ]
+  ],
+  [
+   [
+    115.09,
+    119.2,
+    "Exam traps: the Retrospective only inspects processes?"
+   ],
+   [
+    119.2,
+    120.02,
+    "False."
+   ],
+   [
+    120.02,
+    123.86,
+    "Improvements must go into the next Sprint Backlog?"
+   ],
+   [
+    123.86,
+    124.68,
+    "False."
+   ],
+   [
+    124.68,
+    127.7,
+    "Wait for the Retrospective to improve?"
+   ],
+   [
+    127.7,
+    128.52,
+    "False."
+   ],
+   [
+    128.52,
+    130.72,
+    "Adapt as soon as possible."
+   ]
+  ],
+  [
+   [
+    131.06,
+    133.51,
+    "Review versus Retrospective."
+   ],
+   [
+    133.51,
+    143.29,
+    "The Review looks at the product, with key stakeholders, adapts the Product Backlog, is second to last, and takes up to four hours."
+   ],
+   [
+    143.29,
+    155.95,
+    "The Retrospective looks at the way of working, with the Scrum Team, adapts processes, tools and the Definition of Done, concludes the Sprint, and takes up to three hours."
+   ]
+  ],
+  [
+   [
+    156.3,
+    160.04,
+    "All five events: the Sprint, one month or less."
+   ],
+   [
+    160.04,
+    162.51,
+    "Sprint Planning, eight hours."
+   ],
+   [
+    162.51,
+    164.98,
+    "Daily Scrum, fifteen minutes."
+   ],
+   [
+    164.98,
+    167.24,
+    "Sprint Review, four hours."
+   ],
+   [
+    167.24,
+    170.06,
+    "Sprint Retrospective, three hours."
+   ],
+   [
+    170.06,
+    172.32,
+    "That completes Topic four."
+   ],
+   [
+    172.32,
+    174.58,
+    "Next: the Scrum artifacts."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    7.22,
+    "Der Zweck der Sprint Retrospective ist es, Wege zur Steigerung der Qualität und Effektivität zu planen."
+   ]
+  ],
+  [
+   [
+    7.57,
+    17.85,
+    "Das Scrum Team überprüft, wie der letzte Sprint in Bezug auf Individuen, Interaktionen, Prozesse, Werkzeuge und ihre Definition of Done verlaufen ist."
+   ],
+   [
+    17.85,
+    21.21,
+    "Individuen: Jonas war mit Reviews überlastet."
+   ],
+   [
+    21.21,
+    26.09,
+    "Interaktionen: Die Kommunikation mit einem anderen Team war langsam."
+   ],
+   [
+    26.09,
+    29.06,
+    "Prozesse: Code Review dauert zwei Tage."
+   ],
+   [
+    29.06,
+    34.0,
+    "Werkzeuge: Das Buchungstool für die Testbench stürzt immer wieder ab."
+   ],
+   [
+    34.0,
+    43.03,
+    "Definition of Done: Drei Bugs erreichten die Produktion, also fügt das Team einen Security Scan zu seiner Definition of Done hinzu."
+   ],
+   [
+    43.03,
+    45.6,
+    "Merksatz auf Englisch: I I P T D."
+   ],
+   [
+    45.6,
+    49.62,
+    "Das sind die Anfangsbuchstaben der englischen Begriffe."
+   ],
+   [
+    49.62,
+    56.8,
+    "Und denke daran: Die Definition of Done wird in der Retrospective überprüft und kann verbessert werden."
+   ]
+  ],
+  [
+   [
+    57.15,
+    63.4,
+    "Annahmen, die sie in die Irre geführt haben, werden identifiziert und ihre Ursprünge erforscht."
+   ],
+   [
+    63.4,
+    68.28,
+    "Das Team nahm an, Bluetooth funktioniert auf allen Android-Handys gleich."
+   ],
+   [
+    68.28,
+    70.02,
+    "Das kostete drei Tage."
+   ],
+   [
+    70.02,
+    77.07,
+    "In der Retrospective fragen sie, warum sie es glaubten und wie solche Annahmen früher geprüft werden können."
+   ]
+  ],
+  [
+   [
+    77.42,
+    83.31,
+    "Das Scrum Team identifiziert die hilfreichsten Änderungen, um seine Effektivität zu verbessern."
+   ],
+   [
+    83.31,
+    93.24,
+    "Die wirkungsvollsten Verbesserungen werden so schnell wie möglich angegangen, und sie können sogar in das Sprint Backlog für den nächsten Sprint aufgenommen werden."
+   ],
+   [
+    93.24,
+    94.81,
+    "Können, nicht müssen."
+   ],
+   [
+    94.81,
+    99.13,
+    "Ab morgen ist jedes Code Review innerhalb von vier Stunden erledigt."
+   ]
+  ],
+  [
+   [
+    99.48,
+    100.9,
+    "Wer nimmt teil?"
+   ],
+   [
+    100.9,
+    106.43,
+    "Das Scrum Team: die Developers, der Scrum Master und auch der Product Owner."
+   ],
+   [
+    106.43,
+    110.08,
+    "Die Sprint Retrospective schließt den Sprint ab."
+   ],
+   [
+    110.08,
+    114.74,
+    "Timebox: maximal drei Stunden für einen Sprint von einem Monat."
+   ]
+  ],
+  [
+   [
+    115.09,
+    118.93,
+    "Prüfungsfallen: Die Retrospective überprüft nur Prozesse?"
+   ],
+   [
+    118.93,
+    119.73,
+    "Falsch."
+   ],
+   [
+    119.73,
+    123.27,
+    "Verbesserungen müssen in das nächste Sprint Backlog?"
+   ],
+   [
+    123.27,
+    124.06,
+    "Falsch."
+   ],
+   [
+    124.06,
+    127.6,
+    "Bis zur Retrospective warten, um sich zu verbessern?"
+   ],
+   [
+    127.6,
+    128.4,
+    "Falsch."
+   ],
+   [
+    128.4,
+    130.72,
+    "So schnell wie möglich anpassen."
+   ]
+  ],
+  [
+   [
+    131.06,
+    133.28,
+    "Review gegen Retrospective."
+   ],
+   [
+    133.28,
+    143.61,
+    "Das Review schaut auf das Produkt, mit wichtigen Stakeholdern, passt das Product Backlog an, ist das vorletzte Event und dauert bis zu vier Stunden."
+   ],
+   [
+    143.61,
+    155.95,
+    "Die Retrospective schaut auf die Arbeitsweise, mit dem Scrum Team, passt Prozesse, Werkzeuge und die Definition of Done an, schließt den Sprint ab und dauert bis zu drei Stunden."
+   ]
+  ],
+  [
+   [
+    156.3,
+    160.16,
+    "Alle fünf Events: der Sprint, ein Monat oder weniger."
+   ],
+   [
+    160.16,
+    162.52,
+    "Sprint Planning, acht Stunden."
+   ],
+   [
+    162.52,
+    164.88,
+    "Daily Scrum, fünfzehn Minuten."
+   ],
+   [
+    164.88,
+    167.11,
+    "Sprint Review, vier Stunden."
+   ],
+   [
+    167.11,
+    169.8,
+    "Sprint Retrospective, drei Stunden."
+   ],
+   [
+    169.8,
+    171.96,
+    "Das schließt Thema vier ab."
+   ],
+   [
+    171.96,
+    174.58,
+    "Als Nächstes: die Scrum-Artefakte."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-9",
+  "topic": "The Scrum Master, Part 1",
+  "topic_de": "Der Scrum Master, Teil 1",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T9-01",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Verantwortlichkeiten hat der Scrum Master?",
+        "en": "Which two accountabilities does the Scrum Master have?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Scrum so zu etablieren, wie es im Scrum Guide steht",
+          "en": "Establishing Scrum as defined in the Scrum Guide",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master hilft allen, Theorie und Praxis von Scrum zu verstehen.",
+            "en": "The Scrum Master helps everyone understand Scrum theory and practice."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Effektivität des Scrum Teams",
+          "en": "The Scrum Team's effectiveness",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master ermöglicht dem Team, seine Praktiken zu verbessern.",
+            "en": "The Scrum Master enables the team to improve its practices."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Velocity des Teams",
+          "en": "The velocity of the team",
+          "correct": false,
+          "explanation": {
+            "de": "Velocity kommt im Scrum Guide nicht vor. Es geht um Effektivität.",
+            "en": "Velocity is not mentioned in the Scrum Guide. The accountability is effectiveness."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Reihenfolge im Product Backlog",
+          "en": "The order of the Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Das gehört zum Product Owner.",
+            "en": "This belongs to the Product Owner."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Der Scrum Master muss das Daily Scrum moderieren.",
+        "en": "True or false: The Scrum Master must facilitate the Daily Scrum."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master stellt sicher, dass das Event stattfindet. Durchführen können es die Developers selbst.",
+            "en": "The Scrum Master ensures that the event takes place. The Developers run it themselves."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master stellt sicher, dass das Event stattfindet. Durchführen können es die Developers selbst.",
+            "en": "The Scrum Master ensures that the event takes place. The Developers run it themselves."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Die Developers fragen den Scrum Master, wer die nächste Aufgabe übernehmen soll. Wie reagiert er am besten?",
+        "en": "The Developers ask the Scrum Master who should take the next task. What is the best reaction?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Aufgabe dem erfahrensten Developer geben",
+          "en": "Assign the task to the most experienced Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Das nimmt dem Team die Entscheidung ab.",
+            "en": "This takes the decision away from the team."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Aufgabe selbst erledigen, damit sie schnell fertig wird",
+          "en": "Do the task personally so that it gets finished quickly",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master nimmt dem Team seine Arbeit nicht ab.",
+            "en": "The Scrum Master does not solve the team's work for it."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zurückfragen, wie sie das als Team entscheiden könnten",
+          "en": "Ask how they could decide this as a team",
+          "correct": true,
+          "explanation": {
+            "de": "Die Frage coacht das Team im Selbstmanagement.",
+            "en": "The question coaches the team in self-management."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Frage an den Product Owner weitergeben",
+          "en": "Pass the question on to the Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Auch der Product Owner weist keine Aufgaben zu.",
+            "en": "The Product Owner does not assign tasks either."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Das Team kommt nicht weiter, weil eine andere Abteilung sechs Wochen für den Zugang zum Prüfstand braucht. Was sollte der Scrum Master tun?",
+        "en": "The team cannot work because another department takes six weeks to grant access to a test bench. What should the Scrum Master do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Für die Beseitigung des Hindernisses sorgen, zum Beispiel durch ein Gespräch mit der Abteilung",
+          "en": "Cause the removal of the impediment, for example by talking to that department",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team kann das nicht allein lösen, deshalb hilft der Scrum Master bei der Klärung.",
+            "en": "The team cannot solve this alone, so the Scrum Master helps to get it resolved."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den Sprint um sechs Wochen verlängern",
+          "en": "Extend the Sprint by six weeks",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints haben eine feste Länge und werden nie verlängert.",
+            "en": "Sprints have a fixed length and are never extended."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Definition of Done senken, damit der Test entfällt",
+          "en": "Lower the Definition of Done so that the test is no longer needed",
+          "correct": false,
+          "explanation": {
+            "de": "Die Qualität sinkt während eines Sprints nicht.",
+            "en": "Quality does not decrease during a Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Team warten lassen",
+          "en": "Tell the team to wait",
+          "correct": false,
+          "explanation": {
+            "de": "Durch Warten bleibt das Hindernis bestehen.",
+            "en": "Waiting leaves the impediment in place."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-05",
+      "type": "single_choice",
+      "question": {
+        "de": "Die Developers wollen die Sprint Retrospective ausfallen lassen, weil sie ihnen nichts bringt. Was sollte der Scrum Master tun?",
+        "en": "The Developers want to skip the Sprint Retrospective because they find it useless. What should the Scrum Master do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie absagen, weil das Team sich selbst managt",
+          "en": "Cancel it, because the team is self-managing",
+          "correct": false,
+          "explanation": {
+            "de": "Zum Selbstmanagement gehört nicht, ein Scrum Event wegzulassen.",
+            "en": "Self-management does not cover leaving out a Scrum event."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Allen die Teilnahme befehlen",
+          "en": "Order everyone to attend",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master führt durch Lehren und Helfen, nicht durch Befehle.",
+            "en": "The Scrum Master leads by teaching and helping, not by giving orders."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Verbesserungen allein aufschreiben und herumschicken",
+          "en": "Write the improvements alone and send them around",
+          "correct": false,
+          "explanation": {
+            "de": "Verbesserungen kommen vom gesamten Scrum Team.",
+            "en": "Improvements come from the whole Scrum Team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Den Zweck erklären und helfen, sie nützlicher zu machen",
+          "en": "Explain its purpose and help make it more useful",
+          "correct": true,
+          "explanation": {
+            "de": "Events sollen stattfinden und dabei positiv und produktiv sein.",
+            "en": "Events should take place and be positive and productive."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Zwei Developers sind sich über eine technische Lösung uneinig. Was passt am besten zu Scrum?",
+        "en": "Two Developers disagree about a technical solution. What fits Scrum best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master wählt die bessere Lösung aus",
+          "en": "The Scrum Master chooses the better solution",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master entscheidet technische Fragen nicht für das Team.",
+            "en": "The Scrum Master does not decide technical questions for the team."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers versuchen zuerst, es selbst zu klären",
+          "en": "The Developers first try to resolve it themselves",
+          "correct": true,
+          "explanation": {
+            "de": "Wie die Arbeit umgesetzt wird, ist Sache der Developers.",
+            "en": "How the work is done is up to the Developers."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner entscheidet, weil es den Wert betrifft",
+          "en": "The Product Owner decides, because it affects value",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner entscheidet über Was und Warum, nicht über das Wie.",
+            "en": "The Product Owner decides what and why, not how."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Thema wartet bis zum Sprint Review",
+          "en": "The topic waits until the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Das Review überprüft das Produkt und käme viel zu spät.",
+            "en": "The Review inspects the product and would be far too late."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    }
+  ]
+}

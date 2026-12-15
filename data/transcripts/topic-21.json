@@ -1,0 +1,354 @@
+{
+ "en": [
+  [
+   [
+    0.0,
+    5.45,
+    "An Increment is a concrete stepping stone toward the Product Goal."
+   ],
+   [
+    5.45,
+    14.91,
+    "Each Increment is additive to all prior Increments and thoroughly verified, ensuring that all Increments work together."
+   ],
+   [
+    14.91,
+    19.61,
+    "In order to provide value, the Increment must be usable."
+   ],
+   [
+    19.61,
+    30.66,
+    "In our team: the new cold weather unlock works on real phones, works together with last Sprint's key sharing, and a driver can use it today."
+   ],
+   [
+    30.66,
+    35.05,
+    "Exam trap: older guides said potentially releasable."
+   ],
+   [
+    35.05,
+    37.55,
+    "The 2020 Guide says usable."
+   ]
+  ],
+  [
+   [
+    37.9,
+    47.43,
+    "Multiple Increments may be created within a Sprint, and an Increment may be delivered to stakeholders before the Sprint ends."
+   ],
+   [
+    47.43,
+    51.36,
+    "Day three: the retry logic is done and released."
+   ],
+   [
+    51.36,
+    55.65,
+    "Day seven: the cold weather fix is done and released."
+   ],
+   [
+    55.65,
+    61.98,
+    "At the Sprint Review, the team presents the sum of both, plus real user feedback."
+   ]
+  ],
+  [
+   [
+    62.33,
+    69.53,
+    "Work cannot be considered part of an Increment unless it meets the Definition of Done."
+   ],
+   [
+    69.53,
+    73.21,
+    "There is no ninety percent done in Scrum."
+   ],
+   [
+    73.21,
+    76.41,
+    "An item is done, or it is not done."
+   ]
+  ],
+  [
+   [
+    76.76,
+    87.53,
+    "The Definition of Done is a formal description of the state of the Increment when it meets the quality measures required for the product."
+   ],
+   [
+    87.53,
+    102.2,
+    "Our checklist: code reviewed by another Developer, automated tests passing, tested on iOS and Android, security scan passed, integrated with regression tests passing, and help text updated."
+   ],
+   [
+    102.2,
+    109.05,
+    "The moment a Product Backlog item meets the Definition of Done, an Increment is born."
+   ]
+  ],
+  [
+   [
+    109.4,
+    118.55,
+    "The Definition of Done creates transparency, because everyone shares the same understanding of done."
+   ],
+   [
+    118.55,
+    124.51,
+    "Remember the card marked done that was never tested on Android?"
+   ],
+   [
+    124.51,
+    129.86,
+    "Also note: acceptance criteria are specific to one item."
+   ],
+   [
+    129.86,
+    135.73,
+    "The Definition of Done is the same quality bar for every item."
+   ]
+  ],
+  [
+   [
+    136.08,
+    138.67,
+    "What happens to undone work?"
+   ],
+   [
+    138.67,
+    143.78,
+    "It cannot be released or even presented at the Sprint Review."
+   ],
+   [
+    143.78,
+    148.74,
+    "It returns to the Product Backlog for future consideration."
+   ],
+   [
+    148.74,
+    155.92,
+    "On the last day, the low-battery warning works, but it has not passed the security scan."
+   ],
+   [
+    155.92,
+    162.4,
+    "So it goes back to the Product Backlog, and Lena orders it like any other item."
+   ]
+  ],
+  [
+   [
+    162.75,
+    167.95,
+    "Exam traps: undone work moves automatically into the next Sprint?"
+   ],
+   [
+    167.95,
+    168.83,
+    "False."
+   ],
+   [
+    168.83,
+    171.46,
+    "Only one Increment per Sprint?"
+   ],
+   [
+    171.46,
+    172.34,
+    "False."
+   ],
+   [
+    172.34,
+    174.76,
+    "An almost done item counts?"
+   ],
+   [
+    174.76,
+    175.63,
+    "False."
+   ],
+   [
+    175.63,
+    179.07,
+    "Next: who creates the Definition of Done."
+   ]
+  ]
+ ],
+ "de": [
+  [
+   [
+    0.0,
+    4.95,
+    "Ein Increment ist ein konkreter Schritt in Richtung des Product Goals."
+   ],
+   [
+    4.95,
+    14.73,
+    "Jedes Increment ist additiv zu allen vorherigen Increments und gründlich verifiziert, um sicherzustellen, dass alle Increments zusammenarbeiten."
+   ],
+   [
+    14.73,
+    18.51,
+    "Um Wert zu liefern, muss das Increment nutzbar sein."
+   ],
+   [
+    18.51,
+    30.77,
+    "In unserem Team: Das neue Entsperren bei kaltem Wetter funktioniert auf echten Handys, arbeitet mit dem Key Sharing des letzten Sprints zusammen, und ein Fahrer kann es heute nutzen."
+   ],
+   [
+    30.77,
+    35.07,
+    "Prüfungsfalle: Ältere Guides sagten potenziell auslieferbar."
+   ],
+   [
+    35.07,
+    37.55,
+    "Der Guide von 2020 sagt nutzbar."
+   ]
+  ],
+  [
+   [
+    37.9,
+    47.4,
+    "Mehrere Increments können innerhalb eines Sprints erstellt werden, und ein Increment kann den Stakeholdern vor dem Ende des Sprints geliefert werden."
+   ],
+   [
+    47.4,
+    51.38,
+    "Tag drei: Die Retry-Logik ist fertig und wird ausgeliefert."
+   ],
+   [
+    51.38,
+    56.1,
+    "Tag sieben: Der Fix für kaltes Wetter ist fertig und wird ausgeliefert."
+   ],
+   [
+    56.1,
+    61.98,
+    "Beim Sprint Review präsentiert das Team die Summe von beiden, plus echtes Nutzer-Feedback."
+   ]
+  ],
+  [
+   [
+    62.33,
+    69.85,
+    "Arbeit kann nicht als Teil eines Increments betrachtet werden, wenn sie nicht der Definition of Done entspricht."
+   ],
+   [
+    69.85,
+    73.1,
+    "Es gibt kein neunzig Prozent fertig in Scrum."
+   ],
+   [
+    73.1,
+    76.41,
+    "Ein Item ist fertig, oder es ist nicht fertig."
+   ]
+  ],
+  [
+   [
+    76.76,
+    87.07,
+    "Die Definition of Done ist eine formale Beschreibung des Zustands des Increments, wenn es die für das Produkt erforderlichen Qualitätsmaßnahmen erfüllt."
+   ],
+   [
+    87.07,
+    101.74,
+    "Unsere Checkliste: Code von einem anderen Developer reviewt, automatisierte Tests bestanden, auf iOS und Android getestet, Security-Scan bestanden, integriert mit bestandenen Regressionstests und Hilfetext aktualisiert."
+   ],
+   [
+    101.74,
+    109.05,
+    "In dem Moment, in dem ein Product Backlog Item die Definition of Done erfüllt, wird ein Increment geboren."
+   ]
+  ],
+  [
+   [
+    109.4,
+    120.4,
+    "Die Definition of Done schafft Transparenz, indem sie allen ein gemeinsames Verständnis davon vermittelt, welche Arbeit als Teil des Increments abgeschlossen wurde."
+   ],
+   [
+    120.4,
+    126.93,
+    "Erinnert ihr euch an die Karte, die als fertig markiert war und nie auf Android getestet wurde?"
+   ],
+   [
+    126.93,
+    131.07,
+    "Außerdem: Akzeptanzkriterien sind spezifisch für ein Item."
+   ],
+   [
+    131.07,
+    135.73,
+    "Die Definition of Done ist dieselbe Qualitätslatte für jedes Item."
+   ]
+  ],
+  [
+   [
+    136.08,
+    138.84,
+    "Was geschieht mit nicht fertiger Arbeit?"
+   ],
+   [
+    138.84,
+    143.93,
+    "Sie kann nicht veröffentlicht oder sogar beim Sprint Review präsentiert werden."
+   ],
+   [
+    143.93,
+    149.81,
+    "Stattdessen kehrt sie in das Product Backlog zurück, um in Zukunft berücksichtigt zu werden."
+   ],
+   [
+    149.81,
+    156.59,
+    "Am letzten Tag funktioniert die Warnung bei niedrigem Akku, aber sie hat den Security-Scan nicht bestanden."
+   ],
+   [
+    156.59,
+    162.4,
+    "Also geht sie zurück in das Product Backlog, und Lena ordnet sie wie jedes andere Item ein."
+   ]
+  ],
+  [
+   [
+    162.75,
+    168.35,
+    "Prüfungsfallen: Nicht fertige Arbeit wandert automatisch in den nächsten Sprint?"
+   ],
+   [
+    168.35,
+    169.19,
+    "Falsch."
+   ],
+   [
+    169.19,
+    171.47,
+    "Nur ein Increment pro Sprint?"
+   ],
+   [
+    171.47,
+    172.31,
+    "Falsch."
+   ],
+   [
+    172.31,
+    174.59,
+    "Ein fast fertiges Item zählt?"
+   ],
+   [
+    174.59,
+    175.43,
+    "Falsch."
+   ],
+   [
+    175.43,
+    179.07,
+    "Als Nächstes: Wer erstellt die Definition of Done."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-20",
+  "topic": "The Sprint Goal",
+  "topic_de": "Das Sprint Goal",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T20-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was davon ist ein gutes Sprint Goal?",
+        "en": "Which of these is a good Sprint Goal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "„Einträge 12, 15, 17, 22 und 31 fertigstellen“",
+          "en": "\"Finish items 12, 15, 17, 22 and 31\"",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist nur eine Liste und nennt kein Warum.",
+            "en": "This is only a list and does not say why."
+          }
+        },
+        {
+          "id": "B",
+          "de": "„Alle Developers sind voll ausgelastet“",
+          "en": "\"Every Developer works at full capacity\"",
+          "correct": false,
+          "explanation": {
+            "de": "Auslastung ist kein Wert für die Nutzer.",
+            "en": "Being busy is not a value for users."
+          }
+        },
+        {
+          "id": "C",
+          "de": "„Fahrer können ihr Auto bei Kälte zuverlässig entsperren“",
+          "en": "\"Drivers can reliably unlock their car in cold weather\"",
+          "correct": true,
+          "explanation": {
+            "de": "Ein klares Ziel verbindet die Arbeit.",
+            "en": "One clear objective ties the work together."
+          }
+        },
+        {
+          "id": "D",
+          "de": "„Zahlungen, Animationen und ein neues Logo“",
+          "en": "\"Payments, animations and a new logo\"",
+          "correct": false,
+          "explanation": {
+            "de": "Das sind getrennte Vorhaben ohne gemeinsames Ziel.",
+            "en": "These are separate initiatives without a common objective."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Das gesamte Scrum Team erstellt das Sprint Goal, aber das Commitment geben die Developers ab.",
+        "en": "True or false: The whole Scrum Team creates the Sprint Goal, but the commitment is by the Developers."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Beides steht im Scrum Guide. Das Team formuliert das Ziel im Sprint Planning.",
+            "en": "Both parts are in the Scrum Guide. The team defines the goal in Sprint Planning."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Beides steht im Scrum Guide. Das Team formuliert das Ziel im Sprint Planning.",
+            "en": "Both parts are in the Scrum Guide. The team defines the goal in Sprint Planning."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Die Arbeit ist viel umfangreicher als erwartet. Was tun die Developers?",
+        "en": "The work turns out to be much bigger than expected. What do the Developers do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Goal ändern",
+          "en": "Change the Sprint Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Das Ziel bleibt gleich. Flexibel ist der Umfang.",
+            "en": "The goal stays the same. The scope is flexible."
+          }
+        },
+        {
+          "id": "B",
+          "de": "In diesem Sprint auf Tests verzichten",
+          "en": "Skip the tests for this Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Die Qualität sinkt während des Sprints nicht.",
+            "en": "Quality does not decrease during the Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Um einen längeren Sprint bitten",
+          "en": "Ask for a longer Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints werden nie verlängert.",
+            "en": "Sprints are never extended."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Den Umfang mit dem Product Owner verhandeln",
+          "en": "Negotiate the scope with the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Goal darf dabei nicht beeinträchtigt werden.",
+            "en": "The Sprint Goal must not be affected."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie viele Sprint Goals hat ein Sprint?",
+        "en": "How many Sprint Goals does a Sprint have?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Eines",
+          "en": "One",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Goal ist das eine Ziel des Sprints.",
+            "en": "The Sprint Goal is the single objective for the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Eines pro Developer",
+          "en": "One per Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Getrennte Ziele würden die Zusammenarbeit erschweren.",
+            "en": "Separate goals would work against teamwork."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eines pro Product-Backlog-Eintrag",
+          "en": "One per Product Backlog item",
+          "correct": false,
+          "explanation": {
+            "de": "Das Ziel verbindet die Einträge miteinander.",
+            "en": "The goal ties the items together."
+          }
+        },
+        {
+          "id": "D",
+          "de": "So viele, wie der Product Owner möchte",
+          "en": "As many as the Product Owner wants",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide sieht ein einziges Ziel vor.",
+            "en": "The Scrum Guide sets one single objective."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-05",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Wirkungen hat ein Sprint Goal?",
+        "en": "Which two effects does a Sprint Goal have?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es schafft Zusammenhalt und Fokus",
+          "en": "It creates coherence and focus",
+          "correct": true,
+          "explanation": {
+            "de": "Alle wissen, worauf es in diesem Sprint ankommt.",
+            "en": "Everyone knows what matters in this Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es lässt Spielraum bei der genauen Arbeit",
+          "en": "It gives flexibility in the exact work",
+          "correct": true,
+          "explanation": {
+            "de": "Der Weg darf sich ändern, solange das Ziel erreicht wird.",
+            "en": "The path can change as long as the goal is reached."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es garantiert, dass alle Einträge fertig werden",
+          "en": "It guarantees that all items are finished",
+          "correct": false,
+          "explanation": {
+            "de": "Die Auswahl der Einträge ist eine Prognose.",
+            "en": "The selection of items is a forecast."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ersetzt die Definition of Done",
+          "en": "It replaces the Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Artefakt hat ein eigenes Commitment.",
+            "en": "Each artifact has its own commitment."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Worin unterscheiden sich Product Goal und Sprint Goal?",
+        "en": "What is the difference between the Product Goal and the Sprint Goal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Product Goal legt der Scrum Master fest, das Sprint Goal der Product Owner",
+          "en": "The Product Goal is set by the Scrum Master, the Sprint Goal by the Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Für das Product Goal ist der Product Owner verantwortlich. Das Sprint Goal erstellt das ganze Team.",
+            "en": "The Product Owner is accountable for the Product Goal. The whole team creates the Sprint Goal."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Goal ist langfristig, das Sprint Goal gilt für einen Sprint",
+          "en": "The Product Goal is long-term, the Sprint Goal applies to one Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Jeder Sprint soll das Produkt dem Product Goal näherbringen.",
+            "en": "Each Sprint should bring the product closer to the Product Goal."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es sind zwei Namen für dasselbe",
+          "en": "They are two names for the same thing",
+          "correct": false,
+          "explanation": {
+            "de": "Sie gehören zu verschiedenen Artefakten.",
+            "en": "They belong to different artifacts."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Product Goal ist freiwillig, das Sprint Goal ist Pflicht",
+          "en": "The Product Goal is optional, the Sprint Goal is mandatory",
+          "correct": false,
+          "explanation": {
+            "de": "Beide sind Commitments und Teil von Scrum.",
+            "en": "Both are commitments and part of Scrum."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    }
+  ]
+}

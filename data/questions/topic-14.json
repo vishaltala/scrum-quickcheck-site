@@ -1,0 +1,300 @@
+{
+  "quiz_id": "TOPIC-14",
+  "topic": "The Daily Scrum",
+  "topic_de": "Das Daily Scrum",
+  "source": "https://scrumguides.org/scrum-guide.html",
+  "version": "2020",
+  "default_language": "de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "questions": [
+    {
+      "id": "T14-01",
+      "type": "single_choice",
+      "question": {
+        "de": "Was ist der Zweck des Daily Scrums?",
+        "en": "What is the purpose of the Daily Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Dem Scrum Master über den Fortschritt zu berichten",
+          "en": "To report progress to the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist kein Statusbericht.",
+            "en": "It is not a status report."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Aufgaben für den Tag zu verteilen",
+          "en": "To assign tasks for the day",
+          "correct": false,
+          "explanation": {
+            "de": "Die Developers organisieren ihre Arbeit selbst.",
+            "en": "Developers organize their work themselves."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Den Fortschritt zum Sprint Goal zu überprüfen und den Plan anzupassen",
+          "en": "To inspect progress toward the Sprint Goal and adapt the plan",
+          "correct": true,
+          "explanation": {
+            "de": "Das Ergebnis ist ein umsetzbarer Plan für den nächsten Arbeitstag.",
+            "en": "The result is an actionable plan for the next working day."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Alle technischen Probleme im Detail zu besprechen, bis sie gelöst sind",
+          "en": "To discuss all technical problems in detail until they are solved",
+          "correct": false,
+          "explanation": {
+            "de": "Details klären die Beteiligten im Anschluss.",
+            "en": "Details are discussed afterwards by those involved."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-02",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Die Developers müssen die drei Fragen nach gestern, heute und Hindernissen beantworten.",
+        "en": "True or false: The Developers must answer the three questions about yesterday, today and impediments."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Die Fragen stammen aus älteren Guides. Die Developers können jede Struktur wählen, die auf das Sprint Goal ausgerichtet ist.",
+            "en": "The questions come from older guides. Developers can choose any structure that focuses on the Sprint Goal."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Die Fragen stammen aus älteren Guides. Die Developers können jede Struktur wählen, die auf das Sprint Goal ausgerichtet ist.",
+            "en": "The questions come from older guides. Developers can choose any structure that focuses on the Sprint Goal."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-03",
+      "type": "single_choice",
+      "question": {
+        "de": "Der Scrum Master ist krank. Was passiert mit dem Daily Scrum?",
+        "en": "The Scrum Master is ill. What happens to the Daily Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es fällt aus",
+          "en": "It is cancelled",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event findet an jedem Arbeitstag statt.",
+            "en": "The event takes place every working day."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Product Owner leitet es",
+          "en": "The Product Owner runs it",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event gehört den Developers.",
+            "en": "The event belongs to the Developers."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es wird durch Status-E-Mails ersetzt",
+          "en": "It is replaced by status emails",
+          "correct": false,
+          "explanation": {
+            "de": "E-Mails ersetzen kein gemeinsames Überprüfen und Anpassen.",
+            "en": "Emails do not replace joint inspection and adaptation."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Developers halten es trotzdem ab",
+          "en": "The Developers hold it anyway",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist ihr Event.",
+            "en": "It is their event."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-04",
+      "type": "single_choice",
+      "question": {
+        "de": "Wann nimmt der Product Owner als Developer am Daily Scrum teil?",
+        "en": "When does the Product Owner take part in the Daily Scrum as a Developer?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Immer, denn die Teilnahme ist Pflicht",
+          "en": "Always, because attendance is mandatory",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event ist für die Developers.",
+            "en": "The event is for the Developers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Wenn er aktiv an Einträgen des Sprint Backlogs arbeitet",
+          "en": "When actively working on items in the Sprint Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Dasselbe gilt für den Scrum Master.",
+            "en": "The same applies to the Scrum Master."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur am letzten Tag des Sprints",
+          "en": "Only on the last day of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Auf den Tag kommt es nicht an.",
+            "en": "The day does not matter."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Wenn die Stakeholder es verlangen",
+          "en": "When the stakeholders ask for it",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder entscheiden nicht über dieses Event.",
+            "en": "Stakeholders do not decide about this event."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-05",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Vorteile des Daily Scrums nennt der Scrum Guide?",
+        "en": "Which two benefits of the Daily Scrum does the Scrum Guide name?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es macht Hindernisse sichtbar",
+          "en": "It identifies impediments",
+          "correct": true,
+          "explanation": {
+            "de": "Hindernisse werden früh erkannt.",
+            "en": "Impediments become visible early."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es fördert schnelle Entscheidungen",
+          "en": "It promotes quick decision-making",
+          "correct": true,
+          "explanation": {
+            "de": "Kurzer, regelmäßiger Austausch beschleunigt Entscheidungen.",
+            "en": "Short, regular exchange speeds up decisions."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es gibt Führungskräften einen Leistungsüberblick",
+          "en": "It gives managers a performance overview",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event dient nicht der Überwachung.",
+            "en": "The event is not used to monitor people."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ersetzt das Sprint Review",
+          "en": "It replaces the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Event hat einen eigenen Zweck.",
+            "en": "Each event has its own purpose."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-06",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Daily Scrum dauert wegen langer technischer Diskussionen regelmäßig 45 Minuten. Was hilft am besten?",
+        "en": "A Daily Scrum regularly takes 45 minutes because of long technical discussions. What helps best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Timebox auf 45 Minuten verlängern",
+          "en": "Extending the timebox to 45 minutes",
+          "correct": false,
+          "explanation": {
+            "de": "Die Timebox beträgt immer 15 Minuten.",
+            "en": "The timebox is always 15 minutes."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es nur zweimal pro Woche abhalten",
+          "en": "Holding it only twice a week",
+          "correct": false,
+          "explanation": {
+            "de": "Es findet an jedem Arbeitstag statt.",
+            "en": "It takes place every working day."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master trifft die technischen Entscheidungen",
+          "en": "The Scrum Master makes the technical decisions",
+          "correct": false,
+          "explanation": {
+            "de": "Über das Wie entscheiden die Developers.",
+            "en": "The Developers decide how the work is done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Details direkt im Anschluss besprechen",
+          "en": "Discussing details right after the event",
+          "correct": true,
+          "explanation": {
+            "de": "So bleibt es bei 15 Minuten, und nur die Beteiligten reden weiter.",
+            "en": "The event stays at 15 minutes, and only those involved continue."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    }
+  ]
+}
