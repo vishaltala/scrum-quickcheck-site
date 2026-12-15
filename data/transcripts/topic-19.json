@@ -3,16 +3,16 @@
   [
    [
     0.0,
-    17.13,
+    16.5,
     "The Sprint Backlog is composed of the Sprint Goal, which is the why, the set of Product Backlog items selected for the Sprint, which is the what, and an actionable plan for delivering the Increment, which is the how."
    ],
    [
-    17.13,
-    21.76,
+    16.5,
+    21.3,
     "Exam trap: the Sprint Backlog is only a list of tasks?"
    ],
    [
-    21.76,
+    21.3,
     22.68,
     "False."
    ]
@@ -20,16 +20,16 @@
   [
    [
     23.03,
-    30.82,
+    30.54,
     "Our Sprint Goal: drivers can reliably unlock their car via Bluetooth, even in cold weather."
    ],
    [
-    30.82,
-    38.77,
+    30.54,
+    38.16,
     "Selected items: the cold weather fix, retry logic for weak signal, and a low-battery warning."
    ],
    [
-    38.77,
+    38.16,
     50.89,
     "The plan: analyze logs, change retry timing, write low-temperature tests, test in the climate chamber, review the code, and update the help text."
    ]
@@ -37,26 +37,26 @@
   [
    [
     51.24,
-    55.54,
+    56.22,
     "The Sprint Backlog is a plan by and for the Developers."
    ],
    [
-    55.54,
-    58.93,
+    56.22,
+    58.5,
     "By the Developers, because they create it."
    ],
    [
-    58.93,
-    62.67,
+    58.5,
+    62.7,
     "For the Developers, because it helps them work."
    ],
    [
-    62.67,
-    65.0,
+    62.7,
+    64.74,
     "It is not a control report."
    ],
    [
-    65.0,
+    64.74,
     69.09,
     "So during the Sprint, only the Developers change it."
    ]
@@ -64,46 +64,46 @@
   [
    [
     69.44,
-    73.11,
+    73.14,
     "The Developers add a task they forgot: yes."
    ],
    [
-    73.11,
-    77.45,
+    73.14,
+    77.52,
     "They remove a task that turned out unnecessary: yes."
    ],
    [
-    77.45,
-    80.3,
+    77.52,
+    81.18,
     "The Scrum Master adds tasks: no."
    ],
    [
-    80.3,
-    84.27,
+    81.18,
+    85.56,
     "A manager assigns new tasks to a Developer: no."
    ],
    [
-    84.27,
-    86.37,
+    85.56,
+    87.42,
     "And the Product Owner?"
    ],
    [
-    86.37,
-    91.46,
+    87.42,
+    92.58,
     "On day four, Lena asks: can you also add the unlock animation?"
    ],
    [
-    91.46,
-    100.67,
+    92.58,
+    101.34,
     "The Developers explain it would put the cold weather fix at risk and suggest the Product Backlog for the next Sprint."
    ],
    [
-    100.67,
-    102.09,
+    101.34,
+    102.48,
     "Lena accepts."
    ],
    [
-    102.09,
+    102.48,
     108.76,
     "The Developers decide about their plan, and Lena decides about the Product Backlog."
    ]
@@ -111,11 +111,11 @@
   [
    [
     109.11,
-    119.25,
+    119.94,
     "The Sprint Backlog is a highly visible, real-time picture of the work the Developers plan to accomplish to achieve the Sprint Goal."
    ],
    [
-    119.25,
+    119.94,
     128.57,
     "It is updated throughout the Sprint as more is learned, and it has enough detail to inspect progress in the Daily Scrum."
    ]
@@ -123,31 +123,31 @@
   [
    [
     128.92,
-    131.25,
+    131.82,
     "Day one: fourteen tasks."
    ],
    [
-    131.25,
-    138.33,
+    131.82,
+    138.36,
     "Day three: the climate chamber is booked, so they add a quick cold spray check first."
    ],
    [
-    138.33,
-    142.21,
+    138.36,
+    143.1,
     "Day five: a second retry bug, so a new task."
    ],
    [
-    142.21,
-    147.5,
+    143.1,
+    148.08,
     "Day eight: together with Lena, they drop the help text update."
    ],
    [
-    147.5,
-    150.14,
+    148.08,
+    150.6,
     "The plan changed many times."
    ],
    [
-    150.14,
+    150.6,
     152.94,
     "The Sprint Goal never changed."
    ],
@@ -160,26 +160,26 @@
   [
    [
     155.47,
-    160.55,
+    160.2,
     "Exam traps: the Sprint Backlog is fixed after Sprint Planning?"
    ],
    [
-    160.55,
-    161.45,
+    160.2,
+    161.88,
     "False."
    ],
    [
-    161.45,
-    165.94,
+    161.88,
+    165.48,
     "All tasks must be known at the end of Sprint Planning?"
    ],
    [
-    165.94,
-    166.84,
+    165.48,
+    166.74,
     "False."
    ],
    [
-    166.84,
+    166.74,
     168.93,
     "Next: the Sprint Goal."
    ]
@@ -189,16 +189,16 @@
   [
    [
     0.0,
-    14.99,
+    12.84,
     "Das Sprint Backlog besteht aus dem Sprint Goal, dem Warum, den ausgewählten Product Backlog Items, dem Was, und dem Plan für deren Lieferung, dem Wie."
    ],
    [
-    14.99,
-    21.43,
+    12.84,
+    17.88,
     "Prüfungsfalle: Das Sprint Backlog ist nur eine Aufgabenliste?"
    ],
    [
-    21.43,
+    17.88,
     22.68,
     "Falsch."
    ]
@@ -206,16 +206,16 @@
   [
    [
     23.03,
-    30.53,
+    29.91,
     "Unser Sprint Goal: Fahrer können ihr Auto zuverlässig per Bluetooth entsperren, auch bei kaltem Wetter."
    ],
    [
-    30.53,
-    38.85,
+    29.91,
+    38.72,
     "Ausgewählte Items: der Fix für kaltes Wetter, Retry-Logik für schwaches Signal und eine Warnung bei niedrigem Akku."
    ],
    [
-    38.85,
+    38.72,
     50.89,
     "Der Plan: Logs analysieren, Retry-Timing ändern, Tests für niedrige Temperaturen schreiben, in der Klimakammer testen, den Code reviewen und den Hilfetext aktualisieren."
    ]
@@ -223,26 +223,26 @@
   [
    [
     51.24,
-    55.55,
+    56.55,
     "Das Sprint Backlog ist ein Plan von und für die Developers."
    ],
    [
-    55.55,
-    58.8,
+    56.55,
+    59.78,
     "Von den Developers, weil sie ihn erstellen."
    ],
    [
-    58.8,
-    62.85,
+    59.78,
+    63.3,
     "Für die Developers, weil er ihnen bei der Arbeit hilft."
    ],
    [
-    62.85,
-    65.11,
+    63.3,
+    65.61,
     "Es ist kein Kontrollbericht."
    ],
    [
-    65.11,
+    65.61,
     69.09,
     "Während des Sprints ändern es also nur die Developers."
    ]
@@ -250,46 +250,46 @@
   [
    [
     69.44,
-    73.38,
+    73.76,
     "Die Developers fügen eine vergessene Aufgabe hinzu: ja."
    ],
    [
-    73.38,
-    78.03,
+    73.76,
+    78.34,
     "Sie entfernen eine Aufgabe, die sich als unnötig herausstellt: ja."
    ],
    [
-    78.03,
-    81.19,
+    78.34,
+    81.87,
     "Der Scrum Master fügt Aufgaben hinzu: nein."
    ],
    [
-    81.19,
-    85.26,
+    81.87,
+    86.06,
     "Ein Manager weist einem Developer neue Aufgaben zu: nein."
    ],
    [
-    85.26,
-    87.06,
+    86.06,
+    88.02,
     "Und der Product Owner?"
    ],
    [
-    87.06,
-    92.17,
+    88.02,
+    93.28,
     "An Tag vier fragt Lena: Könnt ihr auch die Entsperr-Animation hinzufügen?"
    ],
    [
-    92.17,
-    101.14,
+    93.28,
+    101.63,
     "Die Developers erklären, das würde den Fix für kaltes Wetter gefährden, und schlagen das Product Backlog für den nächsten Sprint vor."
    ],
    [
-    101.14,
-    102.56,
+    101.63,
+    103.23,
     "Lena akzeptiert."
    ],
    [
-    102.56,
+    103.23,
     108.76,
     "Die Developers entscheiden über ihren Plan, und Lena entscheidet über das Product Backlog."
    ]
@@ -297,11 +297,11 @@
   [
    [
     109.11,
-    118.01,
+    118.64,
     "Das Sprint Backlog ist ein hoch sichtbares, Echtzeit-Bild der Arbeit, die die Developers planen, um das Sprint Goal zu erreichen."
    ],
    [
-    118.01,
+    118.64,
     128.57,
     "Es wird während des Sprints aktualisiert, wenn mehr gelernt wird, und es enthält genügend Details, um den Fortschritt im Daily Scrum überprüfen zu können."
    ]
@@ -309,36 +309,36 @@
   [
    [
     128.92,
-    131.15,
+    131.08,
     "Tag eins: vierzehn Aufgaben."
    ],
    [
-    131.15,
-    138.29,
+    131.08,
+    138.33,
     "Tag drei: Die Klimakammer ist ausgebucht, also fügen sie zuerst einen schnellen Kältespray-Check hinzu."
    ],
    [
-    138.29,
-    142.35,
+    138.33,
+    143.08,
     "Tag fünf: ein zweiter Retry-Bug, also eine neue Aufgabe."
    ],
    [
-    142.35,
-    148.04,
+    143.08,
+    148.54,
     "Tag acht: Gemeinsam mit Lena lassen sie die Aktualisierung des Hilfetexts fallen."
    ],
    [
-    148.04,
-    150.6,
+    148.54,
+    151.06,
     "Der Plan änderte sich viele Male."
    ],
    [
-    150.6,
-    153.15,
+    151.06,
+    153.44,
     "Das Sprint Goal änderte sich nie."
    ],
    [
-    153.15,
+    153.44,
     155.12,
     "Das ist korrektes Scrum."
    ]
@@ -346,26 +346,26 @@
   [
    [
     155.47,
-    160.61,
+    160.6,
     "Prüfungsfallen: Das Sprint Backlog ist nach dem Sprint Planning festgelegt?"
    ],
    [
-    160.61,
-    161.44,
+    160.6,
+    161.69,
     "Falsch."
    ],
    [
-    161.44,
-    165.82,
+    161.69,
+    165.6,
     "Alle Aufgaben müssen am Ende des Sprint Plannings bekannt sein?"
    ],
    [
-    165.82,
-    166.65,
+    165.6,
+    166.66,
     "Falsch."
    ],
    [
-    166.65,
+    166.66,
     168.94,
     "Als Nächstes: das Sprint Goal."
    ]

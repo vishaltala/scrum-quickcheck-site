@@ -3,11 +3,11 @@
   [
    [
     0.0,
-    2.14,
+    1.68,
     "The Sprint has started."
    ],
    [
-    2.14,
+    1.68,
     5.02,
     "What can change, and what cannot?"
    ]
@@ -15,51 +15,51 @@
   [
    [
     5.37,
-    8.19,
+    7.98,
     "The Scrum Guide gives four rules."
    ],
    [
-    8.19,
-    13.04,
+    7.98,
+    12.54,
     "One: no changes are made that would endanger the Sprint Goal."
    ],
    [
-    13.04,
-    17.17,
+    12.54,
+    16.86,
     "The Sprint Goal is: users can unlock via Bluetooth."
    ],
    [
-    17.17,
-    22.09,
+    16.86,
+    20.28,
     "A manager wants a payment feature in the middle of the Sprint."
    ],
    [
-    22.09,
-    23.39,
+    20.28,
+    22.14,
     "Not allowed."
    ],
    [
-    23.39,
-    26.07,
+    22.14,
+    24.72,
     "Two: quality does not decrease."
    ],
    [
-    26.07,
-    31.06,
+    24.72,
+    30.12,
     "Skipping the Android tests to make the deadline is not allowed."
    ],
    [
-    31.06,
-    34.96,
+    30.12,
+    33.6,
     "Three: the Product Backlog is refined as needed."
    ],
    [
-    34.96,
-    38.22,
+    33.6,
+    37.68,
     "Clarifying next Sprint's items is fine."
    ],
    [
-    38.22,
+    37.68,
     53.56,
     "Four: scope may be clarified and renegotiated with the Product Owner as more is learned. iPhone support needs more work, so together with Lena the team drops the unlock sound item and keeps the Sprint Goal."
    ]
@@ -67,16 +67,16 @@
   [
    [
     53.91,
-    59.01,
+    59.28,
     "Key idea: the Sprint Goal is fixed, the exact work is flexible."
    ],
    [
-    59.01,
-    65.01,
+    59.28,
+    64.38,
     "Like a trip to Munich: changing the route because of a traffic jam is fine."
    ],
    [
-    65.01,
+    64.38,
     68.93,
     "Going to Berlin instead means the goal is gone."
    ]
@@ -84,31 +84,31 @@
   [
    [
     69.28,
-    74.23,
+    73.74,
     "Exam traps: once the Sprint starts, the scope cannot change?"
    ],
    [
-    74.23,
-    75.13,
+    73.74,
+    75.6,
     "False."
    ],
    [
-    75.13,
-    78.06,
+    75.6,
+    77.64,
     "Quality may be lowered this time?"
    ],
    [
-    78.06,
-    78.96,
+    77.64,
+    79.32,
     "False."
    ],
    [
-    78.96,
-    81.81,
+    79.32,
+    81.96,
     "Scope is renegotiated with whom?"
    ],
    [
-    81.81,
+    81.96,
     83.61,
     "The Product Owner."
    ]
@@ -116,36 +116,36 @@
   [
    [
     83.96,
-    86.16,
+    86.64,
     "Why one month or less?"
    ],
    [
-    86.16,
-    97.04,
+    86.64,
+    97.38,
     "Sprints enable predictability by ensuring inspection and adaptation of progress toward a Product Goal at least every calendar month."
    ],
    [
-    97.04,
-    105.87,
+    97.38,
+    107.28,
     "When a Sprint is too long, the Sprint Goal may become invalid, complexity may rise, and risk may increase."
    ],
    [
-    105.87,
-    109.18,
+    107.28,
+    109.14,
     "A competitor launches a new feature."
    ],
    [
-    109.18,
-    113.59,
+    109.14,
+    112.98,
     "A team with three-month cycles finds out too late."
    ],
    [
-    113.59,
-    117.93,
+    112.98,
+    118.26,
     "A team with two-week Sprints adjusts within days."
    ],
    [
-    117.93,
+    118.26,
     122.81,
     "Shorter Sprints mean more learning cycles and less risk."
    ]
@@ -153,21 +153,21 @@
   [
    [
     123.16,
-    129.39,
+    128.94,
     "Burn-down charts, burn-up charts and cumulative flows can help forecast progress."
    ],
    [
-    129.39,
-    132.32,
+    128.94,
+    132.78,
     "But they do not replace empiricism."
    ],
    [
-    132.32,
-    139.19,
+    132.78,
+    139.08,
     "In complex work, only what has already happened may be used for forward-looking decisions."
    ],
    [
-    139.19,
+    139.08,
     142.84,
     "And these charts are optional, not mandatory."
    ]
@@ -175,41 +175,41 @@
   [
    [
     143.19,
-    145.56,
+    145.14,
     "Can a Sprint be cancelled?"
    ],
    [
-    145.56,
-    149.05,
+    145.14,
+    148.86,
     "Yes, if the Sprint Goal becomes obsolete."
    ],
    [
-    149.05,
-    153.8,
+    148.86,
+    153.36,
     "And only the Product Owner has the authority to cancel it."
    ],
    [
-    153.8,
-    158.47,
+    153.36,
+    158.04,
     "The Sprint Goal is to integrate the key with car model X."
    ],
    [
-    158.47,
-    162.04,
+    158.04,
+    161.76,
     "On day four, management stops car model X."
    ],
    [
-    162.04,
-    169.23,
+    161.76,
+    168.84,
     "The goal is obsolete, so Lena cancels the Sprint and the team starts a new Sprint Planning."
    ],
    [
-    169.23,
-    177.03,
+    168.84,
+    176.82,
     "Not a reason to cancel: the team is behind, someone is sick, or a stakeholder wants something else."
    ],
    [
-    177.03,
+    176.82,
     182.44,
     "Others can tell Lena the goal seems obsolete, but only she decides."
    ]
@@ -217,11 +217,11 @@
   [
    [
     182.79,
-    189.32,
+    189.3,
     "Goal fixed, scope flexible, one month or less, and only the Product Owner cancels."
    ],
    [
-    189.32,
+    189.3,
     191.4,
     "Next: Sprint Planning."
    ]
@@ -231,11 +231,11 @@
   [
    [
     0.0,
-    2.09,
+    1.89,
     "Der Sprint hat begonnen."
    ],
    [
-    2.09,
+    1.89,
     5.02,
     "Was kann sich ändern, und was nicht?"
    ]
@@ -243,56 +243,56 @@
   [
    [
     5.37,
-    7.78,
+    7.63,
     "Der Scrum Guide gibt vier Regeln."
    ],
    [
-    7.78,
-    13.01,
+    7.63,
+    12.83,
     "Erstens: Es werden keine Änderungen vorgenommen, die das Sprint Goal gefährden."
    ],
    [
-    13.01,
-    17.08,
+    12.83,
+    16.5,
     "Das Sprint Goal ist: Nutzer können per Bluetooth entsperren."
    ],
    [
-    17.08,
-    20.78,
+    16.5,
+    19.74,
     "Ein Manager will mitten im Sprint ein Payment-Feature."
    ],
    [
-    20.78,
-    22.01,
+    19.74,
+    21.32,
     "Nicht erlaubt."
    ],
    [
-    22.01,
-    24.72,
+    21.32,
+    24.24,
     "Zweitens: Die Qualität nimmt nicht ab."
    ],
    [
-    24.72,
-    30.14,
+    24.24,
+    29.22,
     "Die Android-Tests zu überspringen, um die Deadline zu schaffen, ist nicht erlaubt."
    ],
    [
-    30.14,
-    34.09,
+    29.22,
+    33.43,
     "Drittens: Das Product Backlog wird nach Bedarf verfeinert."
    ],
    [
-    34.09,
-    37.91,
+    33.43,
+    37.29,
     "Items für den nächsten Sprint zu klären, ist in Ordnung."
    ],
    [
-    37.91,
-    44.81,
+    37.29,
+    44.35,
     "Viertens: Der Umfang kann mit dem Product Owner geklärt und neu verhandelt werden, wenn mehr gelernt wird."
    ],
    [
-    44.81,
+    44.35,
     53.56,
     "Der iPhone-Support braucht mehr Arbeit, also lässt das Team zusammen mit Lena das Entsperr-Sound-Item fallen und behält das Sprint Goal."
    ]
@@ -300,16 +300,16 @@
   [
    [
     53.91,
-    58.85,
+    59.39,
     "Die Kernidee: Das Sprint Goal ist fest, die genaue Arbeit ist flexibel."
    ],
    [
-    58.85,
-    64.56,
+    59.39,
+    64.97,
     "Wie eine Reise nach München: Die Route wegen eines Staus zu ändern, ist in Ordnung."
    ],
    [
-    64.56,
+    64.97,
     68.93,
     "Stattdessen nach Berlin zu fahren, bedeutet, das Ziel ist weg."
    ]
@@ -317,31 +317,31 @@
   [
    [
     69.28,
-    74.47,
+    74.35,
     "Prüfungsfallen: Sobald der Sprint beginnt, kann sich der Umfang nicht ändern?"
    ],
    [
-    74.47,
-    75.29,
+    74.35,
+    75.46,
     "Falsch."
    ],
    [
-    75.29,
-    78.23,
+    75.46,
+    78.15,
     "Die Qualität darf diesmal gesenkt werden?"
    ],
    [
-    78.23,
-    79.04,
+    78.15,
+    79.26,
     "Falsch."
    ],
    [
-    79.04,
-    81.85,
+    79.26,
+    82.25,
     "Der Umfang wird mit wem neu verhandelt?"
    ],
    [
-    81.85,
+    82.25,
     83.61,
     "Mit dem Product Owner."
    ]
@@ -349,36 +349,36 @@
   [
    [
     83.96,
-    86.14,
+    86.1,
     "Warum ein Monat oder weniger?"
    ],
    [
-    86.14,
-    97.26,
+    86.1,
+    96.79,
     "Sprints ermöglichen Vorhersagbarkeit, indem sie die Überprüfung und Anpassung des Fortschritts in Richtung eines Product Goals mindestens jeden Kalendermonat sicherstellen."
    ],
    [
-    97.26,
-    106.7,
+    96.79,
+    106.81,
     "Wenn der Zeithorizont eines Sprints zu lang ist, kann das Sprint Goal ungültig werden, die Komplexität kann steigen und das Risiko kann zunehmen."
    ],
    [
-    106.7,
-    110.57,
+    106.81,
+    110.27,
     "Ein Wettbewerber bringt ein neues Feature auf den Markt."
    ],
    [
-    110.57,
-    114.13,
+    110.27,
+    114.05,
     "Ein Team mit Drei-Monats-Zyklen erfährt es zu spät."
    ],
    [
-    114.13,
-    118.69,
+    114.05,
+    118.34,
     "Ein Team mit Zwei-Wochen-Sprints passt sich innerhalb von Tagen an."
    ],
    [
-    118.69,
+    118.34,
     122.81,
     "Kürzere Sprints bedeuten mehr Lernzyklen und weniger Risiko."
    ]
@@ -386,21 +386,21 @@
   [
    [
     123.16,
-    129.56,
+    130.01,
     "Burn-down Charts, Burn-up Charts und Cumulative Flows können helfen, den Fortschritt vorherzusagen."
    ],
    [
-    129.56,
-    132.12,
+    130.01,
+    132.52,
     "Aber sie ersetzen die Empirie nicht."
    ],
    [
-    132.12,
-    139.31,
+    132.52,
+    139.41,
     "In komplexen Umgebungen kann nur das, was geschehen ist, für zukunftsgerichtete Entscheidungen verwendet werden."
    ],
    [
-    139.31,
+    139.41,
     142.84,
     "Und diese Charts sind optional, nicht verpflichtend."
    ]
@@ -408,41 +408,41 @@
   [
    [
     143.19,
-    145.88,
+    145.51,
     "Kann ein Sprint abgebrochen werden?"
    ],
    [
-    145.88,
-    148.77,
+    145.51,
+    148.61,
     "Ja, wenn das Sprint Goal obsolet wird."
    ],
    [
-    148.77,
-    153.56,
+    148.61,
+    153.08,
     "Und nur der Product Owner hat die Befugnis, den Sprint abzubrechen."
    ],
    [
-    153.56,
-    158.35,
+    153.08,
+    157.87,
     "Das Sprint Goal ist, den Schlüssel mit Automodell X zu integrieren."
    ],
    [
-    158.35,
-    161.83,
+    157.87,
+    161.61,
     "An Tag vier stoppt das Management Automodell X."
    ],
    [
-    161.83,
-    168.79,
+    161.61,
+    169.28,
     "Das Ziel ist obsolet, also bricht Lena den Sprint ab und das Team startet ein neues Sprint Planning."
    ],
    [
-    168.79,
-    176.67,
+    169.28,
+    176.94,
     "Kein Grund für einen Abbruch: Das Team ist im Rückstand, jemand ist krank oder ein Stakeholder will etwas anderes."
    ],
    [
-    176.67,
+    176.94,
     182.44,
     "Andere können Lena sagen, dass das Ziel obsolet scheint, aber nur sie entscheidet."
    ]
@@ -450,11 +450,11 @@
   [
    [
     182.79,
-    189.02,
+    189.26,
     "Ziel fest, Umfang flexibel, ein Monat oder weniger, und nur der Product Owner bricht ab."
    ],
    [
-    189.02,
+    189.26,
     191.4,
     "Als Nächstes: Sprint Planning."
    ]

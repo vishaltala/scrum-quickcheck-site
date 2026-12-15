@@ -3,11 +3,11 @@
   [
    [
     0.0,
-    2.63,
+    3.6,
     "Topic four: the Scrum events."
    ],
    [
-    2.63,
+    3.6,
     9.7,
     "This topic has the most number questions in the exam, so pay attention to the timeboxes."
    ]
@@ -15,21 +15,21 @@
   [
    [
     10.05,
-    13.87,
+    13.68,
     "The Sprint is a container for all other events."
    ],
    [
-    13.87,
-    20.14,
+    13.68,
+    20.1,
     "Each event in Scrum is a formal opportunity to inspect and adapt Scrum artifacts."
    ],
    [
-    20.14,
-    31.75,
+    20.1,
+    32.1,
     "Inside the Sprint: Sprint Planning starts it, the Daily Scrum happens every day, the Sprint Review is second to last, and the Sprint Retrospective ends it."
    ],
    [
-    31.75,
+    32.1,
     35.06,
     "Then the next Sprint starts immediately."
    ]
@@ -37,31 +37,31 @@
   [
    [
     35.41,
-    41.07,
+    41.04,
     "For a one-month Sprint: Sprint Planning takes a maximum of eight hours."
    ],
    [
-    41.07,
-    44.6,
+    41.04,
+    43.98,
     "The Sprint Review a maximum of four hours."
    ],
    [
-    44.6,
-    48.71,
+    43.98,
+    48.3,
     "The Sprint Retrospective a maximum of three hours."
    ],
    [
-    48.71,
-    54.81,
+    48.3,
+    54.96,
     "And the Daily Scrum always fifteen minutes, no matter how long the Sprint is."
    ],
    [
-    54.81,
-    58.55,
+    54.96,
+    59.4,
     "Memory trick: eight, four, three and fifteen."
    ],
    [
-    58.55,
+    59.4,
     62.81,
     "For shorter Sprints, the events are usually shorter."
    ]
@@ -69,21 +69,21 @@
   [
    [
     63.16,
-    65.32,
+    65.34,
     "A timebox is a maximum."
    ],
    [
-    65.32,
-    71.87,
+    65.34,
+    71.22,
     "An event can end earlier when its purpose is reached, but it must not take longer."
    ],
    [
-    71.87,
-    78.27,
+    71.22,
+    77.82,
     "Exam trap: Sprint Planning for a one-month Sprint must take exactly eight hours?"
    ],
    [
-    78.27,
+    77.82,
     79.17,
     "False."
    ]
@@ -91,16 +91,16 @@
   [
    [
     79.52,
-    84.56,
+    84.6,
     "Another trap: Product Backlog refinement is not an event."
    ],
    [
-    84.56,
-    87.12,
+    84.6,
+    86.82,
     "It is an ongoing activity."
    ],
    [
-    87.12,
+    86.82,
     90.0,
     "Scrum has exactly five events."
    ]
@@ -108,26 +108,26 @@
   [
    [
     90.35,
-    91.55,
+    91.92,
     "Why events?"
    ],
    [
-    91.55,
-    97.54,
+    91.92,
+    97.62,
     "They create regularity and minimize the need for meetings not defined in Scrum."
    ],
    [
-    97.54,
-    105.23,
+    97.62,
+    105.84,
     "Before Scrum, our team had a Monday status meeting, a Wednesday management sync, and many ad hoc calls."
    ],
    [
-    105.23,
-    112.71,
+    105.84,
+    113.22,
     "Now the Daily Scrum replaces the status meetings and the Sprint Review replaces the management sync."
    ],
    [
-    112.71,
+    113.22,
     116.8,
     "Optimally, events happen at the same time and place."
    ]
@@ -135,31 +135,31 @@
   [
    [
     117.15,
-    122.68,
+    122.88,
     "Sprints are the heartbeat of Scrum, where ideas are turned into value."
    ],
    [
-    122.68,
-    126.76,
+    122.88,
+    126.9,
     "They are fixed length events of one month or less."
    ],
    [
-    126.76,
-    130.92,
+    126.9,
+    130.86,
     "If you choose two weeks, every Sprint is two weeks."
    ],
    [
-    130.92,
-    135.65,
+    130.86,
+    135.36,
     "And a new Sprint starts immediately after the previous one."
    ],
    [
-    135.65,
-    141.33,
+    135.36,
+    140.82,
     "Exam trap: the Developers need two more days, so the Sprint is extended?"
    ],
    [
-    141.33,
+    140.82,
     142.21,
     "False."
    ]
@@ -167,16 +167,16 @@
   [
    [
     142.56,
-    148.3,
+    147.72,
     "All the work necessary to achieve the Product Goal happens within Sprints."
    ],
    [
-    148.3,
-    158.64,
+    147.72,
+    159.06,
     "So there is no Sprint zero for setup only, no hardening Sprint for fixing bugs, and no separate testing Sprint after a development Sprint."
    ],
    [
-    158.64,
+    159.06,
     165.17,
     "Testing that is needed to meet the Definition of Done happens inside the same Sprint."
    ]
@@ -184,11 +184,11 @@
   [
    [
     165.52,
-    170.76,
+    170.82,
     "Five events, eight four three fifteen, and fixed-length Sprints."
    ],
    [
-    170.76,
+    170.82,
     174.05,
     "Next: what is allowed during a Sprint."
    ]
@@ -198,11 +198,11 @@
   [
    [
     0.0,
-    2.65,
+    2.96,
     "Thema vier: die Scrum Events."
    ],
    [
-    2.65,
+    2.96,
     9.7,
     "Dieses Thema hat die meisten Zahlenfragen in der Prüfung, also achte auf die Timeboxen."
    ]
@@ -210,21 +210,21 @@
   [
    [
     10.05,
-    13.83,
+    13.82,
     "Der Sprint ist ein Container für alle anderen Events."
    ],
    [
-    13.83,
-    20.35,
+    13.82,
+    22.15,
     "Jedes Event in Scrum ist eine formale Gelegenheit, Scrum-Artefakte zu überprüfen und anzupassen."
    ],
    [
-    20.35,
-    32.18,
+    22.15,
+    32.84,
     "Innerhalb des Sprints: Das Sprint Planning startet ihn, das Daily Scrum findet jeden Tag statt, das Sprint Review ist das vorletzte Event und die Sprint Retrospective beendet ihn."
    ],
    [
-    32.18,
+    32.84,
     35.06,
     "Dann beginnt der nächste Sprint sofort."
    ]
@@ -232,31 +232,31 @@
   [
    [
     35.41,
-    41.88,
+    41.68,
     "Für einen Sprint von einem Monat: Das Sprint Planning dauert maximal acht Stunden."
    ],
    [
-    41.88,
-    45.18,
+    41.68,
+    45.04,
     "Das Sprint Review maximal vier Stunden."
    ],
    [
-    45.18,
-    49.0,
+    45.04,
+    48.78,
     "Die Sprint Retrospective maximal drei Stunden."
    ],
    [
-    49.0,
-    54.81,
+    48.78,
+    54.64,
     "Und das Daily Scrum immer fünfzehn Minuten, egal wie lang der Sprint ist."
    ],
    [
-    54.81,
-    58.19,
+    54.64,
+    59.1,
     "Merksatz: acht, vier, drei und fünfzehn."
    ],
    [
-    58.19,
+    59.1,
     62.81,
     "Bei kürzeren Sprints sind die Events in der Regel kürzer."
    ]
@@ -264,21 +264,21 @@
   [
    [
     63.16,
-    65.4,
+    65.57,
     "Eine Timebox ist ein Maximum."
    ],
    [
-    65.4,
-    71.64,
+    65.57,
+    71.73,
     "Ein Event kann früher enden, wenn sein Zweck erreicht ist, aber es darf nicht länger dauern."
    ],
    [
-    71.64,
-    78.34,
+    71.73,
+    78.59,
     "Prüfungsfalle: Das Sprint Planning für einen Sprint von einem Monat muss genau acht Stunden dauern?"
    ],
    [
-    78.34,
+    78.59,
     79.17,
     "Falsch."
    ]
@@ -286,16 +286,16 @@
   [
    [
     79.52,
-    84.53,
+    85.07,
     "Noch eine Falle: Product Backlog Refinement ist kein Event."
    ],
    [
-    84.53,
-    87.38,
+    85.07,
+    87.68,
     "Es ist eine laufende Aktivität."
    ],
    [
-    87.38,
+    87.68,
     90.0,
     "Scrum hat genau fünf Events."
    ]
@@ -303,26 +303,26 @@
   [
    [
     90.35,
-    91.52,
+    91.7,
     "Warum Events?"
    ],
    [
-    91.52,
-    98.59,
+    91.7,
+    98.48,
     "Sie schaffen Regelmäßigkeit und minimieren die Notwendigkeit von Meetings, die in Scrum nicht definiert sind."
    ],
    [
-    98.59,
-    105.91,
+    98.48,
+    105.96,
     "Vor Scrum hatte unser Team ein Status-Meeting am Montag, ein Management-Sync am Mittwoch und viele Ad-hoc-Anrufe."
    ],
    [
-    105.91,
-    111.94,
+    105.96,
+    112.24,
     "Jetzt ersetzt das Daily Scrum die Status-Meetings und das Sprint Review das Management-Sync."
    ],
    [
-    111.94,
+    112.24,
     116.8,
     "Optimalerweise finden Events zur gleichen Zeit und am gleichen Ort statt."
    ]
@@ -330,31 +330,31 @@
   [
    [
     117.15,
-    122.29,
+    122.88,
     "Sprints sind der Herzschlag von Scrum, in dem Ideen in Wert verwandelt werden."
    ],
    [
-    122.29,
-    126.4,
+    122.88,
+    126.93,
     "Es sind Events mit fester Länge von einem Monat oder weniger."
    ],
    [
-    126.4,
-    130.57,
+    126.93,
+    130.65,
     "Wenn du zwei Wochen wählst, ist jeder Sprint zwei Wochen lang."
    ],
    [
-    130.57,
-    135.71,
+    130.65,
+    135.83,
     "Und ein neuer Sprint beginnt sofort nach dem Abschluss des vorherigen Sprints."
    ],
    [
-    135.71,
-    141.41,
+    135.83,
+    141.57,
     "Prüfungsfalle: Die Developers brauchen zwei Tage mehr, also wird der Sprint verlängert?"
    ],
    [
-    141.41,
+    141.57,
     142.21,
     "Falsch."
    ]
@@ -367,11 +367,11 @@
    ],
    [
     149.04,
-    159.46,
+    159.33,
     "Es gibt also keinen Sprint null nur für die Einrichtung, keinen Hardening Sprint zum Beheben von Bugs und keinen separaten Testing Sprint nach einem Entwicklungs-Sprint."
    ],
    [
-    159.46,
+    159.33,
     165.17,
     "Tests, die zur Erfüllung der Definition of Done nötig sind, finden im selben Sprint statt."
    ]
@@ -379,11 +379,11 @@
   [
    [
     165.52,
-    170.24,
+    170.46,
     "Fünf Events, acht vier drei fünfzehn und Sprints mit fester Länge."
    ],
    [
-    170.24,
+    170.46,
     174.05,
     "Als Nächstes: Was ist während eines Sprints erlaubt?"
    ]

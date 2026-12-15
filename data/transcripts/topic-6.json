@@ -3,16 +3,16 @@
   [
    [
     0.0,
-    5.65,
+    6.42,
     "Topic three is the biggest topic in the PSM one exam: the Scrum Team."
    ],
    [
-    5.65,
-    11.38,
+    6.42,
+    12.3,
     "Who is in the team, who decides what, and who is accountable for what."
    ],
    [
-    11.38,
+    12.3,
     14.62,
     "Let's start with the team as a whole."
    ]
@@ -20,26 +20,26 @@
   [
    [
     14.97,
-    21.02,
+    20.4,
     "The fundamental unit of Scrum is a small team of people, a Scrum Team."
    ],
    [
-    21.02,
-    27.8,
+    20.4,
+    27.36,
     "The Scrum Team consists of one Scrum Master, one Product Owner, and Developers."
    ],
    [
-    27.8,
-    32.34,
+    27.36,
+    32.82,
     "Exam words: one Scrum Master and one Product Owner."
    ],
    [
-    32.34,
-    37.36,
+    32.82,
+    37.08,
     "Never two Product Owners for one team, never a committee."
    ],
    [
-    37.36,
+    37.08,
     39.83,
     "And Developers is plural."
    ]
@@ -47,11 +47,11 @@
   [
    [
     40.18,
-    46.2,
+    47.22,
     "The 2020 Scrum Guide calls these three accountabilities, not roles."
    ],
    [
-    46.2,
+    47.22,
     52.05,
     "Accountable means you are the one who must answer for the result."
    ]
@@ -59,31 +59,31 @@
   [
    [
     52.4,
-    57.38,
+    57.12,
     "Within a Scrum Team, there are no sub-teams or hierarchies."
    ],
    [
-    57.38,
-    64.87,
+    57.12,
+    64.62,
     "It is a cohesive unit of professionals focused on one objective at a time, the Product Goal."
    ],
    [
-    64.87,
-    77.03,
+    64.62,
+    76.38,
     "Bad: a company sets up its Scrum Team with a team lead who assigns tasks, a frontend group, and a test group that only starts testing after the handover."
    ],
    [
-    77.03,
-    81.7,
+    76.38,
+    81.12,
     "That breaks the Guide twice: a hierarchy and sub-teams."
    ],
    [
-    81.7,
-    88.43,
+    81.12,
+    88.86,
     "Good: app developers, a backend developer, a tester and a UX designer in one team."
    ],
    [
-    88.43,
+    88.86,
     94.17,
     "They plan together, test together, and decide together who does what."
    ]
@@ -91,26 +91,26 @@
   [
    [
     94.52,
-    103.38,
+    103.44,
     "Scrum Teams are cross-functional, meaning the members have all the skills necessary to create value each Sprint."
    ],
    [
-    103.38,
-    109.32,
+    103.44,
+    109.98,
     "Careful: the team as a whole has all the skills, not every single person."
    ],
    [
-    109.32,
-    115.03,
+    109.98,
+    116.16,
     "Our car key team needs app development, backend, security and testing."
    ],
    [
-    115.03,
-    122.92,
+    116.16,
+    123.84,
     "With all these skills inside the team, they can build and test a feature to done within the Sprint."
    ],
    [
-    122.92,
+    123.84,
     131.04,
     "If the feature must wait three weeks for a separate test department, the team is not cross-functional."
    ]
@@ -118,16 +118,16 @@
   [
    [
     131.39,
-    139.49,
+    139.26,
     "Scrum Teams are also self-managing, meaning they internally decide who does what, when, and how."
    ],
    [
-    139.49,
-    143.15,
+    139.26,
+    143.58,
     "Not the Scrum Master, and not a manager."
    ],
    [
-    143.15,
+    143.58,
     149.58,
     "Remember Topic one: adaptation is harder when people are not self-managing."
    ]
@@ -135,31 +135,31 @@
   [
    [
     149.93,
-    151.7,
+    151.38,
     "Quick exam check."
    ],
    [
-    151.7,
-    156.48,
+    151.38,
+    155.94,
     "The Scrum Team has a team lead who assigns tasks: false."
    ],
    [
-    156.48,
-    160.26,
+    155.94,
+    160.38,
     "Testers form a separate QA sub-team: false."
    ],
    [
-    160.26,
-    165.42,
+    160.38,
+    166.44,
     "Cross-functional means every Developer has all skills: false."
    ],
    [
-    165.42,
-    168.73,
+    166.44,
+    169.2,
     "The team has all the skills together."
    ],
    [
-    168.73,
+    169.2,
     175.98,
     "Next video: how big a Scrum Team should be, and what the Developers are accountable for."
    ]
@@ -169,16 +169,16 @@
   [
    [
     0.0,
-    5.62,
+    6.39,
     "Thema drei ist das größte Thema in der PSM-I-Prüfung: das Scrum Team."
    ],
    [
-    5.62,
-    11.4,
+    6.39,
+    12.28,
     "Wer ist im Team, wer entscheidet was, und wer ist wofür verantwortlich?"
    ],
    [
-    11.4,
+    12.28,
     14.62,
     "Beginnen wir mit dem Team als Ganzem."
    ]
@@ -186,26 +186,26 @@
   [
    [
     14.97,
-    21.64,
+    21.83,
     "Die grundlegende Einheit von Scrum ist ein kleines Team von Menschen, ein Scrum Team."
    ],
    [
-    21.64,
-    28.09,
+    21.83,
+    28.15,
     "Das Scrum Team besteht aus einem Scrum Master, einem Product Owner und Developers."
    ],
    [
-    28.09,
-    32.57,
+    28.15,
+    32.75,
     "Prüfungswörter: ein Scrum Master und ein Product Owner."
    ],
    [
-    32.57,
-    37.48,
+    32.75,
+    37.32,
     "Niemals zwei Product Owner für ein Team, niemals ein Komitee."
    ],
    [
-    37.48,
+    37.32,
     39.83,
     "Und Developers ist Plural."
    ]
@@ -213,11 +213,11 @@
   [
    [
     40.18,
-    45.39,
+    46.03,
     "Der Scrum Guide 2020 nennt diese drei Verantwortlichkeiten, nicht Rollen."
    ],
    [
-    45.39,
+    46.03,
     52.05,
     "Verantwortlich bedeutet: Du bist die Person, die für das Ergebnis Rede und Antwort stehen muss."
    ]
@@ -225,31 +225,31 @@
   [
    [
     52.4,
-    57.28,
+    57.4,
     "Innerhalb eines Scrum Teams gibt es keine Teilteams oder Hierarchien."
    ],
    [
-    57.28,
-    65.13,
+    57.4,
+    64.79,
     "Es handelt sich um eine geschlossene Einheit von Fachleuten, die sich auf ein Ziel konzentrieren, das Product Goal."
    ],
    [
-    65.13,
-    77.86,
+    64.79,
+    76.91,
     "Schlecht: Ein Unternehmen stellt sein Scrum Team mit einem Team Lead auf, der Aufgaben zuweist, einer Frontend-Gruppe und einer Testgruppe, die erst nach der Übergabe mit dem Testen beginnt."
    ],
    [
-    77.86,
-    82.15,
+    76.91,
+    81.47,
     "Das bricht den Guide zweimal: eine Hierarchie und Teilteams."
    ],
    [
-    82.15,
-    88.78,
+    81.47,
+    89.28,
     "Gut: App-Entwickler, ein Backend-Entwickler, eine Testerin und eine UX-Designerin in einem Team."
    ],
    [
-    88.78,
+    89.28,
     94.17,
     "Sie planen zusammen, testen zusammen und entscheiden zusammen, wer was macht."
    ]
@@ -257,26 +257,26 @@
   [
    [
     94.52,
-    104.86,
+    104.41,
     "Scrum Teams sind interdisziplinär, das heißt, die Mitglieder verfügen über alle Fähigkeiten, die erforderlich sind, um in jedem Sprint Wert zu schaffen."
    ],
    [
-    104.86,
-    110.42,
+    104.41,
+    110.15,
     "Vorsicht: Das Team als Ganzes hat alle Fähigkeiten, nicht jede einzelne Person."
    ],
    [
-    110.42,
-    116.25,
+    110.15,
+    116.56,
     "Unser Digital-Car-Key-Team braucht App-Entwicklung, Backend, Sicherheit und Testen."
    ],
    [
-    116.25,
-    123.45,
+    116.56,
+    123.75,
     "Mit all diesen Fähigkeiten im Team können sie ein Feature innerhalb des Sprints fertig bauen und testen."
    ],
    [
-    123.45,
+    123.75,
     131.04,
     "Wenn das Feature drei Wochen auf eine separate Testabteilung warten muss, ist das Team nicht interdisziplinär."
    ]
@@ -284,16 +284,16 @@
   [
    [
     131.39,
-    138.97,
+    139.38,
     "Scrum Teams managen sich außerdem selbst, das heißt, sie entscheiden intern, wer was wann und wie macht."
    ],
    [
-    138.97,
-    142.48,
+    139.38,
+    142.94,
     "Nicht der Scrum Master und nicht ein Manager."
    ],
    [
-    142.48,
+    142.94,
     149.58,
     "Erinnere dich an Thema eins: Anpassung wird schwieriger, wenn Menschen sich nicht selbst managen."
    ]
@@ -301,31 +301,31 @@
   [
    [
     149.93,
-    151.79,
+    151.42,
     "Kurzer Prüfungscheck."
    ],
    [
-    151.79,
-    156.68,
+    151.42,
+    156.64,
     "Das Scrum Team hat einen Team Lead, der Aufgaben zuweist: falsch."
    ],
    [
-    156.68,
-    160.4,
+    156.64,
+    160.88,
     "Tester bilden ein separates QA-Teilteam: falsch."
    ],
    [
-    160.4,
-    165.78,
+    160.88,
+    166.49,
     "Interdisziplinär bedeutet, jeder Developer hat alle Fähigkeiten: falsch."
    ],
    [
-    165.78,
-    168.88,
+    166.49,
+    169.44,
     "Das Team hat alle Fähigkeiten zusammen."
    ],
    [
-    168.88,
+    169.44,
     175.98,
     "Nächstes Video: wie groß ein Scrum Team sein sollte und wofür die Developers verantwortlich sind."
    ]

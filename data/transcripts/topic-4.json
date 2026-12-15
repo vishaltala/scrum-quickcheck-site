@@ -3,21 +3,21 @@
   [
    [
     0.0,
-    4.03,
+    3.9,
     "The Scrum Guide needs only two paragraphs for the Scrum values."
    ],
    [
-    4.03,
-    8.76,
+    3.9,
+    8.46,
     "But the exam tests them with real situations: a team member does something."
    ],
    [
-    8.76,
-    10.46,
+    8.46,
+    10.44,
     "Which value is missing?"
    ],
    [
-    10.46,
+    10.44,
     13.67,
     "Let's learn to recognize each value in real life."
    ]
@@ -25,31 +25,31 @@
   [
    [
     14.02,
-    24.87,
+    25.38,
     "Successful use of Scrum depends on people becoming more proficient in living five values: Commitment, Focus, Openness, Respect, and Courage."
    ],
    [
-    24.87,
-    28.51,
+    25.38,
+    28.86,
     "A memory trick: Can Fred Order Real Coffee?"
    ],
    [
-    28.51,
-    32.37,
+    28.86,
+    33.24,
     "Commitment, Focus, Openness, Respect, Courage."
    ],
    [
-    32.37,
-    37.05,
+    33.24,
+    38.52,
     "And notice the words: becoming more proficient in living."
    ],
    [
-    37.05,
-    40.69,
+    38.52,
+    41.1,
     "Values are not a checklist you finish once."
    ],
    [
-    40.69,
+    41.1,
     42.99,
     "You get better every day."
    ]
@@ -57,41 +57,41 @@
   [
    [
     43.34,
-    45.08,
+    45.12,
     "Value one: commitment."
    ],
    [
-    45.08,
-    50.1,
+    45.12,
+    48.78,
     "The Scrum Team commits to achieving its goals and to supporting each other."
    ],
    [
-    50.1,
-    54.5,
+    48.78,
+    53.52,
     "Two parts: commitment to the goals, and commitment to each other."
    ],
    [
-    54.5,
-    59.14,
+    53.52,
+    57.72,
     "The Bluetooth part is finished early, but the app screens are behind."
    ],
    [
-    59.14,
-    65.83,
+    57.72,
+    64.38,
     "Good: Jonas says, my part is done, let me help with the UI tests so we reach the Sprint Goal together."
    ],
    [
-    65.83,
-    69.24,
+    64.38,
+    69.0,
     "Bad: my tasks are done, the UI is not my problem."
    ],
    [
-    69.24,
-    74.88,
+    69.0,
+    75.12,
     "Careful: commitment does not mean finishing every Sprint Backlog item no matter what."
    ],
    [
-    74.88,
+    75.12,
     77.48,
     "The team commits to the Sprint Goal."
    ]
@@ -99,31 +99,31 @@
   [
    [
     77.83,
-    79.23,
+    79.56,
     "Value two: focus."
    ],
    [
-    79.23,
-    85.93,
+    79.56,
+    86.1,
     "Their primary focus is on the work of the Sprint, to make the best possible progress toward these goals."
    ],
    [
-    85.93,
-    94.88,
+    86.1,
+    94.32,
     "Bad: a department manager pulls Jonas out of the Sprint for three days to help another project, and he sits in four unrelated meetings a day."
    ],
    [
-    94.88,
-    96.16,
+    94.32,
+    96.18,
     "Progress stops."
    ],
    [
-    96.16,
-    103.22,
+    96.18,
+    103.74,
     "Good: new urgent requests go to Lena, the Product Owner, who decides whether they go into the Product Backlog."
    ],
    [
-    103.22,
+    103.74,
     106.45,
     "The Developers keep working on the Sprint Goal."
    ]
@@ -131,36 +131,36 @@
   [
    [
     106.8,
-    108.46,
+    108.84,
     "Value three: openness."
    ],
    [
-    108.46,
-    113.51,
+    108.84,
+    113.16,
     "The Scrum Team and its stakeholders are open about the work and the challenges."
    ],
    [
-    113.51,
-    114.93,
+    113.16,
+    114.6,
     "It goes both ways."
    ],
    [
-    114.93,
-    120.98,
+    114.6,
+    121.2,
     "At the Daily Scrum, Aylin says: unlock fails on thirty percent of Android phones, we are behind."
    ],
    [
-    120.98,
-    127.57,
+    121.2,
+    127.56,
     "And at the Sprint Review, the stakeholder says: our budget for next quarter will be cut by forty percent."
    ],
    [
-    127.57,
-    131.9,
+    127.56,
+    131.82,
     "Bad: showing only the working parts at the review so it looks good."
    ],
    [
-    131.9,
+    131.82,
     134.45,
     "Openness makes transparency possible."
    ]
@@ -168,31 +168,31 @@
   [
    [
     134.8,
-    136.45,
+    136.86,
     "Value four: respect."
    ],
    [
-    136.45,
-    145.23,
+    136.86,
+    144.48,
     "Scrum Team members respect each other to be capable, independent people, and are respected as such by the people with whom they work."
    ],
    [
-    145.23,
-    149.21,
+    144.48,
+    148.92,
     "Again, two directions: inside the team, and from outside."
    ],
    [
-    149.21,
-    155.6,
+    148.92,
+    155.64,
     "Good: a new junior tester suggests a test approach, and the senior developers listen seriously."
    ],
    [
-    155.6,
-    160.97,
+    155.64,
+    161.4,
     "Bad: a manager checks every task every hour and dictates how to write the code."
    ],
    [
-    160.97,
+    161.4,
     164.82,
     "That is micromanagement, and it blocks self-management."
    ]
@@ -200,31 +200,31 @@
   [
    [
     165.17,
-    166.74,
+    167.34,
     "Value five: courage."
    ],
    [
-    166.74,
-    172.48,
+    167.34,
+    172.62,
     "The Scrum Team members have the courage to do the right thing, to work on tough problems."
    ],
    [
-    172.48,
-    179.8,
+    172.62,
+    179.76,
     "Courage means saying not done when the feature does not meet the Definition of Done, even the day before a release."
    ],
    [
-    179.8,
-    184.27,
+    179.76,
+    183.84,
     "It means saying no to five new features in the middle of the Sprint."
    ],
    [
-    184.27,
-    187.71,
+    183.84,
+    187.2,
     "It means fixing the messy old code everyone avoids."
    ],
    [
-    187.71,
+    187.2,
     191.4,
     "And it means admitting: I made a wrong design decision."
    ]
@@ -232,16 +232,16 @@
   [
    [
     191.75,
-    196.02,
+    196.2,
     "Five values: commitment, focus, openness, respect, courage."
    ],
    [
-    196.02,
-    198.18,
+    196.2,
+    198.48,
     "Can Fred Order Real Coffee?"
    ],
    [
-    198.18,
+    198.48,
     202.58,
     "In the next video: why the values matter, and the exam traps."
    ]
@@ -251,21 +251,21 @@
   [
    [
     0.0,
-    3.91,
+    4.03,
     "Der Scrum Guide braucht nur zwei Absätze für die Scrum-Werte."
    ],
    [
-    3.91,
-    8.88,
+    4.03,
+    9.13,
     "Aber die Prüfung testet sie mit echten Situationen: Ein Teammitglied tut etwas."
    ],
    [
-    8.88,
-    10.34,
+    9.13,
+    10.63,
     "Welcher Wert fehlt?"
    ],
    [
-    10.34,
+    10.63,
     13.67,
     "Lernen wir, jeden Wert im echten Leben zu erkennen."
    ]
@@ -273,36 +273,36 @@
   [
    [
     14.02,
-    23.62,
+    24.26,
     "Die erfolgreiche Anwendung von Scrum hängt davon ab, dass die Menschen immer besser in der Lage sind, fünf Werte zu leben: Commitment, Fokus, Offenheit, Respekt und Mut."
    ],
    [
-    23.62,
-    26.2,
+    24.26,
+    27.4,
     "Ein Merksatz: Can Fred Order Real Coffee?"
    ],
    [
-    26.2,
-    31.58,
+    27.4,
+    31.59,
     "Das sind die Anfangsbuchstaben der englischen Begriffe, die in der Prüfung verwendet werden."
    ],
    [
-    31.58,
-    34.27,
+    31.59,
+    34.65,
     "Commitment, Fokus, Offenheit, Respekt, Mut."
    ],
    [
-    34.27,
-    38.11,
+    34.65,
+    38.55,
     "Und achte auf die Worte: immer besser in der Lage, sie zu leben."
    ],
    [
-    38.11,
-    41.24,
+    38.55,
+    41.47,
     "Werte sind keine Checkliste, die man einmal abhakt."
    ],
    [
-    41.24,
+    41.47,
     42.99,
     "Man wird jeden Tag besser."
    ]
@@ -310,41 +310,41 @@
   [
    [
     43.34,
-    44.89,
+    44.87,
     "Wert eins: Commitment."
    ],
    [
-    44.89,
-    50.34,
+    44.87,
+    49.92,
     "Das Scrum Team committet sich, seine Ziele zu erreichen und sich gegenseitig zu unterstützen."
    ],
    [
-    50.34,
-    54.14,
+    49.92,
+    54.34,
     "Zwei Teile: Commitment zu den Zielen und Commitment zueinander."
    ],
    [
-    54.14,
-    58.82,
+    54.34,
+    58.69,
     "Der Bluetooth-Teil ist früh fertig, aber die App-Bildschirme sind im Rückstand."
    ],
    [
-    58.82,
-    65.37,
+    58.69,
+    65.41,
     "Gut: Jonas sagt, mein Teil ist fertig, ich helfe bei den UI-Tests, damit wir gemeinsam das Sprint Goal erreichen."
    ],
    [
-    65.37,
-    69.44,
+    65.41,
+    69.47,
     "Schlecht: Meine Aufgaben sind fertig, die UI ist nicht mein Problem."
    ],
    [
-    69.44,
-    74.95,
+    69.47,
+    75.2,
     "Vorsicht: Commitment bedeutet nicht, jedes Sprint Backlog Item um jeden Preis fertigzustellen."
    ],
    [
-    74.95,
+    75.2,
     77.48,
     "Das Team committet sich zum Sprint Goal."
    ]
@@ -352,31 +352,31 @@
   [
    [
     77.83,
-    79.04,
+    79.39,
     "Wert zwei: Fokus."
    ],
    [
-    79.04,
-    85.91,
+    79.39,
+    85.92,
     "Sein primärer Fokus liegt auf der Arbeit des Sprints, um den bestmöglichen Fortschritt in Richtung dieser Ziele zu bewirken."
    ],
    [
-    85.91,
-    95.89,
+    85.92,
+    95.81,
     "Schlecht: Eine Abteilungsleiterin zieht Jonas für drei Tage aus dem Sprint, um einem anderen Projekt zu helfen, und er sitzt jeden Tag in vier Meetings, die nichts damit zu tun haben."
    ],
    [
-    95.89,
-    97.42,
+    95.81,
+    97.23,
     "Der Fortschritt stoppt."
    ],
    [
-    97.42,
-    103.71,
+    97.23,
+    103.78,
     "Gut: Neue dringende Anfragen gehen an Lena, Product Owner, die entscheidet, ob sie in das Product Backlog kommen."
    ],
    [
-    103.71,
+    103.78,
     106.45,
     "Die Developers arbeiten weiter am Sprint Goal."
    ]
@@ -384,36 +384,36 @@
   [
    [
     106.8,
-    108.18,
+    108.7,
     "Wert drei: Offenheit."
    ],
    [
-    108.18,
-    113.51,
+    108.7,
+    114.95,
     "Das Scrum Team und seine Stakeholder sind offen in Bezug auf die Arbeit und die Herausforderungen."
    ],
    [
-    113.51,
-    115.25,
+    114.95,
+    116.97,
     "Es geht in beide Richtungen."
    ],
    [
-    115.25,
-    121.45,
+    116.97,
+    121.4,
     "Beim Daily Scrum sagt Aylin: Entsperren schlägt bei dreißig Prozent der Android-Handys fehl, wir sind im Rückstand."
    ],
    [
-    121.45,
-    127.59,
+    121.4,
+    127.87,
     "Und beim Sprint Review sagt der Stakeholder: Unser Budget für das nächste Quartal wird um vierzig Prozent gekürzt."
    ],
    [
-    127.59,
-    132.3,
+    127.87,
+    132.33,
     "Schlecht: Beim Review nur die funktionierenden Teile zu zeigen, damit es gut aussieht."
    ],
    [
-    132.3,
+    132.33,
     134.45,
     "Offenheit macht Transparenz möglich."
    ]
@@ -421,31 +421,31 @@
   [
    [
     134.8,
-    136.12,
+    136.64,
     "Wert vier: Respekt."
    ],
    [
-    136.12,
-    146.03,
+    136.64,
+    145.56,
     "Die Mitglieder des Scrum Teams respektieren sich gegenseitig als fähige, unabhängige Personen und werden als solche auch von den Menschen, mit denen sie zusammenarbeiten, respektiert."
    ],
    [
-    146.03,
-    149.39,
+    145.56,
+    149.41,
     "Wieder zwei Richtungen: innerhalb des Teams und von außen."
    ],
    [
-    149.39,
-    155.38,
+    149.41,
+    155.91,
     "Gut: Ein neuer Junior-Tester schlägt einen Testansatz vor, und die erfahrenen Developers hören ernsthaft zu."
    ],
    [
-    155.38,
-    161.31,
+    155.91,
+    161.74,
     "Schlecht: Eine Managerin kontrolliert jede Aufgabe jede Stunde und diktiert, wie der Code zu schreiben ist."
    ],
    [
-    161.31,
+    161.74,
     164.82,
     "Das ist Micromanagement, und es blockiert Selbstorganisation."
    ]
@@ -453,31 +453,31 @@
   [
    [
     165.17,
-    166.27,
+    167.01,
     "Wert fünf: Mut."
    ],
    [
-    166.27,
-    172.04,
+    167.01,
+    172.43,
     "Die Mitglieder des Scrum Teams haben den Mut, das Richtige zu tun: an schwierigen Problemen zu arbeiten."
    ],
    [
-    172.04,
-    178.81,
+    172.43,
+    179.4,
     "Mut bedeutet, nicht fertig zu sagen, wenn das Feature die Definition of Done nicht erfüllt, sogar am Tag vor einem Release."
    ],
    [
-    178.81,
-    182.64,
+    179.4,
+    183.35,
     "Es bedeutet, Nein zu fünf neuen Features mitten im Sprint zu sagen."
    ],
    [
-    182.64,
-    186.99,
+    183.35,
+    187.48,
     "Es bedeutet, den unordentlichen alten Code zu reparieren, den alle vermeiden."
    ],
    [
-    186.99,
+    187.48,
     191.4,
     "Und es bedeutet zuzugeben: Ich habe eine falsche Designentscheidung getroffen."
    ]
@@ -485,16 +485,16 @@
   [
    [
     191.75,
-    195.61,
+    196.57,
     "Fünf Werte: Commitment, Fokus, Offenheit, Respekt, Mut."
    ],
    [
-    195.61,
-    197.71,
+    196.57,
+    198.64,
     "Can Fred Order Real Coffee?"
    ],
    [
-    197.71,
+    198.64,
     202.58,
     "Im nächsten Video: warum die Werte wichtig sind und die Prüfungsfallen."
    ]

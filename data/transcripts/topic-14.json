@@ -3,11 +3,11 @@
   [
    [
     0.0,
-    13.25,
+    13.26,
     "The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work."
    ],
    [
-    13.25,
+    13.26,
     17.66,
     "Every day, the three pillars in fifteen minutes."
    ]
@@ -15,21 +15,21 @@
   [
    [
     18.01,
-    23.26,
+    23.16,
     "The Daily Scrum is a fifteen-minute event for the Developers."
    ],
    [
-    23.26,
-    29.84,
+    23.16,
+    28.8,
     "To reduce complexity, it is held at the same time and place every working day."
    ],
    [
-    29.84,
-    34.38,
+    28.8,
+    34.02,
     "Fifteen minutes always, no matter the Sprint length."
    ],
    [
-    34.38,
+    34.02,
     44.4,
     "The Product Owner and Scrum Master join only if they are actively working on Sprint Backlog items, and then as Developers."
    ]
@@ -37,31 +37,31 @@
   [
    [
     44.75,
-    50.2,
+    49.98,
     "Exam traps: the Daily Scrum is a status report to the Scrum Master?"
    ],
    [
-    50.2,
-    51.1,
+    49.98,
+    51.54,
     "False."
    ],
    [
-    51.1,
-    53.79,
+    51.54,
+    53.82,
     "The Product Owner must attend?"
    ],
    [
-    53.79,
-    54.68,
+    53.82,
+    54.96,
     "False."
    ],
    [
-    54.68,
-    58.71,
+    54.96,
+    58.26,
     "For a one-month Sprint, it takes thirty minutes?"
    ],
    [
-    58.71,
+    58.26,
     59.61,
     "False."
    ]
@@ -69,16 +69,16 @@
   [
    [
     59.96,
-    75.46,
+    74.22,
     "The Developers can select whatever structure and techniques they want, as long as the Daily Scrum focuses on progress toward the Sprint Goal and produces an actionable plan for the next day."
    ],
    [
-    75.46,
-    84.31,
+    74.22,
+    84.36,
     "The famous three questions, yesterday, today and impediments, came from older guides and are not required."
    ],
    [
-    84.31,
+    84.36,
     92.22,
     "Our team walks the board from right to left: what is closest to done, and what is blocking it?"
    ]
@@ -86,11 +86,11 @@
   [
    [
     92.57,
-    106.77,
+    104.34,
     "Daily Scrums improve communication, identify impediments, promote quick decision making, and eliminate the need for other meetings."
    ],
    [
-    106.77,
+    104.34,
     109.67,
     "Memory trick: C I Q E."
    ]
@@ -98,21 +98,21 @@
   [
    [
     110.02,
-    114.19,
+    114.42,
     "But the Daily Scrum is not the only time to adapt."
    ],
    [
-    114.19,
-    117.25,
+    114.42,
+    117.36,
     "Jonas and Ben find a code conflict."
    ],
    [
-    117.25,
-    124.99,
+    117.36,
+    124.98,
     "Instead of discussing it for thirty minutes in front of everyone, they talk right after the Daily."
    ],
    [
-    124.99,
+    124.98,
     128.05,
     "The Daily stays at fifteen minutes."
    ]
@@ -120,51 +120,51 @@
   [
    [
     128.4,
-    130.07,
+    130.32,
     "Let's practice."
    ],
    [
-    130.07,
-    135.63,
+    130.32,
+    135.18,
     "A line manager wants to join the Daily Scrum for status updates."
    ],
    [
-    135.63,
-    147.72,
+    135.18,
+    146.88,
     "Right answer: the event is for the Developers, and the Scrum Master coaches the manager on other ways to get transparency, like the Sprint Review."
    ],
    [
-    147.72,
-    152.26,
+    146.88,
+    151.14,
     "The Daily Scrum regularly takes forty-five minutes."
    ],
    [
-    152.26,
-    157.9,
+    151.14,
+    157.44,
     "Right answer: keep fifteen minutes and discuss details afterward."
    ],
    [
-    157.9,
-    160.29,
+    157.44,
+    159.84,
     "The Scrum Master is ill."
    ],
    [
-    160.29,
-    165.3,
+    159.84,
+    164.7,
     "Right answer: the Developers hold the Daily Scrum anyway."
    ],
    [
-    165.3,
-    167.21,
+    164.7,
+    167.16,
     "It is their event."
    ],
    [
-    167.21,
-    169.99,
+    167.16,
+    169.68,
     "Half the team works remotely."
    ],
    [
-    169.99,
+    169.68,
     175.88,
     "Right answer: same purpose and timebox, for example on a video call."
    ]
@@ -172,11 +172,11 @@
   [
    [
     176.23,
-    181.56,
+    181.38,
     "Fifteen minutes, for the Developers, focus on the Sprint Goal."
    ],
    [
-    181.56,
+    181.38,
     183.92,
     "Next: the Sprint Review."
    ]
@@ -186,11 +186,11 @@
   [
    [
     0.0,
-    13.94,
+    14.11,
     "Der Zweck des Daily Scrums ist es, den Fortschritt in Richtung des Sprint Goals zu überprüfen und das Sprint Backlog nach Bedarf anzupassen und die bevorstehende geplante Arbeit anzupassen."
    ],
    [
-    13.94,
+    14.11,
     17.66,
     "Jeden Tag die drei Säulen in fünfzehn Minuten."
    ]
@@ -198,21 +198,21 @@
   [
    [
     18.01,
-    23.28,
+    23.89,
     "Das Daily Scrum ist ein fünfzehnminütiges Event für die Developers."
    ],
    [
-    23.28,
-    31.28,
+    23.89,
+    31.29,
     "Um die Komplexität zu reduzieren, findet es jeden Arbeitstag zur gleichen Zeit und am gleichen Ort statt."
    ],
    [
-    31.28,
-    35.53,
+    31.29,
+    35.45,
     "Immer fünfzehn Minuten, egal wie lang der Sprint ist."
    ],
    [
-    35.53,
+    35.45,
     44.4,
     "Wenn der Product Owner oder Scrum Master aktiv an Items des Sprint Backlogs arbeiten, nehmen sie als Developers teil."
    ]
@@ -220,31 +220,31 @@
   [
    [
     44.75,
-    50.06,
+    50.49,
     "Prüfungsfallen: Das Daily Scrum ist ein Statusbericht an den Scrum Master?"
    ],
    [
-    50.06,
-    50.92,
+    50.49,
+    51.57,
     "Falsch."
    ],
    [
-    50.92,
-    53.57,
+    51.57,
+    53.91,
     "Der Product Owner muss teilnehmen?"
    ],
    [
-    53.57,
-    54.44,
+    53.91,
+    55.01,
     "Falsch."
    ],
    [
-    54.44,
-    58.75,
+    55.01,
+    58.99,
     "Bei einem Sprint von einem Monat dauert es dreißig Minuten?"
    ],
    [
-    58.75,
+    58.99,
     59.61,
     "Falsch."
    ]
@@ -252,16 +252,16 @@
   [
    [
     59.96,
-    76.19,
+    75.85,
     "Die Developers können die Struktur und Techniken wählen, die sie möchten, solange ihr Daily Scrum auf den Fortschritt in Richtung des Sprint Goals fokussiert und einen umsetzbaren Plan für den nächsten Arbeitstag hervorbringt."
    ],
    [
-    76.19,
-    84.45,
+    75.85,
+    84.76,
     "Die berühmten drei Fragen, gestern, heute und Hindernisse, kamen aus älteren Guides und sind nicht erforderlich."
    ],
    [
-    84.45,
+    84.76,
     92.22,
     "Unser Team geht das Board von rechts nach links durch: Was ist am nächsten an Done, und was blockiert es?"
    ]
@@ -269,16 +269,16 @@
   [
    [
     92.57,
-    103.51,
+    103.9,
     "Daily Scrums verbessern die Kommunikation, identifizieren Hindernisse, fördern schnelle Entscheidungsfindung und eliminieren dadurch die Notwendigkeit anderer Meetings."
    ],
    [
-    103.51,
-    105.84,
+    103.9,
+    106.95,
     "Merksatz auf Englisch: C I Q E."
    ],
    [
-    105.84,
+    106.95,
     109.67,
     "Das sind die Anfangsbuchstaben der englischen Begriffe."
    ]
@@ -286,16 +286,16 @@
   [
    [
     110.02,
-    114.83,
+    114.71,
     "Aber das Daily Scrum ist nicht die einzige Zeit zum Anpassen."
    ],
    [
-    114.83,
-    118.21,
+    114.71,
+    118.39,
     "Jonas und Ben finden einen Code-Konflikt."
    ],
    [
-    118.21,
+    118.39,
     124.89,
     "Statt ihn dreißig Minuten vor allen zu diskutieren, sprechen sie direkt nach dem Daily."
    ],
@@ -308,51 +308,51 @@
   [
    [
     128.4,
-    129.49,
+    129.48,
     "Üben wir."
    ],
    [
-    129.49,
-    135.09,
+    129.48,
+    135.58,
     "Eine Linienmanagerin will für Status-Updates am Daily Scrum teilnehmen."
    ],
    [
-    135.09,
-    146.43,
+    135.58,
+    147.13,
     "Richtige Antwort: Das Event ist für die Developers, und der Scrum Master coacht die Managerin zu anderen Wegen der Transparenz, wie dem Sprint Review."
    ],
    [
-    146.43,
-    151.01,
+    147.13,
+    151.32,
     "Das Daily Scrum dauert regelmäßig fünfundvierzig Minuten."
    ],
    [
-    151.01,
-    156.9,
+    151.32,
+    157.29,
     "Richtige Antwort: fünfzehn Minuten einhalten und Details danach besprechen."
    ],
    [
-    156.9,
-    159.3,
+    157.29,
+    159.27,
     "Der Scrum Master ist krank."
    ],
    [
-    159.3,
-    164.68,
+    159.27,
+    164.99,
     "Richtige Antwort: Die Developers halten das Daily Scrum trotzdem ab."
    ],
    [
-    164.68,
-    166.35,
+    164.99,
+    166.63,
     "Es ist ihr Event."
    ],
    [
-    166.35,
-    169.48,
+    166.63,
+    170.59,
     "Die Hälfte des Teams arbeitet remote."
    ],
    [
-    169.48,
+    170.59,
     175.88,
     "Richtige Antwort: gleicher Zweck und gleiche Timebox, zum Beispiel per Videoanruf."
    ]
@@ -360,11 +360,11 @@
   [
    [
     176.23,
-    181.21,
+    181.28,
     "Fünfzehn Minuten, für die Developers, Fokus auf das Sprint Goal."
    ],
    [
-    181.21,
+    181.28,
     183.92,
     "Als Nächstes: das Sprint Review."
    ]
