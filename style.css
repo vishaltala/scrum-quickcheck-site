@@ -363,3 +363,74 @@ dialog h2 { margin-bottom: 8px; }
     .topic-results a { grid-column: 1 / -1; }
     .history li { grid-template-columns: 1fr auto; }
 }
+/* Sprint 02 - Individual Learning Dashboard */
+
+.learning-dashboard {
+    margin-top: 32px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 28px;
+}
+
+.learning-dashboard h2 {
+    margin-bottom: 20px;
+    color: var(--blue-dark);
+}
+
+.progress-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.progress-stat {
+    background: var(--blue-soft);
+    padding: 18px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.progress-stat span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.progress-stat strong {
+    font-size: 28px;
+    color: var(--blue);
+}
+
+.chapter-progress {
+    margin-bottom: 20px;
+}
+
+.chapter-progress-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.chapter-progress progress {
+    width: 100%;
+    height: 12px;
+    accent-color: var(--blue);
+}
+
+.learning-dashboard .fine {
+    margin-top: 20px;
+}
+
+@media (max-width: 760px) {
+    .progress-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-dashboard {
+        padding: 18px;
+    }
+}
