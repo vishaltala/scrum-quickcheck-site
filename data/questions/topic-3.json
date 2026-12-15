@@ -110,7 +110,8 @@
           }
         }
       ],
-      "source_section": "Scrum Theory"
+      "source_section": "Scrum Theory",
+      "use": "exam"
     },
     {
       "id": "T3-03",
@@ -263,7 +264,8 @@
           }
         }
       ],
-      "source_section": "Transparency"
+      "source_section": "Transparency",
+      "use": "exam"
     },
     {
       "id": "T3-06",
@@ -498,7 +500,8 @@
           }
         }
       ],
-      "source_section": "Inspection"
+      "source_section": "Inspection",
+      "use": "exam"
     },
     {
       "id": "T3-11",
@@ -529,7 +532,8 @@
           }
         }
       ],
-      "source_section": "Scrum Team"
+      "source_section": "Scrum Team",
+      "use": "exam"
     },
     {
       "id": "T3-12",
@@ -580,7 +584,8 @@
           }
         }
       ],
-      "source_section": "Transparency"
+      "source_section": "Transparency",
+      "use": "exam"
     },
     {
       "id": "T3-13",
@@ -631,7 +636,8 @@
           }
         }
       ],
-      "source_section": "Adaptation"
+      "source_section": "Adaptation",
+      "use": "exam"
     },
     {
       "id": "T3-14",

@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Scrum Team"
+    },
+    {
+      "id": "T10-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Stakeholder und Scrum Team kommunizieren nur über ein Ticketformular, und es gibt viele Missverständnisse. Was sollte der Scrum Master tun?",
+        "en": "Stakeholders and the Scrum Team only communicate through a ticket form, and there are many misunderstandings. What should the Scrum Master do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Alle Tickets persönlich beantworten",
+          "en": "Answer all tickets personally",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde der Scrum Master selbst zur Hürde.",
+            "en": "Then the Scrum Master would become a new barrier."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Dem Formular weitere Pflichtfelder hinzufügen",
+          "en": "Add more required fields to the form",
+          "correct": false,
+          "explanation": {
+            "de": "Ein längeres Formular ersetzt kein Gespräch.",
+            "en": "A longer form does not replace a conversation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Hürde beseitigen und beide Seiten zusammenbringen",
+          "en": "Remove the barrier and bring both sides together",
+          "correct": true,
+          "explanation": {
+            "de": "Hürden zwischen Stakeholdern und Scrum Teams zu beseitigen ist ein Dienst an der Organisation.",
+            "en": "Removing barriers between stakeholders and Scrum Teams is a service to the organization."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Team vor jedem Kontakt mit Stakeholdern schützen",
+          "en": "Protect the team from all contact with stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Ohne Kontakt lernt das Team weniger über den echten Bedarf.",
+            "en": "Without contact the team learns less about real needs."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Ein Stakeholder gibt den Developers immer wieder direkt neue Arbeit. Wie sollte der Scrum Master reagieren?",
+        "en": "A stakeholder keeps giving new work directly to the Developers. How should the Scrum Master react?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Stakeholder vom Sprint Review ausschließen",
+          "en": "Exclude the stakeholder from the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Wichtige Stakeholder werden dort gebraucht.",
+            "en": "Key stakeholders are needed there."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Erklären, dass solche Wünsche an den Product Owner gehen",
+          "en": "Explain that such wishes go to the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Zu erklären, wie Scrum funktioniert, ist der beste erste Schritt.",
+            "en": "Teaching how Scrum works is the best first step."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es bei Aufgaben unter einer Stunde erlauben",
+          "en": "Allow it for tasks that take less than an hour",
+          "correct": false,
+          "explanation": {
+            "de": "Auch kleine Aufgaben kosten Fokus und gehören ins Product Backlog.",
+            "en": "Small tasks also cost focus and belong in the Product Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Arbeit selbst ins Sprint Backlog eintragen",
+          "en": "Enter the work in the Sprint Backlog personally",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Backlog ändern nur die Developers.",
+            "en": "Only the Developers change the Sprint Backlog."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-09",
+      "type": "multiple_choice",
+      "use": "practice",
+      "question": {
+        "de": "Welche zwei Dienste leistet der Scrum Master für die Organisation?",
+        "en": "Which two services does the Scrum Master provide to the organization?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Scrum-Einführungen planen und dabei beraten",
+          "en": "Planning and advising Scrum implementations",
+          "correct": true,
+          "explanation": {
+            "de": "Das hilft der Organisation, Scrum einzuführen.",
+            "en": "This helps the organization adopt Scrum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Den Urlaub aller Teammitglieder genehmigen",
+          "en": "Approving the vacation of all team members",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist eine Aufgabe der Führungskräfte und kein Teil von Scrum.",
+            "en": "This is a task for line management, not part of Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Technologie für alle Teams auswählen",
+          "en": "Choosing the technology for all teams",
+          "correct": false,
+          "explanation": {
+            "de": "Wie die Arbeit erledigt wird, entscheiden die Developers.",
+            "en": "The Developers decide how the work is done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Mitarbeitenden helfen, empirisches Vorgehen zu verstehen",
+          "en": "Helping employees understand an empirical approach",
+          "correct": true,
+          "explanation": {
+            "de": "Das gilt auch für Stakeholder.",
+            "en": "This also applies to stakeholders."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T10-10",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Der Scrum Master unterstützt die Zusammenarbeit mit Stakeholdern, wenn es gewünscht oder nötig ist.",
+        "en": "True or false: The Scrum Master helps with the collaboration with stakeholders if this is requested or needed."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "So dient der Scrum Master unter anderem dem Product Owner.",
+            "en": "This is one of the ways in which the Scrum Master serves the Product Owner."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "So dient der Scrum Master unter anderem dem Product Owner.",
+            "en": "This is one of the ways in which the Scrum Master serves the Product Owner."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
     }
   ]
 }

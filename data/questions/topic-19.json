@@ -305,6 +305,194 @@
         }
       ],
       "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Welcher Teil des Sprint Backlogs beantwortet die Frage „Warum?“",
+        "en": "Which part of the Sprint Backlog answers the question \"Why?\""
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die ausgewählten Product-Backlog-Einträge",
+          "en": "The selected Product Backlog items",
+          "correct": false,
+          "explanation": {
+            "de": "Sie beantworten die Frage „Was?“.",
+            "en": "They answer the question \"What?\""
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Plan für die Lieferung des Increments",
+          "en": "The plan for delivering the Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Er beantwortet die Frage „Wie?“.",
+            "en": "It answers the question \"How?\""
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Definition of Done",
+          "en": "The Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Sie ist das Commitment für das Increment und kein Teil des Sprint Backlogs.",
+            "en": "It is the commitment for the Increment and not part of the Sprint Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Sprint Goal",
+          "en": "The Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Es sagt, warum der Sprint wertvoll ist.",
+            "en": "It says why the Sprint is valuable."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Für wen ist das Sprint Backlog in erster Linie gemacht?",
+        "en": "For whom is the Sprint Backlog made in the first place?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Für die Developers",
+          "en": "For the Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist ein Plan von den Developers für die Developers.",
+            "en": "It is a plan by and for the Developers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Für das Management",
+          "en": "For the management",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist sichtbar, aber kein Bericht.",
+            "en": "It is visible, but it is not a report."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Für die Stakeholder",
+          "en": "For the stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Sie sehen die Ergebnisse im Sprint Review.",
+            "en": "They see the results at the Sprint Review."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Für den Scrum Master",
+          "en": "For the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master steuert damit nicht die Arbeit.",
+            "en": "The Scrum Master does not steer the work with it."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-09",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Das Sprint Backlog wird während des ganzen Sprints aktualisiert, sobald man mehr weiß.",
+        "en": "True or false: The Sprint Backlog is updated throughout the Sprint as more is learned."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist ein gut sichtbares, aktuelles Bild der für den Sprint geplanten Arbeit.",
+            "en": "It is a highly visible, real-time picture of the work planned for the Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Es ist ein gut sichtbares, aktuelles Bild der für den Sprint geplanten Arbeit.",
+            "en": "It is a highly visible, real-time picture of the work planned for the Sprint."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
+    },
+    {
+      "id": "T19-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Eine Führungskraft möchte mit dem Sprint Backlog vergleichen, wie schnell jeder Developer arbeitet. Warum passt das nicht?",
+        "en": "A manager wants to use the Sprint Backlog to compare how fast each Developer works. Why does this not fit?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Backlog ist geheim",
+          "en": "The Sprint Backlog is secret",
+          "correct": false,
+          "explanation": {
+            "de": "Es soll gut sichtbar sein.",
+            "en": "It is meant to be highly visible."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es dient der Planung, nicht der Kontrolle",
+          "en": "It is a planning tool, not a means of control",
+          "correct": true,
+          "explanation": {
+            "de": "Die Developers sehen damit, ob sie das Sprint Goal gemeinsam erreichen.",
+            "en": "The Developers use it to see whether they will reach the Sprint Goal together."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur der Product Owner darf Developers vergleichen",
+          "en": "Only the Product Owner may compare Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Solche Vergleiche gehören zu keiner Verantwortlichkeit in Scrum.",
+            "en": "Such comparisons are not part of any accountability in Scrum."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es müsste zuerst Stundenschätzungen enthalten",
+          "en": "It must contain hour estimates first",
+          "correct": false,
+          "explanation": {
+            "de": "Stundenschätzungen sind nicht vorgeschrieben und würden das Problem nicht lösen.",
+            "en": "Hour estimates are not required and would not solve the problem."
+          }
+        }
+      ],
+      "source_section": "Sprint Backlog"
     }
   ]
 }

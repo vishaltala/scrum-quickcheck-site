@@ -305,6 +305,194 @@
         }
       ],
       "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Welche Frage beantwortet das erste Thema des Sprint Plannings?",
+        "en": "Which question does the first topic of Sprint Planning answer?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Wie wird die ausgewählte Arbeit erledigt?",
+          "en": "How will the chosen work get done?",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist das dritte Thema.",
+            "en": "This is the third topic."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Was kann in diesem Sprint erledigt werden?",
+          "en": "What can be done this Sprint?",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist das zweite Thema.",
+            "en": "This is the second topic."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Wer übernimmt welche Aufgabe?",
+          "en": "Who takes which task?",
+          "correct": false,
+          "explanation": {
+            "de": "Das gehört nicht zu den drei Themen. Die Developers klären es untereinander.",
+            "en": "This is not one of the three topics. The Developers decide it among themselves."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Warum ist dieser Sprint wertvoll?",
+          "en": "Why is this Sprint valuable?",
+          "correct": true,
+          "explanation": {
+            "de": "Die Antwort führt zum Sprint Goal.",
+            "en": "The answer leads to the Sprint Goal."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wer wählt die Product-Backlog-Einträge für den Sprint aus?",
+        "en": "Who selects the Product Backlog items for the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner allein",
+          "en": "The Product Owner alone",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner legt die Reihenfolge fest, aber nicht, wie viel die Developers übernehmen.",
+            "en": "The Product Owner sets the order but does not decide how much the Developers take on."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers im Gespräch mit dem Product Owner",
+          "en": "The Developers, in discussion with the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Sie wissen am besten, was sie im Sprint schaffen können.",
+            "en": "They know best what they can finish in the Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master anhand der Velocity",
+          "en": "The Scrum Master, based on the velocity",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master wählt keine Arbeit für das Team aus.",
+            "en": "The Scrum Master does not select work for the team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Stakeholder mit den dringendsten Wünschen",
+          "en": "The stakeholders with the most urgent requests",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder besprechen ihre Wünsche mit dem Product Owner.",
+            "en": "Stakeholders talk to the Product Owner about their requests."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-09",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Bis wann muss das Sprint Goal feststehen?",
+        "en": "By when must the Sprint Goal be finalized?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Vor dem Ende des Sprint Plannings",
+          "en": "Before Sprint Planning ends",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Goal gibt dem Sprint vom ersten Tag an eine Richtung.",
+            "en": "The Sprint Goal gives the Sprint its direction from the first day."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Vor dem Ende des ersten Daily Scrums",
+          "en": "Before the first Daily Scrum ends",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum prüft bereits den Fortschritt zu diesem Ziel.",
+            "en": "The Daily Scrum already inspects progress toward this goal."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Bis zur Mitte des Sprints",
+          "en": "By the middle of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Dann hätte der halbe Sprint kein gemeinsames Ziel.",
+            "en": "Half of the Sprint would then have no common goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Vor dem Sprint Review",
+          "en": "Before the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Zu diesem Zeitpunkt ist der Sprint fast vorbei.",
+            "en": "At that point the Sprint is almost over."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
+    },
+    {
+      "id": "T13-10",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Die Developers planen die ausgewählte Arbeit oft in Teilen von höchstens einem Tag.",
+        "en": "True or false: The Developers often plan the selected work in pieces of one day or less."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Kleine Teile machen den Fortschritt täglich sichtbar. Wie die Developers das machen, entscheiden sie selbst.",
+            "en": "Small pieces make progress visible every day. How the Developers do this is up to them."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Kleine Teile machen den Fortschritt täglich sichtbar. Wie die Developers das machen, entscheiden sie selbst.",
+            "en": "Small pieces make progress visible every day. How the Developers do this is up to them."
+          }
+        }
+      ],
+      "source_section": "Sprint Planning"
     }
   ]
 }

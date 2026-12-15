@@ -325,7 +325,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-08",
@@ -376,7 +377,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-09",
@@ -458,7 +460,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-11",
@@ -509,7 +512,8 @@
           }
         }
       ],
-      "source_section": "End Note"
+      "source_section": "End Note",
+      "use": "exam"
     },
     {
       "id": "T1-12",
@@ -560,7 +564,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-13",
@@ -662,7 +667,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-15",

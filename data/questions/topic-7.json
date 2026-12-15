@@ -315,6 +315,194 @@
         }
       ],
       "source_section": "Developers"
+    },
+    {
+      "id": "T7-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Was hat die Erfahrung laut Scrum Guide über kleinere Teams gezeigt?",
+        "en": "What has experience shown about smaller teams, according to the Scrum Guide?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie brauchen weniger Scrum Events",
+          "en": "They need fewer Scrum events",
+          "correct": false,
+          "explanation": {
+            "de": "Alle fünf Events gelten für jede Teamgröße.",
+            "en": "All five events apply to every team size."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie brauchen keinen Scrum Master",
+          "en": "They do not need a Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Scrum Team hat einen Scrum Master.",
+            "en": "Every Scrum Team has one Scrum Master."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sie kommunizieren besser und sind produktiver",
+          "en": "They communicate better and are more productive",
+          "correct": true,
+          "explanation": {
+            "de": "In einem kleinen Team müssen weniger Verbindungen gepflegt werden.",
+            "en": "In a small team there are fewer connections to maintain."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sie können nur kleine Produkte entwickeln",
+          "en": "They can only build small products",
+          "correct": false,
+          "explanation": {
+            "de": "Mehrere kleine Teams können an einem großen Produkt arbeiten.",
+            "en": "Several small teams can work on one large product."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T7-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Ein Scrum Team ist auf 16 Personen gewachsen, und jede Entscheidung dauert sehr lange. Was sollte es in Betracht ziehen?",
+        "en": "A Scrum Team has grown to 16 people, and every decision takes very long. What should it consider?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Eine Teamleitung zu wählen, die alles entscheidet",
+          "en": "Choosing a team lead who makes all decisions",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Scrum Team hat keine Hierarchie.",
+            "en": "A Scrum Team has no hierarchy."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sich in mehrere Scrum Teams für dasselbe Produkt aufzuteilen",
+          "en": "Reorganizing into several Scrum Teams for the same product",
+          "correct": true,
+          "explanation": {
+            "de": "Die Teams teilen sich dann Product Goal, Product Backlog und Product Owner.",
+            "en": "The teams then share the Product Goal, the Product Backlog and the Product Owner."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sich innerhalb des Teams in eine Frontend- und eine Backend-Gruppe zu teilen",
+          "en": "Dividing into a frontend group and a backend group inside the team",
+          "correct": false,
+          "explanation": {
+            "de": "Teilteams gibt es innerhalb eines Scrum Teams nicht.",
+            "en": "Sub-teams do not exist within a Scrum Team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Daily Scrum nur für die Hälfte der Developers zu halten",
+          "en": "Holding the Daily Scrum only for half of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum ist für alle Developers des Scrum Teams da.",
+            "en": "The Daily Scrum is for all Developers of the Scrum Team."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T7-09",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Die typische Größe von höchstens 10 Personen zählt nur die Developers.",
+        "en": "True or false: The typical size of 10 or fewer people counts only the Developers."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Die Zahl bezieht sich auf das ganze Scrum Team, also auch auf Product Owner und Scrum Master.",
+            "en": "The number refers to the whole Scrum Team, so the Product Owner and the Scrum Master are included."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Die Zahl bezieht sich auf das ganze Scrum Team, also auch auf Product Owner und Scrum Master.",
+            "en": "The number refers to the whole Scrum Team, so the Product Owner and the Scrum Master are included."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T7-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Welches Artefakt enthält den Plan, den die Developers für den Sprint erstellen?",
+        "en": "Which artifact contains the plan that the Developers create for the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Backlog",
+          "en": "The Sprint Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Diesen Plan zu erstellen gehört zur Verantwortung der Developers.",
+            "en": "Creating this plan is one of the Developers' accountabilities."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Product Backlog",
+          "en": "The Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Es listet alles auf, was das Produkt verbessern könnte, nicht den Plan für einen Sprint.",
+            "en": "It lists everything that could improve the product, not the plan for one Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Increment",
+          "en": "The Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Das Increment ist das Ergebnis der Arbeit, nicht der Plan.",
+            "en": "The Increment is the result of the work, not the plan."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Definition of Done",
+          "en": "The Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Sie beschreibt die Qualität und ist ein Commitment, kein Artefakt mit einem Plan.",
+            "en": "It describes quality and is a commitment, not an artifact with a plan."
+          }
+        }
+      ],
+      "source_section": "Developers"
     }
   ]
 }

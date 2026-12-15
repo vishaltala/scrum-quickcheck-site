@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Product Goal"
+    },
+    {
+      "id": "T18-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Der Eintrag „Schlüssel teilen“ ist viel zu groß für einen Sprint. Was sollte das Team tun?",
+        "en": "The item \"key sharing\" is far too big for one Sprint. What should the team do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Einen langen Sprint dafür planen",
+          "en": "Plan one long Sprint for it",
+          "correct": false,
+          "explanation": {
+            "de": "Die Länge des Sprints richtet sich nicht nach einzelnen Einträgen.",
+            "en": "The length of the Sprint is not adjusted to single items."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ihn aus dem Product Backlog streichen",
+          "en": "Remove it from the Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Die Größe allein ist kein Grund, eine wertvolle Idee zu streichen.",
+            "en": "Size alone is no reason to drop a valuable idea."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ihn in kleinere Einträge aufteilen",
+          "en": "Break it down into smaller items",
+          "correct": true,
+          "explanation": {
+            "de": "Genau dafür ist das Refinement da.",
+            "en": "This is what refinement is for."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Trotzdem anfangen und schauen, wie weit es kommt",
+          "en": "Start it anyway and see how far it gets",
+          "correct": false,
+          "explanation": {
+            "de": "Dann ist am Ende des Sprints womöglich nichts fertig.",
+            "en": "Then nothing might be done at the end of the Sprint."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wie viel Zeit legt der Scrum Guide 2020 für das Refinement fest?",
+        "en": "How much time does the 2020 Scrum Guide set for refinement?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Höchstens 10 Prozent der Kapazität der Developers",
+          "en": "At most 10 percent of the Developers' capacity",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Zahl stammt aus einer älteren Fassung des Guides.",
+            "en": "This number comes from an older version of the guide."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Keine, es ist eine fortlaufende Aktivität",
+          "en": "None, it is an ongoing activity",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team verfeinert Einträge, wann immer es sinnvoll ist.",
+            "en": "The team refines items whenever it makes sense."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zwei Stunden pro Woche",
+          "en": "Two hours per week",
+          "correct": false,
+          "explanation": {
+            "de": "Feste Stunden nennt der Guide nicht.",
+            "en": "The guide names no fixed hours."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine Stunde vor jedem Sprint Planning",
+          "en": "One hour before every Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Das Refinement ist an keinen festen Termin gebunden.",
+            "en": "Refinement is not tied to a fixed date."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-09",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wie darf der Product Owner die Größenbestimmung von Einträgen beeinflussen?",
+        "en": "How may the Product Owner influence the sizing of items?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Indem er zu hohe Schätzungen senkt",
+          "en": "By reducing estimates that are too high",
+          "correct": false,
+          "explanation": {
+            "de": "Die Größe zu bestimmen ist Aufgabe der Developers.",
+            "en": "The sizing is the responsibility of the Developers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Indem er die Größe mit den Stakeholdern festlegt",
+          "en": "By setting the size together with the stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Über die Größe entscheiden die, die die Arbeit erledigen.",
+            "en": "The people who do the work decide on the size."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Gar nicht, darüber zu sprechen ist verboten",
+          "en": "Not at all, talking about it is forbidden",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Gespräch darüber ist erwünscht.",
+            "en": "A conversation about it is welcome."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Indem er den Developers hilft, Abwägungen zu verstehen",
+          "en": "By helping the Developers understand trade-offs",
+          "correct": true,
+          "explanation": {
+            "de": "Zum Beispiel bringt eine einfachere Version vielleicht fast denselben Wert.",
+            "en": "For example, a simpler version may bring almost the same value."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-10",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Das Product Goal steht im Product Backlog. Der Rest des Product Backlogs entsteht, um zu beschreiben, was dieses Ziel erfüllt.",
+        "en": "True or false: The Product Goal is in the Product Backlog. The rest of the Product Backlog emerges to define what will fulfill it."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Das Product Goal gibt dem Product Backlog die Richtung. Es ist dessen Commitment.",
+            "en": "The Product Goal gives the Product Backlog its direction. It is its commitment."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Goal gibt dem Product Backlog die Richtung. Es ist dessen Commitment.",
+            "en": "The Product Goal gives the Product Backlog its direction. It is its commitment."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
     }
   ]
 }

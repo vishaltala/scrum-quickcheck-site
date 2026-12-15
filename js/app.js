@@ -221,14 +221,14 @@ export function loadJSON(url) {
     return cache[url];
 }
 
-export async function loadQuestions(lesson) {
+export async function loadQuestions(lesson, use = "practice") {
     const own = (await loadJSON(lesson.questions)).questions;
     let shared = [];
     if (lesson.sharedQuestions) {
         const file = await loadJSON(lesson.sharedQuestions.file);
         shared = file.questions.filter(q => lesson.sharedQuestions.ids.includes(q.id));
     }
-    return [...shared, ...own].map(q => ({ ...q, topic: lesson.id }));
+    return [...shared, ...own].filter(q => !q.use || q.use === use).map(q => ({ ...q, topic: lesson.id }));
 }
 
 /* Options in random order, but True always before False */

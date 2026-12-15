@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wem stellt das Scrum Team die Ergebnisse seiner Arbeit vor?",
+        "en": "To whom does the Scrum Team present the results of its work?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den wichtigsten Stakeholdern",
+          "en": "To the key stakeholders",
+          "correct": true,
+          "explanation": {
+            "de": "Sie kennen Bedarf und Markt und helfen zu entscheiden, was als Nächstes kommt.",
+            "en": "They know the needs and the market and help decide what to do next."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur dem Product Owner",
+          "en": "Only to the Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner gehört zum Scrum Team und stellt mit vor.",
+            "en": "The Product Owner is part of the Scrum Team and presents with it."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Allen Mitarbeitenden des Unternehmens",
+          "en": "To all employees of the company",
+          "correct": false,
+          "explanation": {
+            "de": "Wichtig sind die Personen, die ein Interesse am Produkt haben.",
+            "en": "The people who matter are those with a stake in the product."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Einem Freigabegremium",
+          "en": "To an approval board",
+          "correct": false,
+          "explanation": {
+            "de": "Eine formelle Freigabe des Increments gibt es in Scrum nicht.",
+            "en": "Scrum has no formal approval of the Increment."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Über den Fortschritt zu welchem Ziel wird im Sprint Review gesprochen?",
+        "en": "Toward which goal is progress discussed at the Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Zu den persönlichen Zielen der Developers",
+          "en": "The personal goals of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Im Event geht es um das Produkt, nicht um einzelne Personen.",
+            "en": "The event is about the product, not about individuals."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Zur angestrebten Velocity",
+          "en": "The target velocity",
+          "correct": false,
+          "explanation": {
+            "de": "Velocity ist in Scrum kein Ziel.",
+            "en": "Velocity is not a goal in Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zum Product Goal",
+          "en": "The Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Die Teilnehmenden sehen, wie weit das Produkt ist und was als Nächstes geschehen sollte.",
+            "en": "The participants see how far the product has come and what should happen next."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Zum jährlichen Umsatzziel",
+          "en": "The annual sales target",
+          "correct": false,
+          "explanation": {
+            "de": "Geschäftszahlen können nützlich sein, der Scrum Guide nennt aber das Product Goal.",
+            "en": "Business figures can be useful information, but the Scrum Guide names the Product Goal."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-09",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Im Sprint Review arbeiten Scrum Team und Stakeholder gemeinsam daran, was als Nächstes zu tun ist.",
+        "en": "True or false: At the Sprint Review, the Scrum Team and the stakeholders work together on what to do next."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Grundlage sind das Erreichte und die Veränderungen im Umfeld.",
+            "en": "They use what was accomplished and what has changed in the environment as a basis."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Grundlage sind das Erreichte und die Veränderungen im Umfeld.",
+            "en": "They use what was accomplished and what has changed in the environment as a basis."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Ein Team zeigt eine Stunde lang Folien und lässt keine Fragen zu. Was fehlt diesem Sprint Review?",
+        "en": "A team shows slides for an hour and takes no questions. What is missing in this Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die formelle Abnahme des Increments",
+          "en": "The formal approval of the Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Abnahme gehört nicht zum Sprint Review.",
+            "en": "Approval is not part of the Sprint Review."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Zusammenarbeit mit den Stakeholdern",
+          "en": "Collaboration with the stakeholders",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Review ist ein Arbeitstermin und sollte sich nicht auf eine Präsentation beschränken.",
+            "en": "The Sprint Review is a working session and should not be limited to a presentation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Bewertung jedes einzelnen Developers",
+          "en": "An evaluation of each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Überprüft wird das Ergebnis des Sprints, nicht die Personen.",
+            "en": "The outcome of the Sprint is inspected, not the people."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein fester Zeitplan für das ganze Jahr",
+          "en": "A fixed schedule for the whole year",
+          "correct": false,
+          "explanation": {
+            "de": "Bei komplexer Arbeit wird der Plan immer wieder angepasst.",
+            "en": "In complex work, the plan is adapted again and again."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
     }
   ]
 }

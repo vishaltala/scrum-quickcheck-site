@@ -161,7 +161,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T4-04",
@@ -243,7 +244,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T4-06",
@@ -345,7 +347,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T4-08",
@@ -498,7 +501,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T4-11",
@@ -753,7 +757,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T4-16",
@@ -784,7 +789,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     }
   ]
 }

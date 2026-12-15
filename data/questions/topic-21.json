@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Definition of Done"
+    },
+    {
+      "id": "T21-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wie beschreibt der Scrum Guide ein Increment?",
+        "en": "How does the Scrum Guide describe an Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Als genauen Plan für den nächsten Sprint",
+          "en": "As a detailed plan for the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Der Plan für einen Sprint steht im Sprint Backlog.",
+            "en": "The plan for a Sprint is in the Sprint Backlog."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Als Prototyp, den man später wegwirft",
+          "en": "As a prototype that is thrown away later",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Increment ist nutzbar und baut auf früheren auf.",
+            "en": "An Increment is usable and builds on earlier ones."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Als Bericht über die Arbeit im Sprint",
+          "en": "As a report about the work of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Increment ist ein Teil des Produkts selbst.",
+            "en": "An Increment is part of the product itself."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Als konkreten Schritt in Richtung Product Goal",
+          "en": "As a concrete stepping stone toward the Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Schritt für Schritt kommt das Produkt seinem Ziel näher.",
+            "en": "Step by step, the product gets closer to its goal."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Das Team hat im Sprint drei Increments erstellt. Was stellt es im Sprint Review vor?",
+        "en": "The team created three Increments during the Sprint. What does it present at the Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur das letzte",
+          "en": "Only the last one",
+          "correct": false,
+          "explanation": {
+            "de": "Alle Ergebnisse des Sprints zählen.",
+            "en": "All results of the Sprint count."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Summe der Increments",
+          "en": "The sum of the Increments",
+          "correct": true,
+          "explanation": {
+            "de": "Einige davon wurden vielleicht schon vorher ausgeliefert.",
+            "en": "Some of them may already have been delivered before."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das, das dem Product Owner am besten gefällt",
+          "en": "The one the Product Owner likes best",
+          "correct": false,
+          "explanation": {
+            "de": "Überprüft wird das ganze Ergebnis des Sprints.",
+            "en": "The whole outcome of the Sprint is inspected."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Keines, weil pro Sprint nur eines erlaubt ist",
+          "en": "None, because only one is allowed per Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Team darf in einem Sprint mehrere Increments erstellen.",
+            "en": "A team may create several Increments in a Sprint."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-09",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Ein neues Increment muss mit allen früheren Increments zusammen funktionieren.",
+        "en": "True or false: A new Increment has to work together with all earlier Increments."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Jedes Increment kommt zu allen früheren hinzu und wird gründlich geprüft.",
+            "en": "Each Increment is added to all prior ones and thoroughly verified."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Increment kommt zu allen früheren hinzu und wird gründlich geprüft.",
+            "en": "Each Increment is added to all prior ones and thoroughly verified."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Was beschreibt die Definition of Done?",
+        "en": "What does the Definition of Done describe?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die geforderte Qualität des Increments",
+          "en": "The required quality of the Increment",
+          "correct": true,
+          "explanation": {
+            "de": "Sie ist eine formale Beschreibung des Zustands, den das Increment erreichen muss.",
+            "en": "It is a formal description of the state the Increment must reach."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Reihenfolge der Product-Backlog-Einträge",
+          "en": "The order of the Product Backlog items",
+          "correct": false,
+          "explanation": {
+            "de": "Über die Reihenfolge entscheidet der Product Owner.",
+            "en": "The Product Owner decides on the order."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Aufgaben jedes einzelnen Developers",
+          "en": "The tasks of each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Ihre Aufgaben organisieren die Developers selbst.",
+            "en": "The Developers organize their tasks themselves."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Ziel des Sprints",
+          "en": "The objective of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist das Sprint Goal.",
+            "en": "This is the Sprint Goal."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
     }
   ]
 }

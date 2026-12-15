@@ -305,6 +305,194 @@
         }
       ],
       "source_section": "Scrum Events"
+    },
+    {
+      "id": "T16-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Nach drei Fehlern in der Produktion möchte das Team für alle künftige Arbeit einen Sicherheitsscan. Wohin gehört diese Regel?",
+        "en": "After three production bugs, the team wants a security scan for all future work. Where does this rule belong?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ins Product Goal",
+          "en": "In the Product Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Es beschreibt einen künftigen Zustand des Produkts, keine Qualitätsregeln.",
+            "en": "It describes a future state of the product, not quality rules."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ins Sprint Goal",
+          "en": "In the Sprint Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Es gilt nur für einen Sprint.",
+            "en": "It applies to one Sprint only."
+          }
+        },
+        {
+          "id": "C",
+          "de": "In die Akzeptanzkriterien eines Eintrags",
+          "en": "In the acceptance criteria of one item",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde die Regel nur für diesen einen Eintrag gelten.",
+            "en": "Then the rule would apply to this one item only."
+          }
+        },
+        {
+          "id": "D",
+          "de": "In die Definition of Done",
+          "en": "In the Definition of Done",
+          "correct": true,
+          "explanation": {
+            "de": "Sie gilt für jeden Eintrag. Die Retrospective ist ein guter Ort, um sie anzupassen.",
+            "en": "It applies to every item. The Retrospective is a good place to adapt it."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "In welchem Event betrachtet das Team seine Arbeitsweise statt des Produkts?",
+        "en": "In which event does the team look at its way of working instead of the product?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sprint Planning",
+          "en": "Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Dort entsteht der Plan für den kommenden Sprint.",
+            "en": "It creates the plan for the coming Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sprint Review",
+          "en": "Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Es betrachtet das Produkt gemeinsam mit wichtigen Stakeholdern.",
+            "en": "It looks at the product together with key stakeholders."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sprint Retrospective",
+          "en": "Sprint Retrospective",
+          "correct": true,
+          "explanation": {
+            "de": "Dort geht es um Qualität und Effektivität im Team.",
+            "en": "It is about quality and effectiveness in the team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Daily Scrum",
+          "en": "Daily Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Es prüft den Fortschritt zum Sprint Goal.",
+            "en": "It inspects the progress toward the Sprint Goal."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-09",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Was sollte mit den Verbesserungen geschehen, die am meisten bewirken?",
+        "en": "What should happen with the improvements that have the greatest effect?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie werden so bald wie möglich angegangen",
+          "en": "They are addressed as soon as possible",
+          "correct": true,
+          "explanation": {
+            "de": "Sie können auch ins Sprint Backlog des nächsten Sprints aufgenommen werden.",
+            "en": "They may also be added to the Sprint Backlog for the next Sprint."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Sie werden bis Jahresende gesammelt",
+          "en": "They are collected until the end of the year",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde das Team monatelang mit bekannten Problemen arbeiten.",
+            "en": "Then the team would keep working with known problems for months."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Sie gehen zur Freigabe an das Management",
+          "en": "They are sent to the management for approval",
+          "correct": false,
+          "explanation": {
+            "de": "Über seine Arbeitsweise bestimmt das Team selbst.",
+            "en": "The team manages its own way of working."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Scrum Master setzt sie allein um",
+          "en": "They are done by the Scrum Master alone",
+          "correct": false,
+          "explanation": {
+            "de": "Sich zu verbessern ist Aufgabe des ganzen Scrum Teams.",
+            "en": "Improving is a task for the whole Scrum Team."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
+    },
+    {
+      "id": "T16-10",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: In der Sprint Retrospective spricht das Team auch darüber, was gut gelaufen ist.",
+        "en": "True or false: In the Sprint Retrospective, the team also talks about what went well."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Es bespricht, was gut lief, welche Probleme es gab und wie sie gelöst oder nicht gelöst wurden.",
+            "en": "It discusses what went well, which problems it had and how they were or were not solved."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Es bespricht, was gut lief, welche Probleme es gab und wie sie gelöst oder nicht gelöst wurden.",
+            "en": "It discusses what went well, which problems it had and how they were or were not solved."
+          }
+        }
+      ],
+      "source_section": "Sprint Retrospective"
     }
   ]
 }

@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Jemand außerhalb des Teams möchte das Product Backlog ändern. Wie geht das?",
+        "en": "Someone outside the team wants to change the Product Backlog. How can this be done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Indem die Person den Eintrag direkt ganz oben einfügt",
+          "en": "By adding the item directly at the top",
+          "correct": false,
+          "explanation": {
+            "de": "Über die Reihenfolge entscheidet der Product Owner.",
+            "en": "The order is decided by the Product Owner."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Indem die Person den Scrum Master um Erlaubnis bittet",
+          "en": "By asking the Scrum Master for permission",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master entscheidet nicht über das Product Backlog.",
+            "en": "The Scrum Master does not decide about the Product Backlog."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Indem die Person die Stimmen von drei Abteilungen sammelt",
+          "en": "By collecting the votes of three departments",
+          "correct": false,
+          "explanation": {
+            "de": "Über das Product Backlog wird nicht abgestimmt.",
+            "en": "The Product Backlog is not decided by vote."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Indem die Person versucht, den Product Owner zu überzeugen",
+          "en": "By trying to convince the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Genau das empfiehlt der Scrum Guide.",
+            "en": "This is exactly what the Scrum Guide recommends."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-08",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Bei einem sehr großen Produkt kann ein Komitee der Product Owner sein.",
+        "en": "True or false: The Product Owner can be a committee if the product is very large."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner ist immer eine Person. Sie kann die Bedürfnisse vieler Stakeholder vertreten.",
+            "en": "The Product Owner is always one person. This person may represent the needs of many stakeholders."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Der Product Owner ist immer eine Person. Sie kann die Bedürfnisse vieler Stakeholder vertreten.",
+            "en": "The Product Owner is always one person. This person may represent the needs of many stakeholders."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-09",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wo sind die Entscheidungen des Product Owners für alle sichtbar?",
+        "en": "Where can everyone see the decisions of the Product Owner?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Im Protokoll des Daily Scrums",
+          "en": "In the minutes of the Daily Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum ist für die Developers, und Scrum verlangt kein Protokoll.",
+            "en": "The Daily Scrum is for the Developers, and Scrum requires no minutes."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Im Inhalt und in der Reihenfolge des Product Backlogs",
+          "en": "In the content and order of the Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Außerdem zeigen sie sich im Increment beim Sprint Review.",
+            "en": "They are also visible in the Increment at the Sprint Review."
+          }
+        },
+        {
+          "id": "C",
+          "de": "In einem wöchentlichen Bericht an das Management",
+          "en": "In a weekly report to the management",
+          "correct": false,
+          "explanation": {
+            "de": "Einen solchen Bericht verlangt Scrum nicht.",
+            "en": "Scrum does not require such a report."
+          }
+        },
+        {
+          "id": "D",
+          "de": "In der Definition of Done",
+          "en": "In the Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Sie beschreibt die Qualität des Increments.",
+            "en": "It describes the quality of the Increment."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
+    },
+    {
+      "id": "T8-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Das Marketing möchte eine neue Animation. Gleichzeitig können manche Nutzer ihr Auto bei Kälte nicht öffnen. Wonach sollte der Product Owner die Reihenfolge festlegen?",
+        "en": "Marketing wants a new animation. At the same time, some users cannot unlock their car in the cold. What should guide the Product Owner's order?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Danach, welcher Wunsch zuerst kam",
+          "en": "Which request came in first",
+          "correct": false,
+          "explanation": {
+            "de": "Das Datum eines Wunsches sagt nichts über seinen Wert aus.",
+            "en": "The date of a request says nothing about its value."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Danach, welche Abteilung wichtiger ist",
+          "en": "Which department is more important",
+          "correct": false,
+          "explanation": {
+            "de": "Es zählt das Produkt, nicht der Rang einer Abteilung.",
+            "en": "What matters is the product, not the rank of a department."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nach dem Wert für das Produkt",
+          "en": "The value for the product",
+          "correct": true,
+          "explanation": {
+            "de": "Der Product Owner ist dafür verantwortlich, den Wert zu maximieren. Eine defekte Hauptfunktion wiegt meist schwerer als eine Animation.",
+            "en": "The Product Owner is accountable for maximizing value. A broken main function usually matters more than an animation."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Danach, was am einfachsten umzusetzen ist",
+          "en": "Which item is the easiest to build",
+          "correct": false,
+          "explanation": {
+            "de": "Der Aufwand kann eine Rolle spielen, aber einfache Arbeit ist nicht automatisch wertvoll.",
+            "en": "Effort can play a part, but easy work is not automatically valuable."
+          }
+        }
+      ],
+      "source_section": "Product Owner"
     }
   ]
 }

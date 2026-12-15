@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wofür stehen die Artefakte von Scrum?",
+        "en": "What do Scrum's artifacts represent?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Für Termine oder Entscheidungen",
+          "en": "Meetings or decisions",
+          "correct": false,
+          "explanation": {
+            "de": "Termine sind Events, keine Artefakte.",
+            "en": "Meetings are events, not artifacts."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Für Arbeit oder Wert",
+          "en": "Work or value",
+          "correct": true,
+          "explanation": {
+            "de": "Product Backlog und Sprint Backlog zeigen Arbeit, das Increment zeigt Wert.",
+            "en": "The Product Backlog and Sprint Backlog show work, the Increment shows value."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Für Personen oder Abteilungen",
+          "en": "People or departments",
+          "correct": false,
+          "explanation": {
+            "de": "Personen beschreibt Scrum über Verantwortlichkeiten.",
+            "en": "Scrum describes people through accountabilities."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Für Kosten oder Termine",
+          "en": "Costs or deadlines",
+          "correct": false,
+          "explanation": {
+            "de": "Beides kann wichtig sein, dafür sind die Artefakte aber nicht gemacht.",
+            "en": "Both can matter, but the artifacts are not made for them."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Was sollen die Scrum-Artefakte maximieren?",
+        "en": "What are the Scrum artifacts designed to maximize?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Anzahl der Dokumente",
+          "en": "The number of documents",
+          "correct": false,
+          "explanation": {
+            "de": "Mehr Papier macht die Arbeit nicht klarer.",
+            "en": "More paper does not make the work clearer."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Kontrolle durch das Management",
+          "en": "Control by the management",
+          "correct": false,
+          "explanation": {
+            "de": "Die Artefakte helfen allen, nicht nur Führungskräften.",
+            "en": "The artifacts help everyone, not only managers."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Tempo der Developers",
+          "en": "The speed of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Tempo ist nicht der Zweck der Artefakte.",
+            "en": "Speed is not the purpose of the artifacts."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Transparenz wichtiger Informationen",
+          "en": "The transparency of key information",
+          "correct": true,
+          "explanation": {
+            "de": "So haben alle, die sie prüfen, dieselbe Grundlage für Anpassungen.",
+            "en": "Everyone who inspects them then has the same basis for adaptation."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-09",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Das Product Backlog ist „emergent“. Was bedeutet das?",
+        "en": "The Product Backlog is \"emergent\". What does this mean?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ändert sich laufend, wenn man mehr lernt",
+          "en": "It keeps changing as more is learned",
+          "correct": true,
+          "explanation": {
+            "de": "Es besteht so lange wie das Produkt und ist nie vollständig.",
+            "en": "It exists as long as the product does and is never complete."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es enthält nur dringende Arbeit",
+          "en": "It only contains urgent work",
+          "correct": false,
+          "explanation": {
+            "de": "Emergent bedeutet nicht dringend.",
+            "en": "Emergent does not mean urgent."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es wird einmal am Anfang geschrieben",
+          "en": "It is written once at the start",
+          "correct": false,
+          "explanation": {
+            "de": "Das wäre das Gegenteil von emergent.",
+            "en": "That would be the opposite of emergent."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es wird vom Management erstellt",
+          "en": "It is created by the management",
+          "correct": false,
+          "explanation": {
+            "de": "Für das Product Backlog ist der Product Owner verantwortlich.",
+            "en": "The Product Owner is accountable for the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T17-10",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Weil jedes Artefakt ein Commitment hat, gibt es in Scrum sechs Artefakte.",
+        "en": "True or false: Because each artifact has a commitment, Scrum has six artifacts."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Es gibt drei Artefakte. Ein Commitment ist Teil seines Artefakts und kein eigenes Artefakt.",
+            "en": "There are three artifacts. A commitment is part of its artifact and not an artifact of its own."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Es gibt drei Artefakte. Ein Commitment ist Teil seines Artefakts und kein eigenes Artefakt.",
+            "en": "There are three artifacts. A commitment is part of its artifact and not an artifact of its own."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
     }
   ]
 }

@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Mit wem verhandeln die Developers während des Sprints den Umfang neu?",
+        "en": "With whom do the Developers renegotiate the scope during the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Mit dem Product Owner",
+          "en": "With the Product Owner",
+          "correct": true,
+          "explanation": {
+            "de": "Der Umfang darf geklärt und neu verhandelt werden, wenn man mehr weiß.",
+            "en": "Scope may be clarified and renegotiated as more is learned."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Mit dem Scrum Master",
+          "en": "With the Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master kann das Gespräch unterstützen, entscheidet aber nicht über den Umfang.",
+            "en": "The Scrum Master can help with the conversation but does not decide on the scope."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Mit den Stakeholdern",
+          "en": "With the stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Stakeholder bringen ihre Wünsche zum Product Owner.",
+            "en": "Stakeholders bring their wishes to the Product Owner."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Mit niemandem, der Umfang steht fest",
+          "en": "With nobody, the scope is fixed",
+          "correct": false,
+          "explanation": {
+            "de": "Fest ist das Sprint Goal, nicht der genaue Umfang.",
+            "en": "The Sprint Goal is fixed, the exact scope is not."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Während des Sprints schlägt jemand eine Änderung vor, die das Sprint Goal gefährden würde. Was gilt?",
+        "en": "During the Sprint, someone suggests a change that would put the Sprint Goal in danger. What applies?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Änderung erfolgt, wenn eine Führungskraft sie verlangt",
+          "en": "The change is made if a manager asks for it",
+          "correct": false,
+          "explanation": {
+            "de": "Die Regel gilt unabhängig davon, wer fragt.",
+            "en": "The rule applies no matter who asks."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Sprint wird für die Änderung verlängert",
+          "en": "The Sprint is extended to fit the change in",
+          "correct": false,
+          "explanation": {
+            "de": "Die Länge eines Sprints steht fest.",
+            "en": "The length of a Sprint is fixed."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Änderung erfolgt nicht in diesem Sprint",
+          "en": "The change is not made in this Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Sie kann ins Product Backlog kommen und später betrachtet werden.",
+            "en": "It can go into the Product Backlog and be considered later."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Änderung ersetzt das Sprint Goal",
+          "en": "The change replaces the Sprint Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Goal ändert sich während des Sprints nicht.",
+            "en": "The Sprint Goal does not change during the Sprint."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-09",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Kürzere Sprints können mehr Lernzyklen schaffen und das Risiko auf einen kürzeren Zeitraum begrenzen.",
+        "en": "True or false: Shorter Sprints can create more learning cycles and limit the risk to a shorter period."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Eine falsche Richtung fällt früher auf, dadurch gehen weniger Kosten und Aufwand verloren.",
+            "en": "A wrong direction is noticed earlier, so less cost and effort is lost."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Eine falsche Richtung fällt früher auf, dadurch gehen weniger Kosten und Aufwand verloren.",
+            "en": "A wrong direction is noticed earlier, so less cost and effort is lost."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
+    },
+    {
+      "id": "T12-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Die Zeit wird knapp. Jemand schlägt vor, die automatisierten Tests in diesem Sprint wegzulassen. Welche Regel spricht dagegen?",
+        "en": "Time is running out. Someone suggests leaving out the automated tests for this Sprint. Which rule speaks against it?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Product Backlog wird nach Bedarf verfeinert",
+          "en": "The Product Backlog is refined as needed",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Regel betrifft die Vorbereitung künftiger Arbeit.",
+            "en": "This rule is about preparing future work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Qualität nimmt nicht ab",
+          "en": "Quality does not decrease",
+          "correct": true,
+          "explanation": {
+            "de": "Bei Zeitmangel spricht das Team über den Umfang, nicht über weniger Qualität.",
+            "en": "If time is short, the team talks about the scope, not about less quality."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Umfang darf neu verhandelt werden",
+          "en": "The scope may be renegotiated",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist der richtige Weg bei Zeitmangel, verbietet aber nicht das Weglassen von Tests.",
+            "en": "This is the right way to deal with a lack of time, but it does not forbid skipping tests."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein Sprint dauert höchstens einen Monat",
+          "en": "A Sprint lasts one month or less",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Regel bestimmt die Länge, nicht die Qualität.",
+            "en": "This rule sets the length, not the quality."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
     }
   ]
 }

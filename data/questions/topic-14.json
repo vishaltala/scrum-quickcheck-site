@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-07",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Die Developers dürfen ihren Plan nur im Daily Scrum ändern.",
+        "en": "True or false: The Developers may only change their plan during the Daily Scrum."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Sie treffen sich oft im Laufe des Tages für genauere Gespräche und können den Plan jederzeit anpassen.",
+            "en": "They often meet during the day for detailed discussions and can adapt the plan at any time."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Sie treffen sich oft im Laufe des Tages für genauere Gespräche und können den Plan jederzeit anpassen.",
+            "en": "They often meet during the day for detailed discussions and can adapt the plan at any time."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wann und wo findet das Daily Scrum statt?",
+        "en": "When and where does the Daily Scrum take place?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Jeden Tag zu einer neuen Zeit, wenn alle frei sind",
+          "en": "At a new time each day, when everyone is free",
+          "correct": false,
+          "explanation": {
+            "de": "Eine feste Zeit verringert die Komplexität.",
+            "en": "A fixed time reduces complexity."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Montags und donnerstags im Besprechungsraum",
+          "en": "On Mondays and Thursdays in the meeting room",
+          "correct": false,
+          "explanation": {
+            "de": "Es findet an jedem Arbeitstag des Sprints statt.",
+            "en": "It takes place on every working day of the Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "An jedem Arbeitstag zur selben Zeit am selben Ort",
+          "en": "Every working day at the same time and place",
+          "correct": true,
+          "explanation": {
+            "de": "Das hält es für die Developers einfach.",
+            "en": "This keeps it simple for the Developers."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur an Tagen mit offenen Problemen",
+          "en": "Only on days with open problems",
+          "correct": false,
+          "explanation": {
+            "de": "Der Fortschritt zum Sprint Goal wird jeden Tag geprüft.",
+            "en": "Progress toward the Sprint Goal is inspected every day."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-09",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wer entscheidet, wie das Daily Scrum aufgebaut ist?",
+        "en": "Who decides how the Daily Scrum is structured?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Scrum Master",
+          "en": "The Scrum Master",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master sorgt dafür, dass es stattfindet, bestimmt aber nicht den Aufbau.",
+            "en": "The Scrum Master makes sure it takes place but does not decide on the structure."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers",
+          "en": "The Developers",
+          "correct": true,
+          "explanation": {
+            "de": "Sie können jeden Aufbau wählen, der den Fortschritt zum Sprint Goal in den Mittelpunkt stellt.",
+            "en": "They can choose any structure that focuses on progress toward the Sprint Goal."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Product Owner",
+          "en": "The Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Das Event gehört den Developers.",
+            "en": "The event belongs to the Developers."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Scrum Guide mit drei festen Fragen",
+          "en": "The Scrum Guide, with three fixed questions",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide 2020 enthält diese Fragen nicht mehr.",
+            "en": "The 2020 Scrum Guide no longer contains these questions."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
+    },
+    {
+      "id": "T14-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Was sollten die Developers am Ende des Daily Scrums haben?",
+        "en": "What should the Developers have at the end of the Daily Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Einen Statusbericht für das Management",
+          "en": "A status report for the management",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum ist kein Berichtstermin.",
+            "en": "The Daily Scrum is not a reporting meeting."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ein neues Sprint Goal",
+          "en": "A new Sprint Goal",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Goal bleibt während des Sprints gleich.",
+            "en": "The Sprint Goal stays the same during the Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Eine Liste der geleisteten Stunden",
+          "en": "A list of hours worked",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeitsstunden sagen nichts über den Fortschritt zum Ziel aus.",
+            "en": "Working hours say nothing about progress toward the goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Einen umsetzbaren Plan für den nächsten Arbeitstag",
+          "en": "An actionable plan for the next working day",
+          "correct": true,
+          "explanation": {
+            "de": "Das schafft Fokus und stärkt das Selbstmanagement.",
+            "en": "This creates focus and improves self-management."
+          }
+        }
+      ],
+      "source_section": "Daily Scrum"
     }
   ]
 }

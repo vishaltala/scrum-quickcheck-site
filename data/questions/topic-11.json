@@ -295,6 +295,194 @@
         }
       ],
       "source_section": "Scrum Events"
+    },
+    {
+      "id": "T11-07",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Wie viele Events definiert Scrum, wenn man den Sprint mitzählt?",
+        "en": "How many events does Scrum define, including the Sprint itself?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Drei",
+          "en": "Three",
+          "correct": false,
+          "explanation": {
+            "de": "Drei ist die Zahl der Artefakte.",
+            "en": "Three is the number of artifacts."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Vier",
+          "en": "Four",
+          "correct": false,
+          "explanation": {
+            "de": "Innerhalb des Sprints gibt es vier Events. Der Sprint selbst ist das fünfte.",
+            "en": "There are four events within the Sprint. The Sprint itself is the fifth."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Fünf",
+          "en": "Five",
+          "correct": true,
+          "explanation": {
+            "de": "Sprint, Sprint Planning, Daily Scrum, Sprint Review und Sprint Retrospective.",
+            "en": "The Sprint, Sprint Planning, the Daily Scrum, the Sprint Review and the Sprint Retrospective."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Sechs",
+          "en": "Six",
+          "correct": false,
+          "explanation": {
+            "de": "Refinement wird manchmal als sechstes Event gezählt, ist aber eine fortlaufende Aktivität.",
+            "en": "Refinement is sometimes counted as a sixth event, but it is an ongoing activity."
+          }
+        }
+      ],
+      "source_section": "Scrum Events"
+    },
+    {
+      "id": "T11-08",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Was ist jedes Event in Scrum?",
+        "en": "What is every event in Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Statusbericht an das Management",
+          "en": "A status report to the management",
+          "correct": false,
+          "explanation": {
+            "de": "Events sind Arbeitstreffen für die Beteiligten, keine Berichte.",
+            "en": "Events are working meetings for those involved, not reports."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Eine formelle Gelegenheit zur Überprüfung und Anpassung",
+          "en": "A formal opportunity to inspect and adapt",
+          "correct": true,
+          "explanation": {
+            "de": "Überprüft und angepasst werden die Scrum-Artefakte.",
+            "en": "What is inspected and adapted are the Scrum artifacts."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ein freiwilliger Termin für größere Teams",
+          "en": "An optional meeting for larger teams",
+          "correct": false,
+          "explanation": {
+            "de": "Alle Events gehören zu Scrum, bei jeder Teamgröße.",
+            "en": "All events belong to Scrum, for every team size."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein Freigabeschritt vor der nächsten Phase",
+          "en": "An approval step before the next phase",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum kennt keine Phasen mit Freigaben.",
+            "en": "Scrum has no phases with approvals."
+          }
+        }
+      ],
+      "source_section": "Scrum Events"
+    },
+    {
+      "id": "T11-09",
+      "type": "true_false",
+      "use": "practice",
+      "question": {
+        "de": "Richtig oder falsch: Das Sprint Planning darf früher enden, wenn sein Zweck erreicht ist.",
+        "en": "True or false: Sprint Planning may end early if its purpose has been reached."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Eine Timebox legt die Höchstdauer eines Events fest, keine Mindestdauer.",
+            "en": "A timebox sets the maximum length of an event, not a minimum."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Timebox legt die Höchstdauer eines Events fest, keine Mindestdauer.",
+            "en": "A timebox sets the maximum length of an event, not a minimum."
+          }
+        }
+      ],
+      "source_section": "Scrum Events"
+    },
+    {
+      "id": "T11-10",
+      "type": "single_choice",
+      "use": "practice",
+      "question": {
+        "de": "Ein Team möchte alle offenen Fehler vor der Veröffentlichung in einem eigenen „Hardening Sprint“ beheben. Warum passt das nicht zu Scrum?",
+        "en": "A team wants to fix all open bugs in a special \"hardening Sprint\" before the release. Why does this not fit Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur der Scrum Master darf einen solchen Sprint planen",
+          "en": "Only the Scrum Master may plan such a Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum kennt keine Sondersprints, egal, wer sie plant.",
+            "en": "Scrum has no special Sprints, no matter who plans them."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Fehler muss ein eigenes Team beheben",
+          "en": "Bugs must be fixed by a separate team",
+          "correct": false,
+          "explanation": {
+            "de": "Das Scrum Team ist für die Qualität seines Produkts verantwortlich.",
+            "en": "The Scrum Team is responsible for the quality of its product."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Fehler dürfen erst nach der Veröffentlichung behoben werden",
+          "en": "Bugs may only be fixed after the release",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit mit bekannten Fehlern wäre meist nicht einmal fertig.",
+            "en": "Work with known defects would usually not even be done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Qualität gehört zu jedem Sprint",
+          "en": "Quality is part of every Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "Jedes Increment muss die Definition of Done erfüllen.",
+            "en": "Every Increment has to meet the Definition of Done."
+          }
+        }
+      ],
+      "source_section": "The Sprint"
     }
   ]
 }

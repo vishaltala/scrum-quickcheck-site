@@ -212,7 +212,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-05",
@@ -355,7 +356,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-08",
@@ -508,7 +510,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-11",
@@ -559,7 +562,8 @@
           }
         }
       ],
-      "source_section": "Adaptation"
+      "source_section": "Adaptation",
+      "use": "exam"
     },
     {
       "id": "T5-12",
@@ -692,7 +696,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-15",
@@ -743,7 +748,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-16",
