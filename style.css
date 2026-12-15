@@ -71,6 +71,7 @@ main { width: 100%; max-width: 1240px; margin: 0 auto; padding: 32px 24px 64px; 
 .site-header nav a { color: var(--ink); text-decoration: none; font-weight: 600; padding: 8px 12px; border-radius: 8px; }
 .site-header nav a:hover { background: var(--blue-soft); }
 .site-header nav a[aria-current] { color: var(--blue); background: var(--blue-soft); }
+.site-language { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
 
 .site-footer { border-top: 1px solid var(--line); background: var(--white); padding: 24px; color: var(--muted); font-size: 14px; text-align: center; }
 
@@ -331,6 +332,7 @@ dialog h2 { margin-bottom: 8px; }
 /* Smaller screens */
 
 @media (max-width: 1000px) {
+    .site-language { flex-direction: column; align-items: flex-end; gap: 4px; font-size: 13px; }
     .player-layout, .exam-layout { grid-template-columns: minmax(0, 1fr); }
     .player-side { position: static; max-height: none; }
     .player-side h2 { display: none; }

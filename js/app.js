@@ -256,9 +256,11 @@ function header() {
 }
 
 function languageSwitch() {
-    return h("div", { class: "segmented", role: "group", "aria-label": t("siteLanguage") },
-        [["de", "Deutsch"], ["en", "English"]].map(([code, name]) =>
-            h("button", { type: "button", lang: code, "aria-pressed": String(lang === code), onclick: () => setLang(code) }, name)));
+    return h("div", { class: "site-language" },
+        h("span", { id: "site-language-label" }, t("siteLanguage")),
+        h("div", { class: "segmented", role: "group", "aria-labelledby": "site-language-label" },
+            [["de", "Deutsch"], ["en", "English"]].map(([code, name]) =>
+                h("button", { type: "button", lang: code, "aria-pressed": String(lang === code), onclick: () => setLang(code) }, name))));
 }
 
 function footer(course) {
