@@ -415,14 +415,15 @@ dialog h2 { margin-bottom: 8px; }
 
 .progress-stats {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
-    margin-bottom: 28px;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
 }
+
+.progress-stats + .chapter-progress { margin-top: 28px; }
 
 .progress-stat {
     background: var(--blue-soft);
-    padding: 18px;
+    padding: 16px 14px;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
@@ -437,6 +438,7 @@ dialog h2 { margin-bottom: 8px; }
 }
 
 .progress-stat strong {
+    margin-top: auto;   /* numbers stay on one line when a label wraps */
     font-size: 28px;
     color: var(--blue);
 }
@@ -460,6 +462,12 @@ dialog h2 { margin-bottom: 8px; }
 
 .learning-dashboard .fine {
     margin-top: 20px;
+}
+
+@media (max-width: 1100px) {
+    .progress-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 760px) {
@@ -576,29 +584,6 @@ dialog h2 { margin-bottom: 8px; }
 
 @media (max-width: 400px) {
     .achievement-grid {
-        grid-template-columns: 1fr;
-    }
-}
-/* Learning and Exam Dashboard */
-.dual-progress-dashboard {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    margin-bottom: 24px;
-}
-
-.dual-progress-dashboard .progress-column {
-    min-width: 0;
-}
-
-.dual-progress-dashboard .progress-stats {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-}
-
-@media (max-width: 768px) {
-    .dual-progress-dashboard {
         grid-template-columns: 1fr;
     }
 }
