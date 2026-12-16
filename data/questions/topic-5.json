@@ -300,8 +300,8 @@
           "en": "Simplicity",
           "correct": false,
           "explanation": {
-            "de": "Einfachheit ist ein Wert von Extreme Programming.",
-            "en": "Simplicity is a value of Extreme Programming."
+            "de": "Einfachheit ist keiner der fünf im Scrum Guide 2020 genannten Werte.",
+            "en": "Simplicity is not one of the five values listed in the Scrum Guide 2020."
           }
         }
       ],
@@ -351,8 +351,8 @@
           "en": "It grows when the values are lived and the pillars come to life.",
           "correct": true,
           "explanation": {
-            "de": "Vertrauen ist das Ergebnis, nicht der Ausgangspunkt.",
-            "en": "Trust is the result, not the starting point."
+            "de": "Gelebte Scrum-Werte und wirksame empirische Säulen fördern den Aufbau von Vertrauen.",
+            "en": "Living the Scrum values and effective empirical pillars help build trust."
           }
         }
       ],
@@ -569,8 +569,8 @@
       "id": "T5-12",
       "type": "single_choice",
       "question": {
-        "de": "In einem Team spricht niemand Probleme an, weil Offenheit fehlt. Welche Säule wird zuerst beschädigt?",
-        "en": "Nobody in a team shares problems because openness is missing. Which pillar is damaged first?"
+        "de": "In einem Team werden relevante Probleme nicht mitgeteilt, weil Offenheit fehlt. Welche empirische Säule ist am unmittelbarsten betroffen?",
+        "en": "Relevant problems in a team are not communicated because openness is missing. Which empirical pillar is most directly affected?"
       },
       "options": [
         {
@@ -579,8 +579,8 @@
           "en": "Adaptation",
           "correct": false,
           "explanation": {
-            "de": "Die Anpassung leidet erst später als Folge davon.",
-            "en": "Adaptation suffers later, as a consequence."
+            "de": "Mangelnde Transparenz kann auch notwendige Anpassungen erschweren. Das unmittelbare Problem sind die nicht mitgeteilten Informationen.",
+            "en": "Low transparency can also hinder necessary adaptation. The most direct issue is the information not being shared."
           }
         },
         {
@@ -589,8 +589,8 @@
           "en": "Transparency",
           "correct": true,
           "explanation": {
-            "de": "Was niemand anspricht, bleibt unsichtbar.",
-            "en": "What nobody talks about stays invisible."
+            "de": "Wenn relevante Herausforderungen nicht mitgeteilt werden, kann der wahrgenommene Arbeitsstand unvollständig sein.",
+            "en": "If relevant challenges are not communicated, the perceived state of the work may be incomplete."
           }
         },
         {
@@ -703,24 +703,24 @@
       "id": "T5-15",
       "type": "single_choice",
       "question": {
-        "de": "Einfachheit und Feedback klingen wie Scrum-Werte. Woher stammen sie tatsächlich?",
-        "en": "Simplicity and feedback sound like Scrum values. Where do they actually come from?"
+        "de": "Wie sind Einfachheit und Feedback im Verhältnis zu den fünf Scrum-Werten nach dem Scrum Guide 2020 einzuordnen?",
+        "en": "How do simplicity and feedback relate to the five Scrum values according to the 2020 Scrum Guide?"
       },
       "options": [
         {
           "id": "A",
-          "de": "Aus dem Scrum Guide 2017",
-          "en": "From the Scrum Guide 2017",
+          "de": "Sie ersetzen Commitment und Fokus.",
+          "en": "They replace Commitment and Focus.",
           "correct": false,
           "explanation": {
-            "de": "Die Ausgabe von 2017 nennt dieselben fünf Werte wie die von 2020.",
-            "en": "The 2017 edition lists the same five values as the 2020 edition."
+            "de": "Commitment und Fokus sind ausdrücklich unter den fünf Scrum-Werten aufgeführt.",
+            "en": "Commitment and Focus are explicitly listed among the five Scrum values."
           }
         },
         {
           "id": "B",
-          "de": "Aus den drei Säulen der Empirie",
-          "en": "From the three pillars of empiricism",
+          "de": "Sie sind zwei der drei empirischen Säulen.",
+          "en": "They are two of the three empirical pillars.",
           "correct": false,
           "explanation": {
             "de": "Die Säulen sind Transparenz, Überprüfung und Anpassung.",
@@ -729,18 +729,18 @@
         },
         {
           "id": "C",
-          "de": "Aus Extreme Programming",
-          "en": "From Extreme Programming",
+          "de": "Sie können hilfreiche Konzepte sein, sind aber nicht zwei der fünf Scrum-Werte.",
+          "en": "They may be useful concepts, but they are not two of the five Scrum values.",
           "correct": true,
           "explanation": {
-            "de": "Extreme Programming führt beide unter seinen eigenen Werten auf.",
-            "en": "Extreme Programming lists both among its own values."
+            "de": "Die fünf Scrum-Werte sind Commitment, Fokus, Offenheit, Respekt und Mut.",
+            "en": "The five Scrum values are Commitment, Focus, Openness, Respect, and Courage."
           }
         },
         {
           "id": "D",
-          "de": "Aus der Definition of Done",
-          "en": "From the Definition of Done",
+          "de": "Sie sind die beiden Commitments des Increments.",
+          "en": "They are the two commitments of the Increment.",
           "correct": false,
           "explanation": {
             "de": "Die Definition of Done beschreibt die geforderte Qualität des Increments.",
@@ -808,8 +808,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Das Management veröffentlicht eine Rangliste aller Scrum Teams nach Velocity. Bald schätzen die Teams ihre Einträge höher. Was ist die direkteste Folge?",
-        "en": "Management publishes a ranking of all Scrum Teams by velocity. Soon the teams estimate their items higher. What is the most direct consequence?"
+        "de": "Das Management veröffentlicht eine Rangliste aller Scrum Teams nach Velocity. Um besser dazustehen, erhöhen Teams ihre Schätzungen ohne entsprechenden Mehraufwand. Was ist die direkteste Folge?",
+        "en": "Management publishes a ranking of all Scrum Teams by velocity. Teams inflate their estimates without a corresponding increase in effort to rank higher. What is the most direct consequence?"
       },
       "options": [
         {
@@ -861,8 +861,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Ein Team hält alle Regeln von Scrum ein, trotzdem kommen ernste Probleme erst nach der Veröffentlichung ans Licht. Welche Erklärung passt am besten zum Scrum Guide 2020?",
-        "en": "A team follows all rules of Scrum, yet serious problems only come to light after the release. Which explanation fits the Scrum Guide 2020 best?"
+        "de": "Ein Team führt alle Scrum Events durch. Ernsthafte bekannte Probleme werden jedoch aus Angst vor Kritik nicht offen angesprochen und erst nach der Veröffentlichung für Stakeholder sichtbar. Welche Erklärung passt am besten zum Scrum Guide 2020?",
+        "en": "A team holds all Scrum events. However, known serious problems are not openly discussed for fear of criticism and become visible to stakeholders only after release. Which explanation best fits the Scrum Guide 2020?"
       },
       "options": [
         {
@@ -891,8 +891,8 @@
           "en": "Scrum is not suitable for products with a release",
           "correct": false,
           "explanation": {
-            "de": "Increments können in Scrum jederzeit veröffentlicht werden.",
-            "en": "Increments can be released at any time in Scrum."
+            "de": "Ein Done-Increment kann bereits vor Sprintende ausgeliefert werden. Scrum ist daher mit Veröffentlichungen vereinbar.",
+            "en": "A Done Increment may be delivered before the Sprint ends. Scrum is therefore compatible with releases."
           }
         },
         {

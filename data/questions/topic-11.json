@@ -136,8 +136,8 @@
           "en": "It ends as planned",
           "correct": true,
           "explanation": {
-            "de": "Nicht fertige Arbeit kommt zurück ins Product Backlog.",
-            "en": "Unfinished work returns to the Product Backlog."
+            "de": "Product Backlog Items, die die Definition of Done nicht erfüllen, gehen zur künftigen Berücksichtigung ins Product Backlog zurück.",
+            "en": "Product Backlog items that do not meet the Definition of Done return to the Product Backlog for future consideration."
           }
         }
       ],
@@ -167,8 +167,8 @@
           "en": "After the stakeholders have approved the Increment",
           "correct": false,
           "explanation": {
-            "de": "Eine solche Abnahme gibt es in Scrum nicht.",
-            "en": "Scrum has no such approval."
+            "de": "Eine Stakeholder-Abnahme ist keine Voraussetzung für den Beginn des nächsten Sprints.",
+            "en": "Stakeholder approval is not a prerequisite for the start of the next Sprint."
           }
         },
         {
@@ -361,8 +361,8 @@
           "en": "A status report to the management",
           "correct": false,
           "explanation": {
-            "de": "Events sind Arbeitstreffen für die Beteiligten, keine Berichte.",
-            "en": "Events are working meetings for those involved, not reports."
+            "de": "Events schaffen Gelegenheiten zur Inspektion und Anpassung. Der Sprint enthält die übrigen Events.",
+            "en": "Events create opportunities for inspection and adaptation. The Sprint contains the other events."
           }
         },
         {
@@ -433,8 +433,8 @@
       "id": "T11-10",
       "type": "single_choice",
       "question": {
-        "de": "Ein Team möchte alle offenen Fehler vor der Veröffentlichung in einem eigenen „Hardening Sprint“ beheben. Warum passt das nicht zu Scrum?",
-        "en": "A team wants to fix all open bugs in a special \"hardening Sprint\" before the release. Why does this not fit Scrum?"
+        "de": "Ein Team erklärt Increments als fertig, verschiebt aber für die Definition of Done erforderliche Fehlerbehebungen in einen späteren „Hardening Sprint“. Warum passt das nicht zu Scrum?",
+        "en": "A team declares Increments done but defers bug fixes required by the Definition of Done to a later “hardening Sprint”. Why does this not fit Scrum?"
       },
       "options": [
         {
@@ -463,8 +463,8 @@
           "en": "Bugs may only be fixed after the release",
           "correct": false,
           "explanation": {
-            "de": "Arbeit mit bekannten Fehlern wäre meist nicht einmal fertig.",
-            "en": "Work with known defects would usually not even be done."
+            "de": "Fehlerbehebungen, die für die Definition of Done erforderlich sind, dürfen nicht auf die Zeit nach der Fertigmeldung verschoben werden.",
+            "en": "Bug fixes required by the Definition of Done cannot be deferred until after declaring the work done."
           }
         },
         {
@@ -579,8 +579,8 @@
           "en": "The Sprint Review is replaced by an extra release",
           "correct": false,
           "explanation": {
-            "de": "Kein Event entfällt. Veröffentlichen kann man ohnehin jederzeit.",
-            "en": "No event is dropped. A release is possible at any time anyway."
+            "de": "Das Sprint Review bleibt vorgesehen. Ein nutzbares Increment, das die Definition of Done erfüllt, kann schon vor dem Ende des Sprints geliefert werden.",
+            "en": "The Sprint Review remains required. A usable Increment meeting the Definition of Done may be delivered before the Sprint ends."
           }
         }
       ],

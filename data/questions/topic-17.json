@@ -116,8 +116,8 @@
           "en": "It is the single source of work for the Scrum Team",
           "correct": true,
           "explanation": {
-            "de": "Es gibt keine Nebenlisten.",
-            "en": "There are no side lists."
+            "de": "Alle für die Produktverbesserung nötige Arbeit hat eine gemeinsame Quelle. Unterschiedliche Ansichten oder Werkzeuge, die dieselbe Arbeit transparent machen, sind nicht ausgeschlossen.",
+            "en": "All work needed to improve the product has a single source. Different views or tools that make the same work transparent are not excluded."
           }
         },
         {
@@ -147,8 +147,8 @@
       "id": "T17-04",
       "type": "single_choice",
       "question": {
-        "de": "Dringende Bugs stehen in einer Tabelle, kleine Wünsche kommen per E-Mail. Was ist das Hauptproblem?",
-        "en": "Urgent bugs are kept in a spreadsheet and small requests arrive by email. What is the main problem?"
+        "de": "Dringende Bugs stehen nur in einer separaten Tabelle, kleine Wünsche nur in E-Mails. Beide werden nicht im gemeinsamen Product Backlog berücksichtigt. Was ist das Hauptproblem?",
+        "en": "Urgent bugs are kept only in a separate spreadsheet and small requests only in emails. Neither is reflected in the shared Product Backlog. What is the main problem?"
       },
       "options": [
         {
@@ -167,8 +167,8 @@
           "en": "Nobody can see the real order of all the work",
           "correct": true,
           "explanation": {
-            "de": "Mehrere Listen zerstören die Transparenz. Alle Arbeit gehört in ein Product Backlog.",
-            "en": "Several lists destroy transparency. All work belongs in one Product Backlog."
+            "de": "Unabhängige Arbeitslisten ohne gemeinsame Ordnung beeinträchtigen die Transparenz. Das Product Backlog ist die einzige Quelle der Produktarbeit.",
+            "en": "Independent work lists without shared ordering undermine transparency. The Product Backlog is the single source of product work."
           }
         },
         {
@@ -238,8 +238,8 @@
           "en": "When the management has approved it",
           "correct": false,
           "explanation": {
-            "de": "Eine solche Genehmigung gibt es in Scrum nicht.",
-            "en": "Scrum has no such approval."
+            "de": "Der Guide verlangt für die Auswahl keine Management-Genehmigung, sondern dass ein Eintrag innerhalb eines Sprints Done werden kann.",
+            "en": "The Guide does not require management approval for selection; it describes readiness as an item being able to be Done within one Sprint."
           }
         }
       ],
@@ -486,8 +486,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Zwei Stakeholder sehen sich dasselbe Product Backlog an und ziehen völlig verschiedene Schlüsse, was als Nächstes kommt. Was muss besser werden?",
-        "en": "Two stakeholders look at the same Product Backlog and come to completely different conclusions about what comes next. What needs to improve?"
+        "de": "Zwei Stakeholder sehen dasselbe Product Backlog, können aber Reihenfolge und Bedeutung der Einträge nicht einheitlich nachvollziehen. Was muss besser werden?",
+        "en": "Two stakeholders see the same Product Backlog but cannot consistently understand the order and meaning of the items. What needs to improve?"
       },
       "options": [
         {

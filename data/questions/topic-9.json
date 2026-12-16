@@ -116,8 +116,8 @@
           "en": "Do the task personally so that it gets finished quickly",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Master nimmt dem Team seine Arbeit nicht ab.",
-            "en": "The Scrum Master does not solve the team's work for it."
+            "de": "Hier sollte der Scrum Master die Developers befähigen, selbst über die Aufgabenverteilung zu entscheiden. Mitarbeit ist nicht grundsätzlich ausgeschlossen.",
+            "en": "Here the Scrum Master should enable the Developers to decide how to distribute work themselves. Contributing to the work is not prohibited."
           }
         },
         {
@@ -157,8 +157,8 @@
           "en": "Cause the removal of the impediment, for example by talking to that department",
           "correct": true,
           "explanation": {
-            "de": "Das Team kann das nicht allein lösen, deshalb hilft der Scrum Master bei der Klärung.",
-            "en": "The team cannot solve this alone, so the Scrum Master helps to get it resolved."
+            "de": "Der Scrum Master hilft, das Hindernis zu beseitigen, und unterstützt bei Bedarf die Zusammenarbeit mit der anderen Abteilung.",
+            "en": "The Scrum Master helps cause the removal of the impediment and supports collaboration with the other department when needed."
           }
         },
         {
@@ -279,8 +279,8 @@
           "en": "The Product Owner decides, because it affects value",
           "correct": false,
           "explanation": {
-            "de": "Der Product Owner entscheidet über Was und Warum, nicht über das Wie.",
-            "en": "The Product Owner decides what and why, not how."
+            "de": "Der Product Owner verantwortet den Produktwert. Die konkrete Umsetzung der Arbeit liegt bei den Developers; sie können den PO zu Wertabwägungen einbeziehen.",
+            "en": "The Product Owner is accountable for product value. The Developers determine how to do the work and may involve the PO in value trade-offs."
           }
         },
         {
@@ -391,8 +391,8 @@
           "en": "Checking how many hours each Developer works",
           "correct": false,
           "explanation": {
-            "de": "Die Kontrolle von Arbeitsstunden gehört nicht zu Scrum.",
-            "en": "Control of working hours is not part of Scrum."
+            "de": "Die Kontrolle individueller Arbeitsstunden ist keine im Scrum Guide 2020 definierte Aufgabe des Scrum Masters.",
+            "en": "Monitoring individual working hours is not a Scrum Master duty defined in the Scrum Guide 2020."
           }
         }
       ],
@@ -433,8 +433,8 @@
       "id": "T9-10",
       "type": "single_choice",
       "question": {
-        "de": "Das Sprint Review dauert regelmäßig eine Stunde länger als seine Timebox. Was sollte der Scrum Master tun?",
-        "en": "The Sprint Review regularly runs an hour over its timebox. What should the Scrum Master do?"
+        "de": "In einem einmonatigen Sprint dauert das Sprint Review regelmäßig fünf Stunden und überschreitet damit seine maximale Timebox. Was sollte der Scrum Master tun?",
+        "en": "In a one-month Sprint, the Sprint Review regularly lasts five hours, exceeding its maximum timebox. What should the Scrum Master do?"
       },
       "options": [
         {
@@ -453,8 +453,8 @@
           "en": "Make the timebox one hour longer",
           "correct": false,
           "explanation": {
-            "de": "Eine Timebox ist ein Höchstwert und wird nicht an lange Diskussionen angepasst.",
-            "en": "A timebox is a maximum and is not adjusted to fit long discussions."
+            "de": "Für einen einmonatigen Sprint beträgt die maximale Timebox vier Stunden; sie darf nicht auf fünf Stunden erweitert werden.",
+            "en": "For a one-month Sprint, the maximum timebox is four hours; it cannot be extended to five hours."
           }
         },
         {
@@ -526,8 +526,8 @@
           "en": "Help the Developers see how the event can serve their Sprint Goal",
           "correct": true,
           "explanation": {
-            "de": "Coaching hilft ihnen, den Fortschritt ehrlich zu prüfen und den Plan anzupassen.",
-            "en": "Coaching helps them inspect their progress honestly and adapt the plan."
+            "de": "Coaching hilft den Developers, den Fortschritt zum Sprint Goal zu prüfen, das Sprint Backlog bei Bedarf anzupassen und einen umsetzbaren Plan für den nächsten Arbeitstag zu erstellen.",
+            "en": "Coaching helps the Developers inspect progress toward the Sprint Goal, adapt the Sprint Backlog as needed, and create an actionable plan for the next working day."
           }
         }
       ],

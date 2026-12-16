@@ -136,8 +136,8 @@
           "en": "The Scrum Team and the key stakeholders",
           "correct": false,
           "explanation": {
-            "de": "Stakeholder nehmen am Sprint Review teil.",
-            "en": "Stakeholders attend the Sprint Review."
+            "de": "Der Guide beschreibt die Retrospective als Inspektion der Arbeitsweise durch das Scrum Team. Wichtige Stakeholder sind ausdrücklich beim Review beteiligt.",
+            "en": "The Guide describes the Retrospective as the Scrum Team inspecting its way of working. Key stakeholders are explicitly involved in the Review."
           }
         }
       ],
@@ -187,8 +187,8 @@
           "en": "The salaries of the team members",
           "correct": false,
           "explanation": {
-            "de": "Gehälter sind kein Thema von Scrum.",
-            "en": "Salaries are not a Scrum topic."
+            "de": "Gehälter gehören nicht zu den im Guide ausdrücklich genannten Inspektionsgegenständen der Retrospective.",
+            "en": "Salaries are not among the inspection subjects explicitly named in the Guide for the Retrospective."
           }
         },
         {
@@ -371,8 +371,8 @@
           "en": "Sprint Planning",
           "correct": false,
           "explanation": {
-            "de": "Dort entsteht der Plan für den kommenden Sprint.",
-            "en": "It creates the plan for the coming Sprint."
+            "de": "Dort entsteht der Plan für die Arbeit im bereits begonnenen Sprint.",
+            "en": "It creates the plan for work in the Sprint that has just started."
           }
         },
         {
@@ -506,8 +506,8 @@
           "en": "Add all 14 to the next Sprint Backlog",
           "correct": false,
           "explanation": {
-            "de": "Bei so vielen Änderungen auf einmal wird kaum eine fertig.",
-            "en": "With so many changes at once, hardly any will be completed."
+            "de": "Der Guide verlangt nicht, alle Vorschläge in das nächste Sprint Backlog zu übernehmen. Die wirkungsvollsten Verbesserungen werden möglichst bald angegangen.",
+            "en": "The Guide does not require adding all suggestions to the next Sprint Backlog. The most impactful improvements are addressed as soon as possible."
           }
         },
         {
@@ -559,8 +559,8 @@
           "en": "Feedback on the product is first collected in the Retrospective",
           "correct": false,
           "explanation": {
-            "de": "Feedback zum Produkt gehört ins Sprint Review.",
-            "en": "Feedback on the product belongs in the Sprint Review."
+            "de": "Das Review dient der gemeinsamen Inspektion des Produktergebnisses und künftigen Anpassungen; Produktfeedback kann auch vorher eingeholt werden.",
+            "en": "The Review serves joint inspection of the product outcome and future adaptations; product feedback may also be sought earlier."
           }
         },
         {

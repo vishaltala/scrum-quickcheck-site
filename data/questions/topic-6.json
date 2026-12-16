@@ -54,8 +54,8 @@
           "en": "The Developers and all key stakeholders",
           "correct": false,
           "explanation": {
-            "de": "Stakeholder arbeiten mit dem Scrum Team zusammen, gehören aber nicht dazu.",
-            "en": "Stakeholders work with the Scrum Team but are not part of it."
+            "de": "Stakeholder arbeiten mit dem Scrum Team zusammen. Stakeholder ist jedoch keine der drei definierten Accountabilities des Scrum Teams.",
+            "en": "Stakeholders collaborate with the Scrum Team, but stakeholder is not one of the three defined Scrum Team accountabilities."
           }
         }
       ],
@@ -249,8 +249,8 @@
       "id": "T6-06",
       "type": "single_choice",
       "question": {
-        "de": "Ein fertiges Feature wartet regelmäßig drei Wochen auf eine eigene Testabteilung. Was zeigt das?",
-        "en": "A finished feature regularly waits three weeks for a separate test department. What does this show?"
+        "de": "Ein Feature wartet regelmäßig drei Wochen auf eine externe Testabteilung. Die erforderlichen Tests kann das Scrum Team mangels entsprechender Fähigkeiten nicht selbst durchführen und ohne sie kein Done-Increment erstellen. Was zeigt das?",
+        "en": "A feature regularly waits three weeks for an external testing department. The Scrum Team lacks the skills to perform required tests itself and cannot create a Done Increment without them. What does this show?"
       },
       "options": [
         {
@@ -469,8 +469,8 @@
         },
         {
           "id": "D",
-          "de": "Getestet wird immer in einer anderen Abteilung",
-          "en": "Testing is always done by another department",
+          "de": "Dem Scrum Team fehlen notwendige Testfähigkeiten, deshalb kann es nur mit einer anderen Abteilung ein nutzbares Increment schaffen.",
+          "en": "The Scrum Team lacks essential testing skills, so it can create a usable Increment only with another department.",
           "correct": false,
           "explanation": {
             "de": "Dann würde dem Team eine nötige Fähigkeit fehlen.",
@@ -522,8 +522,8 @@
         },
         {
           "id": "D",
-          "de": "Die Designarbeit aus der Definition of Done streichen",
-          "en": "Remove design work from the Definition of Done",
+          "de": "Die erforderlichen Design-Qualitätskriterien aus der Definition of Done streichen",
+          "en": "Remove the required design quality criteria from the Definition of Done",
           "correct": false,
           "explanation": {
             "de": "Das senkt die Qualität, statt das Problem zu lösen.",

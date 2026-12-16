@@ -112,8 +112,8 @@
         },
         {
           "id": "B",
-          "de": "In diesem Sprint auf Tests verzichten",
-          "en": "Skip the tests for this Sprint",
+          "de": "In diesem Sprint auf für die Definition of Done erforderliche Tests verzichten",
+          "en": "Skip tests required by the Definition of Done for this Sprint",
           "correct": false,
           "explanation": {
             "de": "Die Qualität sinkt während des Sprints nicht.",
@@ -218,8 +218,8 @@
           "en": "It gives flexibility in the exact work",
           "correct": true,
           "explanation": {
-            "de": "Der Weg darf sich ändern, solange das Ziel erreicht wird.",
-            "en": "The path can change as long as the goal is reached."
+            "de": "Der genaue Arbeitsumfang kann mit dem Product Owner neu verhandelt werden, ohne das Sprint Goal zu gefährden.",
+            "en": "The exact scope of work can be renegotiated with the Product Owner without endangering the Sprint Goal."
           }
         },
         {
@@ -371,8 +371,8 @@
           "en": "To a fixed number of Story Points",
           "correct": false,
           "explanation": {
-            "de": "Story Points sind kein Teil von Scrum.",
-            "en": "Story Points are not part of Scrum."
+            "de": "Story Points sind eine ergänzende Schätzmethode, keine Vorgabe oder ein Commitment des Scrum Guide 2020.",
+            "en": "Story points are a complementary estimation technique, not a prescribed practice or commitment in the Scrum Guide 2020."
           }
         },
         {
@@ -526,8 +526,8 @@
           "en": "The Developers have met their commitment",
           "correct": true,
           "explanation": {
-            "de": "Sie verpflichten sich auf das Sprint Goal und nicht auf die Liste der Einträge.",
-            "en": "They commit to the Sprint Goal and not to the list of items."
+            "de": "Das Commitment zum Sprint Goal ist erfüllt. Die Auswahl der Einträge war eine Prognose; Einträge ohne erfüllte Definition of Done gelten weiterhin nicht als Done.",
+            "en": "The commitment to the Sprint Goal is met. Item selection was a forecast; items not meeting the Definition of Done are still not Done."
           }
         }
       ],

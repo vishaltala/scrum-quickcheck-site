@@ -259,8 +259,8 @@
       "id": "T19-06",
       "type": "single_choice",
       "question": {
-        "de": "In einem Sprint hat sich der Plan oft geändert, das Sprint Goal aber nicht. Wie bewertest du das?",
-        "en": "During a Sprint the plan changed many times, but the Sprint Goal stayed the same. How do you judge this?"
+        "de": "In einem Sprint passten die Developers ihren Plan mehrfach aufgrund neuer Erkenntnisse an, ohne Sprint Goal oder Qualität zu gefährden. Wie bewertest du das?",
+        "en": "During a Sprint, Developers adjusted their plan several times as they learned, without endangering the Sprint Goal or reducing quality. How do you judge this?"
       },
       "options": [
         {
@@ -496,8 +496,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Während des Sprints entdecken die Developers Arbeit, die für das Sprint Goal nötig ist, aber nicht geplant war. Was tun sie?",
-        "en": "During the Sprint, the Developers discover work that is necessary for the Sprint Goal but was not planned. What do they do?"
+        "de": "Während des Sprints entdecken die Developers eine zusätzliche technische Aufgabe zur Umsetzung der ausgewählten Product Backlog Items und zum Erreichen des Sprint Goals. Der Produktumfang ändert sich nicht. Was tun sie?",
+        "en": "During the Sprint, Developers discover an additional technical task needed to implement the selected Product Backlog items and achieve the Sprint Goal. The product scope does not change. What do they do?"
       },
       "options": [
         {
@@ -569,8 +569,8 @@
           "en": "Items may never leave the Sprint Backlog",
           "correct": false,
           "explanation": {
-            "de": "Doch, wenn das Sprint Goal nicht gefährdet wird.",
-            "en": "They may, if the Sprint Goal is not endangered."
+            "de": "Einträge können entfallen, wenn die Developers den Umfang mit dem Product Owner neu verhandeln, ohne das Sprint Goal zu gefährden.",
+            "en": "Items may be removed when Developers renegotiate scope with the Product Owner without endangering the Sprint Goal."
           }
         },
         {
@@ -589,8 +589,8 @@
           "en": "There is none, the Product Owner owns both backlogs",
           "correct": false,
           "explanation": {
-            "de": "Der Product Owner ist nur für das Product Backlog verantwortlich.",
-            "en": "The Product Owner is accountable for the Product Backlog only."
+            "de": "Der Product Owner ist für effektives Product-Backlog-Management verantwortlich. Das Sprint Backlog ist der Plan der Developers.",
+            "en": "The Product Owner is accountable for effective Product Backlog management. The Sprint Backlog is the Developers' plan."
           }
         }
       ],

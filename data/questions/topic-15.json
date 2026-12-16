@@ -34,8 +34,8 @@
           "en": "To get formal approval for the Increment",
           "correct": false,
           "explanation": {
-            "de": "Eine formale Abnahme durch Stakeholder gibt es in Scrum nicht.",
-            "en": "Scrum has no formal approval by stakeholders."
+            "de": "Eine formale Stakeholder-Abnahme ist weder der Zweck des Sprint Reviews noch eine vom Guide vorgeschriebene Freigabe.",
+            "en": "Formal stakeholder approval is neither the purpose of the Sprint Review nor an approval prescribed by the Guide."
           }
         },
         {
@@ -126,8 +126,8 @@
           "en": "Do not present it",
           "correct": true,
           "explanation": {
-            "de": "Nicht fertige Arbeit wird weder ausgeliefert noch gezeigt.",
-            "en": "Work that is not done is neither released nor presented."
+            "de": "Ein Eintrag ohne erfüllte Definition of Done darf weder ausgeliefert noch im Sprint Review präsentiert werden. Er geht ins Product Backlog zurück.",
+            "en": "An item that does not meet the Definition of Done cannot be released or presented at the Sprint Review. It returns to the Product Backlog."
           }
         },
         {
@@ -249,8 +249,8 @@
       "id": "T15-06",
       "type": "single_choice",
       "question": {
-        "de": "Welches Artefakt kann infolge des Sprint Reviews angepasst werden?",
-        "en": "Which artifact may be adjusted as a result of the Sprint Review?"
+        "de": "Welches Artefakt nennt der Scrum Guide 2020 ausdrücklich als im Sprint Review anpassbar, um neue Chancen zu nutzen?",
+        "en": "Which artifact does the Scrum Guide 2020 explicitly identify as potentially adjusted during the Sprint Review to meet new opportunities?"
       },
       "options": [
         {
@@ -259,8 +259,8 @@
           "en": "The Sprint Backlog of the current Sprint",
           "correct": false,
           "explanation": {
-            "de": "Der Sprint ist zu diesem Zeitpunkt fast vorbei.",
-            "en": "The Sprint is almost over at this point."
+            "de": "Die Developers können ihren Sprint-Plan bis zum Sprintende anpassen. Für neue Chancen nennt die Review-Beschreibung aber ausdrücklich das Product Backlog.",
+            "en": "Developers can adapt their Sprint plan until the Sprint ends. However, the Review description specifically names the Product Backlog in relation to new opportunities."
           }
         },
         {
@@ -340,8 +340,8 @@
           "en": "To an approval board",
           "correct": false,
           "explanation": {
-            "de": "Eine formelle Freigabe des Increments gibt es in Scrum nicht.",
-            "en": "Scrum has no formal approval of the Increment."
+            "de": "Ein Freigabegremium ist kein im Scrum Guide 2020 vorgeschriebener Empfänger; das Review ist kein Release-Gate.",
+            "en": "An approval board is not a recipient prescribed by the Scrum Guide 2020; the Review is not a release gate."
           }
         }
       ],
@@ -496,8 +496,8 @@
           "en": "Yes, because the outcome and the next steps still need to be discussed",
           "correct": true,
           "explanation": {
-            "de": "Auch ein Sprint ohne Increment ist ein wichtiges Ergebnis. Die unfertige Arbeit selbst wird nicht präsentiert.",
-            "en": "A Sprint without an Increment is an important result, too. The unfinished work itself is not presented."
+            "de": "Auch wenn kein neues Increment entstanden ist, findet das Review statt, damit das Ergebnis und nächste Schritte besprochen werden. Das Fehlen eines nutzbaren Increments ist transparent zu machen; unfertige Einträge dürfen nicht präsentiert werden.",
+            "en": "Even if no new Increment emerged, the Review takes place to discuss the outcome and next steps. The lack of a usable Increment must be transparent; unfinished items cannot be presented."
           }
         },
         {
@@ -526,8 +526,8 @@
           "en": "No, the Sprint Retrospective is enough in this case",
           "correct": false,
           "explanation": {
-            "de": "Die Stakeholder würden von der Lage nichts erfahren.",
-            "en": "The stakeholders would not learn about the situation."
+            "de": "Die Retrospective dient der Verbesserung von Qualität und Effektivität und ersetzt die gemeinsame Inspektion des Sprint-Ergebnisses mit wichtigen Stakeholdern nicht.",
+            "en": "The Retrospective aims to improve quality and effectiveness and does not replace joint inspection of the Sprint outcome with key stakeholders."
           }
         }
       ],
@@ -559,8 +559,8 @@
           "en": "The Developers must rebuild it before the Sprint Retrospective",
           "correct": false,
           "explanation": {
-            "de": "Neue Arbeit wird zuerst im Product Backlog eingeordnet.",
-            "en": "New work is ordered in the Product Backlog first."
+            "de": "Stakeholderfeedback kann zu Änderungen im Product Backlog führen; ein sofortiger Umbau vor der Retrospective ist nicht vorgeschrieben.",
+            "en": "Stakeholder feedback may lead to changes in the Product Backlog; an immediate rebuild before the Retrospective is not required."
           }
         },
         {

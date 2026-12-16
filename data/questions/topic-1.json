@@ -270,7 +270,7 @@
           "correct": false,
           "explanation": {
             "de": "Innerhalb eines Scrum Teams gibt es keine Hierarchien oder Teilteams.",
-            "en": "There are no seniority levels or sub-teams within a Scrum Team."
+            "en": "There are no hierarchies or sub-teams within a Scrum Team."
           }
         }
       ],
@@ -404,8 +404,8 @@
           "en": "Developer",
           "correct": true,
           "explanation": {
-            "de": "Alle im Scrum Team, die einen Aspekt eines nutzbaren Increments schaffen, sind Developers.",
-            "en": "Everyone in the Scrum Team who creates any aspect of a usable Increment is a Developer."
+            "de": "Die Accountability der Developers umfasst auch die Erstellung und Überprüfung nutzbarer Increments. Eine Spezialisierung auf Tests begründet keine zusätzliche Scrum-Accountability.",
+            "en": "The Developers' accountability includes creating and verifying usable Increments. Specializing in testing does not establish an additional Scrum accountability."
           }
         },
         {
@@ -414,8 +414,8 @@
           "en": "Quality stakeholder",
           "correct": false,
           "explanation": {
-            "de": "Wer im Team am Increment arbeitet, ist kein Stakeholder.",
-            "en": "Someone who works on the Increment inside the team is not a stakeholder."
+            "de": "Qualitäts-Stakeholder ist keine der drei im Scrum Guide 2020 definierten Accountabilities.",
+            "en": "Quality stakeholder is not one of the three accountabilities defined in the Scrum Guide 2020."
           }
         },
         {
@@ -529,8 +529,8 @@
           "en": "A detailed specification",
           "correct": false,
           "explanation": {
-            "de": "Ein Dokument allein liefert Kunden keinen Wert.",
-            "en": "A document alone does not deliver value to customers."
+            "de": "Eine detaillierte Spezifikation ist nicht das allgemeine Ergebnis, das die Scrum-Definition für einen Sprint beschreibt. Entscheidend ist ein wertvolles, nutzbares Increment.",
+            "en": "A detailed specification is not the general Sprint outcome described in the Scrum definition. The relevant outcome is a valuable, usable Increment."
           }
         },
         {
@@ -790,8 +790,8 @@
           "en": "Which technique it uses to size items",
           "correct": true,
           "explanation": {
-            "de": "Scrum schreibt keine bestimmte Technik vor, etwa Story Points.",
-            "en": "Scrum requires no particular technique such as Story Points."
+            "de": "Die Developers, welche die Arbeit ausführen werden, verantworten die Größenbestimmung. Scrum schreibt ihnen keine bestimmte Technik vor.",
+            "en": "The Developers who will perform the work are responsible for sizing. Scrum does not prescribe a specific technique."
           }
         },
         {
@@ -820,8 +820,8 @@
           "en": "How the Daily Scrum is structured",
           "correct": true,
           "explanation": {
-            "de": "Die Developers wählen den Aufbau, solange er das Sprint Goal in den Mittelpunkt stellt.",
-            "en": "The Developers choose the structure, as long as it focuses on the Sprint Goal."
+            "de": "Die Developers wählen Struktur und Techniken selbst, sofern der Fortschritt zum Sprint Goal im Mittelpunkt steht und ein umsetzbarer Plan für den nächsten Arbeitstag entsteht.",
+            "en": "The Developers choose their structure and techniques, provided the event focuses on progress toward the Sprint Goal and produces an actionable plan for the next working day."
           }
         }
       ],
