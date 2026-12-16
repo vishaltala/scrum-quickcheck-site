@@ -318,7 +318,8 @@ dialog h2 { margin-bottom: 8px; }
 .result.fail { background: var(--blue-dark); }
 .result h1 { color: var(--white); font-size: clamp(28px, 4vw, 42px); margin-bottom: 8px; }
 .exam .panel > h2 { font-size: 22px; margin-bottom: 14px; }
-.topic-results li { display: grid; grid-template-columns: 1.3fr 1.5fr 64px auto; gap: 18px; align-items: center; padding: 9px 0; }
+.topic-results { display: grid; grid-template-columns: 1.3fr 1.5fr 64px auto; column-gap: 18px; }
+.topic-results li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; padding: 9px 0; }
 .topic-results span:nth-of-type(2) { font-variant-numeric: tabular-nums; }
 .review { margin-top: 40px; }
 .review .section-head { align-items: center; }
@@ -391,6 +392,7 @@ dialog h2 { margin-bottom: 8px; }
     .exam-bar { padding: 10px 14px; gap: 8px 14px; flex-wrap: wrap; }
     .exam-bar .time > span:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .exam-bar .answered { font-size: 14px; }
+    .topic-results { display: block; }
     .topic-results li { grid-template-columns: 1fr auto; gap: 4px 12px; border-bottom: 1px solid var(--line); }
     .topic-results progress { grid-column: 1 / -1; grid-row: 2; }
     .topic-results a { grid-column: 1 / -1; }

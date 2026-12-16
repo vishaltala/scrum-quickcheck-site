@@ -245,12 +245,13 @@ h("div", {
                 h("h2", {}, t("byVideo")),
                 h("ul", { class: "topic-results" }, course.lessons.map(l => {
                     const mine = checked.filter(x => x.q.topic === l.id);
+                    if (!mine.length) return null;   // this video had no question in the exam
                     const right = mine.filter(x => x.ok).length;
                     return h("li", {},
                         h("span", {}, tx(l.title)),
-                        h("progress", { max: mine.length || 1, value: right, "aria-hidden": "true" }),
+                        h("progress", { max: mine.length, value: right, "aria-hidden": "true" }),
                         h("span", {}, `${right} / ${mine.length}`),
-                        h("a", { href: `learning.html?video=${l.id}`, "aria-label": `${t("repeatVideo")}: ${tx(l.title)}` }, t("repeatVideo")));
+                        right < mine.length && h("a", { href: `learning.html?video=${l.id}`, "aria-label": `${t("repeatVideo")}: ${tx(l.title)}` }, t("repeatVideo")));
                 }))),
 
             h("section", { class: "review" },
