@@ -65,8 +65,8 @@
       "id": "T4-02",
       "type": "single_choice",
       "question": {
-        "de": "Wovon hängt die erfolgreiche Anwendung von Scrum laut Scrum Guide ab?",
-        "en": "What does successful use of Scrum depend on, according to the Scrum Guide?"
+        "de": "Wovon hängt die erfolgreiche Anwendung von Scrum laut Scrum Guide 2020 ab?",
+        "en": "What does successful use of Scrum depend on, according to the Scrum Guide 2020?"
       },
       "options": [
         {
@@ -538,8 +538,8 @@
           "en": "Doing the right thing and working on tough problems",
           "correct": true,
           "explanation": {
-            "de": "So beschreibt es der Scrum Guide.",
-            "en": "This is the description in the Scrum Guide."
+            "de": "So beschreibt es der Scrum Guide 2020.",
+            "en": "This is the description in the Scrum Guide 2020."
           }
         },
         {

@@ -75,8 +75,8 @@
           "en": "True",
           "correct": true,
           "explanation": {
-            "de": "Beides steht im Scrum Guide. Das Team formuliert das Ziel im Sprint Planning.",
-            "en": "Both parts are in the Scrum Guide. The team defines the goal in Sprint Planning."
+            "de": "Beides steht im Scrum Guide 2020. Das Team formuliert das Ziel im Sprint Planning.",
+            "en": "Both parts are in the Scrum Guide 2020. The team defines the goal in Sprint Planning."
           }
         },
         {
@@ -85,8 +85,8 @@
           "en": "False",
           "correct": false,
           "explanation": {
-            "de": "Beides steht im Scrum Guide. Das Team formuliert das Ziel im Sprint Planning.",
-            "en": "Both parts are in the Scrum Guide. The team defines the goal in Sprint Planning."
+            "de": "Beides steht im Scrum Guide 2020. Das Team formuliert das Ziel im Sprint Planning.",
+            "en": "Both parts are in the Scrum Guide 2020. The team defines the goal in Sprint Planning."
           }
         }
       ],
@@ -187,8 +187,8 @@
           "en": "As many as the Product Owner wants",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Guide sieht ein einziges Ziel vor.",
-            "en": "The Scrum Guide sets one single objective."
+            "de": "Der Scrum Guide 2020 sieht ein einziges Ziel vor.",
+            "en": "The Scrum Guide 2020 sets one single objective."
           }
         }
       ],

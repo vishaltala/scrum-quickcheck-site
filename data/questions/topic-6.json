@@ -147,8 +147,8 @@
       "id": "T6-04",
       "type": "multiple_choice",
       "question": {
-        "de": "Welche zwei Konstellationen widersprechen dem Scrum Guide?",
-        "en": "Which two setups contradict the Scrum Guide?"
+        "de": "Welche zwei Konstellationen widersprechen dem Scrum Guide 2020?",
+        "en": "Which two setups contradict the Scrum Guide 2020?"
       },
       "options": [
         {
@@ -320,8 +320,8 @@
           "en": "One objective, the Product Goal",
           "correct": true,
           "explanation": {
-            "de": "Der Scrum Guide beschreibt das Team als geschlossene Einheit, die sich auf jeweils ein Ziel konzentriert.",
-            "en": "The Scrum Guide describes the team as a cohesive unit focused on one objective at a time."
+            "de": "Der Scrum Guide 2020 beschreibt das Team als geschlossene Einheit, die sich auf jeweils ein Ziel konzentriert.",
+            "en": "The Scrum Guide 2020 describes the team as a cohesive unit focused on one objective at a time."
           }
         },
         {
@@ -443,8 +443,8 @@
           "en": "Together, the members have all the skills needed to create value each Sprint",
           "correct": true,
           "explanation": {
-            "de": "So beschreibt der Scrum Guide interdisziplinäre Teams.",
-            "en": "This is how the Scrum Guide describes cross-functional teams."
+            "de": "So beschreibt der Scrum Guide 2020 interdisziplinäre Teams.",
+            "en": "This is how the Scrum Guide 2020 describes cross-functional teams."
           }
         },
         {

@@ -198,8 +198,8 @@
       "id": "T14-05",
       "type": "multiple_choice",
       "question": {
-        "de": "Welche zwei Vorteile des Daily Scrums nennt der Scrum Guide?",
-        "en": "Which two benefits of the Daily Scrum does the Scrum Guide name?"
+        "de": "Welche zwei Vorteile des Daily Scrums nennt der Scrum Guide 2020?",
+        "en": "Which two benefits of the Daily Scrum does the Scrum Guide 2020 name?"
       },
       "options": [
         {
@@ -418,8 +418,8 @@
         },
         {
           "id": "D",
-          "de": "Der Scrum Guide mit drei festen Fragen",
-          "en": "The Scrum Guide, with three fixed questions",
+          "de": "Der Scrum Guide 2020 mit drei festen Fragen",
+          "en": "The Scrum Guide 2020, with three fixed questions",
           "correct": false,
           "explanation": {
             "de": "Der Scrum Guide 2020 enthält diese Fragen nicht mehr.",

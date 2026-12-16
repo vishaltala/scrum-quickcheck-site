@@ -34,8 +34,8 @@
           "en": "Knowledge comes from experience, and decisions are based on what is observed.",
           "correct": true,
           "explanation": {
-            "de": "So beschreibt der Scrum Guide Empirie.",
-            "en": "This is how the Scrum Guide describes empiricism."
+            "de": "So beschreibt der Scrum Guide 2020 Empirie.",
+            "en": "This is how the Scrum Guide 2020 describes empiricism."
           }
         },
         {
@@ -105,8 +105,8 @@
           "en": "It reduces waste and focuses on the essentials.",
           "correct": true,
           "explanation": {
-            "de": "So steht es im Scrum Guide.",
-            "en": "This is the description in the Scrum Guide."
+            "de": "So steht es im Scrum Guide 2020.",
+            "en": "This is the description in the Scrum Guide 2020."
           }
         }
       ],

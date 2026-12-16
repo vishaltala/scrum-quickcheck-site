@@ -117,8 +117,8 @@
       "id": "T3-03",
       "type": "single_choice",
       "question": {
-        "de": "Wie beschreibt der Scrum Guide Überprüfung ohne Transparenz?",
-        "en": "How does the Scrum Guide describe inspection without transparency?"
+        "de": "Wie beschreibt der Scrum Guide 2020 Überprüfung ohne Transparenz?",
+        "en": "How does the Scrum Guide 2020 describe inspection without transparency?"
       },
       "options": [
         {
@@ -168,8 +168,8 @@
       "id": "T3-04",
       "type": "single_choice",
       "question": {
-        "de": "Ein Team bespricht in jeder Sprint Retrospective dasselbe Problem, ändert aber nie etwas. Was sagt der Scrum Guide zu dieser Art der Überprüfung?",
-        "en": "A team discusses the same problem at every Sprint Retrospective but never changes anything. What does the Scrum Guide say about this kind of inspection?"
+        "de": "Ein Team bespricht in jeder Sprint Retrospective dasselbe Problem, ändert aber nie etwas. Was sagt der Scrum Guide 2020 zu dieser Art der Überprüfung?",
+        "en": "A team discusses the same problem at every Sprint Retrospective but never changes anything. What does the Scrum Guide 2020 say about this kind of inspection?"
       },
       "options": [
         {

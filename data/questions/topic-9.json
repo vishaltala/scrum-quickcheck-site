@@ -20,8 +20,8 @@
       "options": [
         {
           "id": "A",
-          "de": "Scrum so zu etablieren, wie es im Scrum Guide steht",
-          "en": "Establishing Scrum as defined in the Scrum Guide",
+          "de": "Scrum so zu etablieren, wie es im Scrum Guide 2020 steht",
+          "en": "Establishing Scrum as defined in the Scrum Guide 2020",
           "correct": true,
           "explanation": {
             "de": "Der Scrum Master hilft allen, Theorie und Praxis von Scrum zu verstehen.",
@@ -44,8 +44,8 @@
           "en": "The velocity of the team",
           "correct": false,
           "explanation": {
-            "de": "Velocity kommt im Scrum Guide nicht vor. Es geht um Effektivität.",
-            "en": "Velocity is not mentioned in the Scrum Guide. The accountability is effectiveness."
+            "de": "Velocity kommt im Scrum Guide 2020 nicht vor. Es geht um Effektivität.",
+            "en": "Velocity is not mentioned in the Scrum Guide 2020. The accountability is effectiveness."
           }
         },
         {

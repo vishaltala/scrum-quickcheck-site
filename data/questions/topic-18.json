@@ -602,8 +602,8 @@
           "en": "No, a Product Goal can never be changed",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Guide erlaubt ausdrücklich, ein Ziel aufzugeben.",
-            "en": "The Scrum Guide explicitly allows a goal to be abandoned."
+            "de": "Der Scrum Guide 2020 erlaubt ausdrücklich, ein Ziel aufzugeben.",
+            "en": "The Scrum Guide 2020 explicitly allows a goal to be abandoned."
           }
         },
         {
