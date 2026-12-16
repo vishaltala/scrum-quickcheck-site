@@ -255,6 +255,7 @@ start("learning", async course => {
 
         return [
             h("h1", { class: "page-title small" }, `${t("video")} ${lesson.id}: ${tx(lesson.title)}`),
+            h("p", { class: "muted lesson-hint" }, t("learnHint"), " ", h("a", { href: `training.html?video=${lesson.id}` }, t("learnHintLink"))),
             h("div", { class: "player-layout" }, side,
                 h("div", { class: "player-main" },
                     h("div", { class: "video-frame" }, video), errorText,

@@ -294,6 +294,38 @@ function lessonRow(l) {
                 steps.length > 0 && h("span", { class: "done-steps" }, steps.map(([, key]) => h("span", {}, icon("check"), t(key)))))));
 }
 
+/* Explains the difference between the pages "Lernen" and "Üben" */
+
+function learnOrPractice(nextUrl) {
+    const card = (name, href, page) => h("div", { class: `way way-${name}` },
+        h("p", { class: "way-name" }, t(page)),
+        h("h3", {}, t(`${name}Head`)),
+        h("p", {}, t(`${name}Text`)),
+        h("p", { class: "muted" }, t(`${name}For`)),
+        h("a", { class: "button secondary", href }, t(name === "learn" ? "toLearn" : "toPractice")));
+    return h("section", { class: "ways" },
+        h("div", { class: "section-head" }, h("h2", {}, t("waysTitle")), h("p", {}, t("waysNote"))),
+        h("div", { class: "way-cards" },
+            card("learn", nextUrl, "learning"),
+            card("practice", "training.html", "training")));
+}
+
+/* Motivation and project story */
+
+function about(course) {
+    const values = { v: course.lessons.length, q: course.questionCount };
+    return h("section", { class: "about" },
+        h("div", {},
+            h("h2", {}, t("whyTitle")),
+            h("p", {}, t("whyText")),
+            h("p", { class: "muted" }, t("whyFor"))),
+        h("div", {},
+            h("h2", {}, t("storyTitle")),
+            h("ol", { class: "story" }, [1, 2, 3].map(n => h("li", {},
+                h("strong", {}, t(`story${n}`)),
+                h("p", {}, t(`story${n}Text`, values)))))));
+}
+
 start("home", async course => () => {
     const { lessons, exam } = course;
     const started = lessons.some(l => { const p = progress(l.id); return p.video || p.read || p.best !== null; });
@@ -314,6 +346,8 @@ start("home", async course => () => {
                 h("img", { src: next.poster, alt: "", width: 1280, height: 720 }),
                 h("span", { class: "play" }, icon("play")),
                 h("span", { class: "preview-title" }, `${t("video")} ${next.id}: ${tx(next.title)}`))),
+        learnOrPractice(nextUrl),
+        about(course),
         learningDashboard(course),
         achievements(course),
         h("section", { class: "course" },
