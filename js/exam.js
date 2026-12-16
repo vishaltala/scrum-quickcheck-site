@@ -197,20 +197,15 @@ h("div", {
                         h("legend", { tabindex: "-1", "data-focus": true }, tx(q.question)),
                         h("p", { class: "muted" }, answerHint(q)),
                         optionList({ question: q, order: item.order, chosen: item.chosen, locked: false, name: "exam",
-                            onchange: (id, checked) => {item.chosen = toggleAnswer(q, item.chosen, id, checked);
-                            save();
-                            updateStatus();
-
-                        const nextButton = document.getElementById("exam-next");
-                        if (nextButton) {
-                        nextButton.disabled = !isAnswered(item);
-                        }
-                        } 
-                        })),
+                            onchange: (id, checked) => {
+                                item.chosen = toggleAnswer(q, item.chosen, id, checked);
+                                save();
+                                updateStatus();
+                            } })),
                     h("div", { class: "actions spread" },
                         h("button", { class: "button secondary", type: "button", disabled: run.at === 0, onclick: () => go(run.at - 1) }, t("previous")),
                         run.at < run.items.length - 1
-                            ? h("button", { id: "exam-next", class: "button", type: "button", disabled: !isAnswered(run.items[run.at]), onclick: () => go(run.at + 1)}, t("nextShort"))
+                            ? h("button", { class: "button", type: "button", onclick: () => go(run.at + 1) }, t("nextShort"))   // always active: questions may be skipped
                             : h("button", { class: "button", type: "button", onclick: openDialog }, t("submit")))),
                 h("aside", { class: "panel" }, h("h2", {}, t("overview")), grid))
         ];

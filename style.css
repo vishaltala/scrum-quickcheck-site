@@ -429,6 +429,8 @@ dialog h2 { margin-bottom: 8px; }
 .progress-stat span {
     font-size: 14px;
     color: var(--muted);
+    hyphens: auto;
+    overflow-wrap: anywhere;
 }
 
 .progress-stat strong {
