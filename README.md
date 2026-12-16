@@ -36,6 +36,10 @@ Neue Fragen kommen in die passende Datei in `data/questions/`, im selben Format 
 
 `questionCount` in `data/course.json` ist die Zahl der Übungsfragen (22 × 10) und wird auf der Kursseite angezeigt.
 
+## Stylesheet ändern
+
+Nach einer Änderung an `style.css` die Nummer in `style.css?v=…` in allen HTML-Dateien erhöhen (z. B. auf das Datum). Sonst zeigen Browser noch einige Minuten das alte, gespeicherte Layout.
+
 ## Quelle
 
 Scrum Guide 2020 von Ken Schwaber und Jeff Sutherland, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dieses Projekt ist nicht mit Scrum.org verbunden.

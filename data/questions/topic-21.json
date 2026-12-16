@@ -54,8 +54,8 @@
           "en": "When a Product Backlog item meets the Definition of Done",
           "correct": true,
           "explanation": {
-            "de": "Genau diesen Moment nennt der Scrum Guide.",
-            "en": "That is the exact moment named in the Scrum Guide."
+            "de": "Genau diesen Moment nennt der Scrum Guide 2020.",
+            "en": "That is the exact moment named in the Scrum Guide 2020."
           }
         }
       ],
@@ -300,8 +300,8 @@
       "id": "T21-07",
       "type": "single_choice",
       "question": {
-        "de": "Wie beschreibt der Scrum Guide ein Increment?",
-        "en": "How does the Scrum Guide describe an Increment?"
+        "de": "Wie beschreibt der Scrum Guide 2020 ein Increment?",
+        "en": "How does the Scrum Guide 2020 describe an Increment?"
       },
       "options": [
         {

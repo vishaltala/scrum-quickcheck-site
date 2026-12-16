@@ -407,8 +407,8 @@
       "reading": [
         {
           "type": "p",
-          "en": "The Scrum Guide describes the Scrum values in just two paragraphs. Exam questions, however, often describe a situation and ask which value is shown or missing. So it helps to recognize each value in everyday work.",
-          "de": "Der Scrum Guide beschreibt die Scrum-Werte in nur zwei Absätzen. Prüfungsfragen schildern aber oft eine Situation und fragen, welcher Wert sich zeigt oder fehlt. Deshalb hilft es, jeden Wert im Arbeitsalltag zu erkennen."
+          "en": "The Scrum Guide 2020 describes the Scrum values in just two paragraphs. Exam questions, however, often describe a situation and ask which value is shown or missing. So it helps to recognize each value in everyday work.",
+          "de": "Der Scrum Guide 2020 beschreibt die Scrum-Werte in nur zwei Absätzen. Prüfungsfragen schildern aber oft eine Situation und fragen, welcher Wert sich zeigt oder fehlt. Deshalb hilft es, jeden Wert im Arbeitsalltag zu erkennen."
         },
         {
           "type": "p",
@@ -849,11 +849,11 @@
         {
           "type": "list",
           "en": [
-            "**Establishing Scrum** as defined in the Scrum Guide, by helping everyone understand its theory and practice",
+            "**Establishing Scrum** as defined in the Scrum Guide 2020, by helping everyone understand its theory and practice",
             "**The Scrum Team's effectiveness,** by enabling the team to improve its practices within the Scrum framework"
           ],
           "de": [
-            "**Scrum etablieren,** wie es im Scrum Guide steht, indem alle die Theorie und Praxis verstehen",
+            "**Scrum etablieren,** wie es im Scrum Guide 2020 steht, indem alle die Theorie und Praxis verstehen",
             "**Die Effektivität des Scrum Teams,** indem das Team seine Praktiken innerhalb von Scrum verbessern kann"
           ]
         },
@@ -1524,8 +1524,8 @@
         },
         {
           "type": "tip",
-          "en": "A \"Definition of Ready\" does not appear in the Scrum Guide. Teams may use one, but Scrum does not require it.",
-          "de": "Eine „Definition of Ready“ kommt im Scrum Guide nicht vor. Teams dürfen sie nutzen, aber Scrum verlangt sie nicht."
+          "en": "A \"Definition of Ready\" does not appear in the Scrum Guide 2020. Teams may use one, but Scrum does not require it.",
+          "de": "Eine „Definition of Ready“ kommt im Scrum Guide 2020 nicht vor. Teams dürfen sie nutzen, aber Scrum verlangt sie nicht."
         }
       ]
     },

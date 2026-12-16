@@ -14,8 +14,8 @@
       "id": "T1-01",
       "type": "single_choice",
       "question": {
-        "de": "Welche Formulierung vervollständigt die Definition des Scrum Guides? „Scrum ist ein leichtgewichtiges Rahmenwerk, das Menschen, Teams und Organisationen hilft, … zu generieren.“",
-        "en": "Which phrase completes the Scrum Guide's definition? \"Scrum is a lightweight framework that helps people, teams and organizations generate …\""
+        "de": "Welche Formulierung vervollständigt die Definition des Scrum Guide 2020? „Scrum ist ein leichtgewichtiges Rahmenwerk, das Menschen, Teams und Organisationen hilft, … zu generieren.“",
+        "en": "Which phrase completes the definition in the Scrum Guide 2020? \"Scrum is a lightweight framework that helps people, teams and organizations generate …\""
       },
       "options": [
         {
@@ -147,8 +147,8 @@
       "id": "T1-04",
       "type": "multiple_choice",
       "question": {
-        "de": "Welche zwei der folgenden Elemente sind NICHT im Scrum Guide definiert?",
-        "en": "Which two of the following are NOT defined in the Scrum Guide?"
+        "de": "Welche zwei der folgenden Elemente sind NICHT im Scrum Guide 2020 definiert?",
+        "en": "Which two of the following are NOT defined in the Scrum Guide 2020?"
       },
       "options": [
         {
@@ -507,8 +507,8 @@
           "en": "Only certified people may work with Scrum.",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Guide ist frei verfügbar und verlangt kein Zertifikat.",
-            "en": "The Scrum Guide is free and does not require a certificate."
+            "de": "Der Scrum Guide 2020 ist frei verfügbar und verlangt kein Zertifikat.",
+            "en": "The Scrum Guide 2020 is free and does not require a certificate."
           }
         }
       ],
@@ -727,8 +727,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Ein Unternehmen nutzt Sprints, Daily Scrums und Sprint Reviews, aber ein Projektleiter verteilt alle Aufgaben. Es nennt das „unsere angepasste Version von Scrum“. Wie sieht das der Scrum Guide?",
-        "en": "A company runs Sprints, Daily Scrums and Sprint Reviews, but a project manager assigns all tasks. It calls this \"our adapted version of Scrum\". How does the Scrum Guide see this?"
+        "de": "Ein Unternehmen nutzt Sprints, Daily Scrums und Sprint Reviews, aber ein Projektleiter verteilt alle Aufgaben. Es nennt das „unsere angepasste Version von Scrum“. Wie sieht das der Scrum Guide 2020?",
+        "en": "A company runs Sprints, Daily Scrums and Sprint Reviews, but a project manager assigns all tasks. It calls this \"our adapted version of Scrum\". How does the Scrum Guide 2020 see this?"
       },
       "options": [
         {

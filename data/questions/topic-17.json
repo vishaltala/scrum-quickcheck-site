@@ -54,8 +54,8 @@
           "en": "The acceptance criteria",
           "correct": false,
           "explanation": {
-            "de": "Akzeptanzkriterien definiert der Scrum Guide nicht.",
-            "en": "The Scrum Guide does not define acceptance criteria."
+            "de": "Akzeptanzkriterien definiert der Scrum Guide 2020 nicht.",
+            "en": "The Scrum Guide 2020 does not define acceptance criteria."
           }
         }
       ],
@@ -218,8 +218,8 @@
           "en": "When it meets the mandatory Definition of Ready",
           "correct": false,
           "explanation": {
-            "de": "Eine Definition of Ready kommt im Scrum Guide nicht vor.",
-            "en": "The Scrum Guide does not mention a Definition of Ready."
+            "de": "Eine Definition of Ready kommt im Scrum Guide 2020 nicht vor.",
+            "en": "The Scrum Guide 2020 does not mention a Definition of Ready."
           }
         },
         {
@@ -559,8 +559,8 @@
           "en": "A Product Backlog may have at most 100 items",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Guide nennt keine Höchstzahl.",
-            "en": "The Scrum Guide sets no maximum."
+            "de": "Der Scrum Guide 2020 nennt keine Höchstzahl.",
+            "en": "The Scrum Guide 2020 sets no maximum."
           }
         },
         {

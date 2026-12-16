@@ -320,8 +320,8 @@
       "id": "T7-07",
       "type": "single_choice",
       "question": {
-        "de": "Was hat die Erfahrung laut Scrum Guide über kleinere Teams gezeigt?",
-        "en": "What has experience shown about smaller teams, according to the Scrum Guide?"
+        "de": "Was hat die Erfahrung laut Scrum Guide 2020 über kleinere Teams gezeigt?",
+        "en": "What has experience shown about smaller teams, according to the Scrum Guide 2020?"
       },
       "options": [
         {
@@ -559,8 +559,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Der Scrum Master eines kleinen Teams arbeitet auch an Einträgen im Sprint Backlog. Was sagt der Scrum Guide dazu?",
-        "en": "The Scrum Master of a small team also works on items in the Sprint Backlog. What does the Scrum Guide say about this?"
+        "de": "Der Scrum Master eines kleinen Teams arbeitet auch an Einträgen im Sprint Backlog. Was sagt der Scrum Guide 2020 dazu?",
+        "en": "The Scrum Master of a small team also works on items in the Sprint Backlog. What does the Scrum Guide 2020 say about this?"
       },
       "options": [
         {

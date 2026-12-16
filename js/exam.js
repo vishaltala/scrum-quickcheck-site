@@ -10,15 +10,12 @@ const HISTORY_KEY = "sqc-exam-history";
 start("exam", async course => {
     const { passPercent } = course.exam;
 
-const examModes = [
-    { questions: 10, minutes: 8 },
-    { questions: 20, minutes: 15 },
-    { questions: 40, minutes: 30 },
-    {
-        questions: course.exam.questions,
-        minutes: course.exam.minutes
-    }
-];
+/* Every mode gives the same time per question as the full exam: 60 min / 80 = 45 seconds */
+const examModes = [10, 20, 40, course.exam.questions].map(questions => ({
+    questions,
+    minutes: questions * course.exam.minutes / course.exam.questions
+}));
+const minutesText = m => Number.isInteger(m) ? String(m) : `${Math.floor(m)}:${String(Math.round(m % 1 * 60)).padStart(2, "0")}`;   // 7.5 -> 7:30
 
 let selectedMode = examModes[3];
 let total = selectedMode.questions;
@@ -78,7 +75,7 @@ let minutes = selectedMode.minutes;
     function startView() {
         const past = store.get(HISTORY_KEY, []);
         const stored = store.get(LAST_KEY, null);
-        const values = { n: total, m: minutes, p: passPercent, x: Math.ceil(total * passPercent / 100) };
+        const values = { n: total, m: minutesText(minutes), p: passPercent, x: Math.ceil(total * passPercent / 100) };
         return [
             h("h1", { class: "page-title", tabindex: "-1", "data-focus": true }, t("examTitle")),
             h("p", { class: "lead" }, t("examIntro")),
@@ -109,7 +106,7 @@ h("div", {
         },
         `${mode.questions} ${getLang() === "de"
             ? "Fragen"
-            : "questions"} · ${mode.minutes} min`)
+            : "questions"} · ${minutesText(mode.minutes)} min`)
     )
 ),
                 h("h2", {}, t("examRules")),

@@ -391,8 +391,8 @@
           "en": "The annual sales target",
           "correct": false,
           "explanation": {
-            "de": "Geschäftszahlen können nützlich sein, der Scrum Guide nennt aber das Product Goal.",
-            "en": "Business figures can be useful information, but the Scrum Guide names the Product Goal."
+            "de": "Geschäftszahlen können nützlich sein, der Scrum Guide 2020 nennt aber das Product Goal.",
+            "en": "Business figures can be useful information, but the Scrum Guide 2020 names the Product Goal."
           }
         }
       ],

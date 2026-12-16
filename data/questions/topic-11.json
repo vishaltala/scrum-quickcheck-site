@@ -228,8 +228,8 @@
           "en": "The first one is a \"Sprint Zero\" for the setup",
           "correct": false,
           "explanation": {
-            "de": "Einen solchen Sprint gibt es im Scrum Guide nicht.",
-            "en": "The Scrum Guide has no such Sprint."
+            "de": "Einen solchen Sprint gibt es im Scrum Guide 2020 nicht.",
+            "en": "The Scrum Guide 2020 has no such Sprint."
           }
         },
         {
@@ -269,8 +269,8 @@
           "en": "10 minutes",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Guide legt 15 Minuten fest.",
-            "en": "The Scrum Guide sets 15 minutes."
+            "de": "Der Scrum Guide 2020 legt 15 Minuten fest.",
+            "en": "The Scrum Guide 2020 sets 15 minutes."
           }
         },
         {

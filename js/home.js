@@ -126,6 +126,7 @@ function learningDashboard(course) {
     function stat(label, value) {
         return h("div", { class: "progress-stat" },
             h("span", {}, label),
+            " ",   // keeps label and number apart even without styles
             h("strong", {}, String(value))
         );
     }
@@ -166,6 +167,7 @@ function learningDashboard(course) {
                 h("div", { class: "chapter-progress-head" },
                     h("strong", {},
                         `${t("chapter")} ${chapter.id}: ${tx(chapter.title)}`),
+                    " ",
                     h("span", {}, ids.length
                         ? `${percent}%`
                         : t("comingSoon"))
