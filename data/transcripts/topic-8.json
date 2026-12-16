@@ -10,31 +10,31 @@
   [
    [
     9.84,
-    19.66,
+    18.0,
     "The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team."
    ],
    [
-    19.66,
-    21.61,
+    18.0,
+    20.7,
     "Value, not output."
    ],
    [
-    21.61,
-    33.63,
+    20.7,
+    33.06,
     "Lena must choose: a fancy unlock animation that marketing loves, or a bug where five percent of users cannot unlock their car in cold weather."
    ],
    [
-    33.63,
-    36.14,
+    33.06,
+    35.52,
     "She orders the bug first."
    ],
    [
-    36.14,
-    41.58,
+    35.52,
+    40.74,
     "Users who cannot open their car in winter stop using the app."
    ],
    [
-    41.58,
+    40.74,
     47.84,
     "Exam trap: the Product Owner maximizes the Developers' velocity: false."
    ]
@@ -42,46 +42,46 @@
   [
    [
     48.19,
-    55.11,
+    54.24,
     "The Product Owner is also accountable for effective Product Backlog management."
    ],
    [
-    55.11,
-    56.5,
+    54.24,
+    55.08,
     "Four parts."
    ],
    [
-    56.5,
-    61.63,
+    55.08,
+    59.7,
     "Developing and explicitly communicating the Product Goal."
    ],
    [
-    61.63,
-    66.77,
+    59.7,
+    65.04,
     "Creating and clearly communicating Product Backlog items."
    ],
    [
-    66.77,
-    69.78,
+    65.04,
+    68.1,
     "Ordering Product Backlog items."
    ],
    [
-    69.78,
-    76.54,
+    68.1,
+    75.24,
     "And ensuring that the Product Backlog is transparent, visible and understood."
    ],
    [
-    76.54,
-    80.78,
+    75.24,
+    80.52,
     "Memory trick: goal, items, order, transparent."
    ],
    [
-    80.78,
-    85.34,
+    80.52,
+    85.62,
     "Notice: the Guide says ordering, not prioritizing."
    ],
    [
-    85.34,
+    85.62,
     89.42,
     "An ordered list has a clear one, two, three."
    ]
@@ -89,11 +89,11 @@
   [
    [
     89.77,
-    98.65,
+    97.86,
     "The Product Owner may delegate this work to others, for example ask the Developers to write technical items."
    ],
    [
-    98.65,
+    97.86,
     102.38,
     "But the Product Owner remains accountable."
    ]
@@ -101,21 +101,21 @@
   [
    [
     102.73,
-    109.91,
+    109.8,
     "For Product Owners to succeed, the entire organization must respect their decisions."
    ],
    [
-    109.91,
-    120.13,
+    109.8,
+    119.88,
     "These decisions are visible in the content and ordering of the Product Backlog, and in the Increment at the Sprint Review."
    ],
    [
-    120.13,
-    126.27,
+    119.88,
+    125.82,
     "Bad: the department manager tells the Developers to forget Lena's list."
    ],
    [
-    126.27,
+    125.82,
     132.73,
     "Good: she goes to Lena, explains why her feature matters, and Lena decides."
    ]
@@ -123,26 +123,26 @@
   [
    [
     133.08,
-    137.33,
+    137.46,
     "The Product Owner is one person, not a committee."
    ],
    [
-    137.33,
-    144.04,
+    137.46,
+    144.6,
     "Sales, legal, security and marketing all want something, and they all go to Lena."
    ],
    [
-    144.04,
-    150.44,
+    144.6,
+    151.68,
     "She represents the needs of many stakeholders in one ordered Product Backlog."
    ],
    [
-    150.44,
-    158.16,
+    151.68,
+    158.4,
     "Those wanting to change the Product Backlog can do so by trying to convince the Product Owner."
    ],
    [
-    158.16,
+    158.4,
     165.96,
     "And if a stakeholder asks a Developer directly, the Developer refers them to the Product Owner."
    ]
@@ -150,21 +150,21 @@
   [
    [
     166.31,
-    169.57,
+    169.32,
     "What does the Product Owner not do?"
    ],
    [
-    169.57,
-    180.47,
+    169.32,
+    180.54,
     "She does not create the Sprint Backlog, does not decide how to build the work, does not assign tasks, and is not a project manager."
    ],
    [
-    180.47,
-    185.09,
+    180.54,
+    185.4,
     "Simple rule: the Product Owner decides what and why."
    ],
    [
-    185.09,
+    185.4,
     187.64,
     "The Developers decide how."
    ]
@@ -172,11 +172,11 @@
   [
    [
     187.99,
-    193.55,
+    193.92,
     "Value, goal, items, order, transparent, and one person."
    ],
    [
-    193.55,
+    193.92,
     196.19,
     "Next: the Scrum Master."
    ]
@@ -193,31 +193,31 @@
   [
    [
     9.84,
-    18.89,
+    18.53,
     "Der Product Owner ist dafür verantwortlich, den Wert des Produkts zu maximieren, der aus der Arbeit des Scrum Teams entsteht."
    ],
    [
-    18.89,
-    20.62,
+    18.53,
+    20.99,
     "Wert, nicht Output."
    ],
    [
-    20.62,
-    32.98,
+    20.99,
+    33.34,
     "Lena muss wählen: eine schicke Entsperr-Animation, die das Marketing liebt, oder ein Bug, bei dem fünf Prozent der Nutzer ihr Auto bei kaltem Wetter nicht entsperren können."
    ],
    [
-    32.98,
-    35.82,
+    33.34,
+    36.2,
     "Sie ordnet den Bug an erste Stelle."
    ],
    [
-    35.82,
-    41.96,
+    36.2,
+    41.68,
     "Nutzer, die ihr Auto im Winter nicht öffnen können, hören auf, die App zu benutzen."
    ],
    [
-    41.96,
+    41.68,
     47.84,
     "Prüfungsfalle: Der Product Owner maximiert die Velocity der Developers: falsch."
    ]
@@ -225,51 +225,51 @@
   [
    [
     48.19,
-    54.84,
+    54.7,
     "Der Product Owner ist außerdem für ein effektives Product Backlog Management verantwortlich."
    ],
    [
-    54.84,
-    56.0,
+    54.7,
+    56.09,
     "Vier Teile."
    ],
    [
-    56.0,
-    60.35,
+    56.09,
+    60.83,
     "Entwicklung und explizite Kommunikation des Product Goals."
    ],
    [
-    60.35,
-    64.9,
+    60.83,
+    65.17,
     "Erstellung und klare Kommunikation der Product Backlog Items."
    ],
    [
-    64.9,
-    67.75,
+    65.17,
+    67.99,
     "Anordnung der Product Backlog Items."
    ],
    [
-    67.75,
-    74.13,
+    67.99,
+    73.88,
     "Und Sicherstellung, dass das Product Backlog transparent, sichtbar und verständlich ist."
    ],
    [
-    74.13,
-    77.4,
+    73.88,
+    78.17,
     "Merksatz: Goal, Items, Order, Transparent."
    ],
    [
-    77.4,
-    81.54,
+    78.17,
+    81.27,
     "Das sind die Anfangsbuchstaben der englischen Begriffe."
    ],
    [
-    81.54,
-    85.41,
+    81.27,
+    85.65,
     "Beachte: Der Guide sagt ordnen, nicht priorisieren."
    ],
    [
-    85.41,
+    85.65,
     89.42,
     "Eine geordnete Liste hat eine klare Eins, Zwei, Drei."
    ]
@@ -277,11 +277,11 @@
   [
    [
     89.77,
-    98.83,
+    98.98,
     "Der Product Owner kann diese Arbeit an andere delegieren, zum Beispiel die Developers bitten, technische Items zu schreiben."
    ],
    [
-    98.83,
+    98.98,
     102.38,
     "Aber der Product Owner bleibt verantwortlich."
    ]
@@ -289,21 +289,21 @@
   [
    [
     102.73,
-    110.76,
+    110.38,
     "Damit Product Owner erfolgreich sein können, muss die gesamte Organisation ihre Entscheidungen respektieren."
    ],
    [
-    110.76,
-    119.85,
+    110.38,
+    119.79,
     "Diese Entscheidungen sind im Inhalt und in der Anordnung des Product Backlogs sichtbar und im Increment beim Sprint Review."
    ],
    [
-    119.85,
-    126.39,
+    119.79,
+    126.32,
     "Schlecht: Die Abteilungsleiterin sagt den Developers, sie sollen Lenas Liste vergessen."
    ],
    [
-    126.39,
+    126.32,
     132.73,
     "Gut: Sie geht zu Lena, erklärt, warum ihr Feature wichtig ist, und Lena entscheidet."
    ]
@@ -311,26 +311,26 @@
   [
    [
     133.08,
-    136.81,
+    137.05,
     "Der Product Owner ist eine Person, kein Komitee."
    ],
    [
-    136.81,
-    143.03,
+    137.05,
+    143.57,
     "Vertrieb, Recht, Sicherheit und Marketing wollen alle etwas, und alle gehen zu Lena."
    ],
    [
-    143.03,
-    149.24,
+    143.57,
+    149.99,
     "Sie vertritt die Bedürfnisse vieler Stakeholder in einem geordneten Product Backlog."
    ],
    [
-    149.24,
-    158.43,
+    149.99,
+    158.42,
     "Diejenigen, die das Product Backlog ändern wollen, können dies tun, indem sie versuchen, den Product Owner davon zu überzeugen."
    ],
    [
-    158.43,
+    158.42,
     165.96,
     "Und wenn ein Stakeholder einen Developer direkt fragt, verweist der Developer ihn an den Product Owner."
    ]
@@ -338,21 +338,21 @@
   [
    [
     166.31,
-    169.1,
+    169.07,
     "Was tut der Product Owner nicht?"
    ],
    [
-    169.1,
-    179.91,
+    169.07,
+    179.9,
     "Sie erstellt nicht das Sprint Backlog, entscheidet nicht, wie die Arbeit gebaut wird, weist keine Aufgaben zu und ist keine Projektmanagerin."
    ],
    [
-    179.91,
-    184.84,
+    179.9,
+    184.98,
     "Einfache Regel: Der Product Owner entscheidet, was und warum."
    ],
    [
-    184.84,
+    184.98,
     187.64,
     "Die Developers entscheiden, wie."
    ]
@@ -360,11 +360,11 @@
   [
    [
     187.99,
-    193.06,
+    193.4,
     "Wert, Goal, Items, Order, Transparent und eine Person."
    ],
    [
-    193.06,
+    193.4,
     196.19,
     "Als Nächstes: der Scrum Master."
    ]

@@ -110,7 +110,8 @@
           }
         }
       ],
-      "source_section": "Scrum Theory"
+      "source_section": "Scrum Theory",
+      "use": "exam"
     },
     {
       "id": "T2-03",
@@ -243,7 +244,8 @@
           }
         }
       ],
-      "source_section": "The Sprint"
+      "source_section": "The Sprint",
+      "use": "exam"
     },
     {
       "id": "T2-06",
@@ -386,7 +388,8 @@
           }
         }
       ],
-      "source_section": "Scrum Theory"
+      "source_section": "Scrum Theory",
+      "use": "exam"
     },
     {
       "id": "T2-09",
@@ -437,7 +440,8 @@
           }
         }
       ],
-      "source_section": "The Sprint"
+      "source_section": "The Sprint",
+      "use": "exam"
     },
     {
       "id": "T2-10",
@@ -539,7 +543,8 @@
           }
         }
       ],
-      "source_section": "Scrum Theory"
+      "source_section": "Scrum Theory",
+      "use": "exam"
     },
     {
       "id": "T2-12",
@@ -641,7 +646,8 @@
           }
         }
       ],
-      "source_section": "Scrum Theory"
+      "source_section": "Scrum Theory",
+      "use": "exam"
     },
     {
       "id": "T2-14",
@@ -669,6 +675,112 @@
           "explanation": {
             "de": "Vier Events plus der Sprint als Container ergeben insgesamt fünf Events.",
             "en": "Four events plus the Sprint as the container make five events in total."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-15",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Nach drei Sprints zeigen echte Daten, dass der geplante Termin nicht zu halten ist. Das Management besteht auf dem alten Plan, weil er so sorgfältig erstellt wurde. Wogegen verstößt das am direktesten?",
+        "en": "After three Sprints, real data shows that the planned date cannot be met. Management insists on the old plan, because it was prepared so carefully. What does this contradict most directly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Lean Thinking",
+          "en": "Lean thinking",
+          "correct": false,
+          "explanation": {
+            "de": "Dabei geht es um weniger Verschwendung. Hier ist das Hauptproblem, dass Beobachtungen ignoriert werden.",
+            "en": "It is about reducing waste. The main problem here is that observations are ignored."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Empirie",
+          "en": "Empiricism",
+          "correct": true,
+          "explanation": {
+            "de": "Entscheidungen sollten auf Beobachtungen beruhen, nicht darauf, wie viel Arbeit in einem Plan steckt.",
+            "en": "Decisions should be based on what is observed, not on how much work went into a plan."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Interdisziplinarität",
+          "en": "Cross-functionality",
+          "correct": false,
+          "explanation": {
+            "de": "Um die Fähigkeiten im Team geht es hier nicht.",
+            "en": "The skills in the team are not the topic here."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Timebox des Sprints",
+          "en": "The timebox of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Die Länge der Sprints steht nicht infrage.",
+            "en": "The length of the Sprints is not in question."
+          }
+        }
+      ],
+      "source_section": "Scrum Theory"
+    },
+    {
+      "id": "T2-16",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Team baut in Sprint 1 die ganze Datenbank, in Sprint 2 das ganze Backend und in Sprint 3 die Oberfläche. Was ist das Hauptproblem?",
+        "en": "A team builds the whole database in Sprint 1, the whole backend in Sprint 2 and the user interface in Sprint 3. What is the main problem?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Reihenfolge ist falsch, die Oberfläche sollte zuerst kommen",
+          "en": "The order is wrong, the interface should come first",
+          "correct": false,
+          "explanation": {
+            "de": "Jede Reihenfolge kompletter Schichten hat dasselbe Problem.",
+            "en": "Any order of complete layers has the same problem."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die drei Sprints sollten verschieden lang sein",
+          "en": "The three Sprints should have different lengths",
+          "correct": false,
+          "explanation": {
+            "de": "Feste Längen schaffen Beständigkeit.",
+            "en": "Fixed lengths create consistency."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Vor Sprint 1 fehlt eine ausführliche Entwurfsphase",
+          "en": "A detailed design phase is missing before Sprint 1",
+          "correct": false,
+          "explanation": {
+            "de": "Eine lange Vorabphase würde das Lernen noch weiter verzögern.",
+            "en": "A long upfront phase would delay learning even more."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Zwei Sprints lang gibt es nichts Nutzbares, aus dem man lernen kann",
+          "en": "For two Sprints there is nothing usable to learn from",
+          "correct": true,
+          "explanation": {
+            "de": "Jeder Sprint sollte ein nutzbares Increment schaffen, zum Beispiel eine kleine Funktion durch alle Schichten.",
+            "en": "Every Sprint should create a usable Increment, for example one small feature through all layers."
           }
         }
       ],

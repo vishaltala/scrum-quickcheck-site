@@ -325,7 +325,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-08",
@@ -376,7 +377,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-09",
@@ -458,7 +460,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-11",
@@ -509,7 +512,8 @@
           }
         }
       ],
-      "source_section": "End Note"
+      "source_section": "End Note",
+      "use": "exam"
     },
     {
       "id": "T1-12",
@@ -560,7 +564,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-13",
@@ -662,7 +667,8 @@
           }
         }
       ],
-      "source_section": "Scrum Definition"
+      "source_section": "Scrum Definition",
+      "use": "exam"
     },
     {
       "id": "T1-15",
@@ -710,6 +716,112 @@
           "explanation": {
             "de": "Eine solche Freigabe gibt es nicht.",
             "en": "No such approval exists."
+          }
+        }
+      ],
+      "source_section": "Scrum Definition"
+    },
+    {
+      "id": "T1-16",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Unternehmen nutzt Sprints, Daily Scrums und Sprint Reviews, aber ein Projektleiter verteilt alle Aufgaben. Es nennt das „unsere angepasste Version von Scrum“. Wie sieht das der Scrum Guide?",
+        "en": "A company runs Sprints, Daily Scrums and Sprint Reviews, but a project manager assigns all tasks. It calls this \"our adapted version of Scrum\". How does the Scrum Guide see this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ist Scrum, weil alle Events stattfinden",
+          "en": "It is Scrum, because all the events take place",
+          "correct": false,
+          "explanation": {
+            "de": "Es sind nicht alle Events genannt, und auch die Verantwortlichkeiten gehören zu Scrum.",
+            "en": "Not all events are mentioned, and accountabilities belong to Scrum as well."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist Scrum, weil man ein Rahmenwerk anpassen darf",
+          "en": "It is Scrum, because a framework may be adapted",
+          "correct": false,
+          "explanation": {
+            "de": "Man darf Praktiken ergänzen, die Teile von Scrum selbst sind aber unveränderlich.",
+            "en": "You may add practices, but the parts of Scrum itself are immutable."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es kann nützlich sein, aber das Ergebnis ist nicht Scrum",
+          "en": "It may be useful, but the result is not Scrum",
+          "correct": true,
+          "explanation": {
+            "de": "Nur Teile von Scrum umzusetzen ist möglich. Scrum existiert aber nur in seiner Gesamtheit.",
+            "en": "Implementing only parts of Scrum is possible. Scrum exists only in its entirety."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es ist verboten, nur Teile von Scrum zu nutzen",
+          "en": "It is forbidden to use only parts of Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Der Guide verbietet es nicht. Er sagt nur, dass das Ergebnis nicht Scrum ist.",
+            "en": "The guide does not forbid it. It only says that the result is not Scrum."
+          }
+        }
+      ],
+      "source_section": "End Note"
+    },
+    {
+      "id": "T1-17",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Welche zwei Entscheidungen überlässt Scrum bewusst dem Team?",
+        "en": "Which two decisions does Scrum deliberately leave to the team?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Mit welcher Technik es die Größe von Einträgen bestimmt",
+          "en": "Which technique it uses to size items",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum schreibt keine bestimmte Technik vor, etwa Story Points.",
+            "en": "Scrum requires no particular technique such as Story Points."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ob eine Sprint Retrospective stattfindet",
+          "en": "Whether a Sprint Retrospective takes place",
+          "correct": false,
+          "explanation": {
+            "de": "Alle fünf Events gehören zu Scrum und sind nicht freiwillig.",
+            "en": "All five events belong to Scrum and are not optional."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ob ein Increment die Definition of Done erfüllen muss",
+          "en": "Whether an Increment has to meet the Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit, die sie nicht erfüllt, gehört nicht zu einem Increment.",
+            "en": "Work that does not meet it is not part of an Increment."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Wie das Daily Scrum aufgebaut ist",
+          "en": "How the Daily Scrum is structured",
+          "correct": true,
+          "explanation": {
+            "de": "Die Developers wählen den Aufbau, solange er das Sprint Goal in den Mittelpunkt stellt.",
+            "en": "The Developers choose the structure, as long as it focuses on the Sprint Goal."
           }
         }
       ],

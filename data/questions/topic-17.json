@@ -295,6 +295,296 @@
         }
       ],
       "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wofür stehen die Artefakte von Scrum?",
+        "en": "What do Scrum's artifacts represent?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Für Termine oder Entscheidungen",
+          "en": "Meetings or decisions",
+          "correct": false,
+          "explanation": {
+            "de": "Termine sind Events, keine Artefakte.",
+            "en": "Meetings are events, not artifacts."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Für Arbeit oder Wert",
+          "en": "Work or value",
+          "correct": true,
+          "explanation": {
+            "de": "Product Backlog und Sprint Backlog zeigen Arbeit, das Increment zeigt Wert.",
+            "en": "The Product Backlog and Sprint Backlog show work, the Increment shows value."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Für Personen oder Abteilungen",
+          "en": "People or departments",
+          "correct": false,
+          "explanation": {
+            "de": "Personen beschreibt Scrum über Verantwortlichkeiten.",
+            "en": "Scrum describes people through accountabilities."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Für Kosten oder Termine",
+          "en": "Costs or deadlines",
+          "correct": false,
+          "explanation": {
+            "de": "Beides kann wichtig sein, dafür sind die Artefakte aber nicht gemacht.",
+            "en": "Both can matter, but the artifacts are not made for them."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Was sollen die Scrum-Artefakte maximieren?",
+        "en": "What are the Scrum artifacts designed to maximize?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Anzahl der Dokumente",
+          "en": "The number of documents",
+          "correct": false,
+          "explanation": {
+            "de": "Mehr Papier macht die Arbeit nicht klarer.",
+            "en": "More paper does not make the work clearer."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Kontrolle durch das Management",
+          "en": "Control by the management",
+          "correct": false,
+          "explanation": {
+            "de": "Die Artefakte helfen allen, nicht nur Führungskräften.",
+            "en": "The artifacts help everyone, not only managers."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Tempo der Developers",
+          "en": "The speed of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Tempo ist nicht der Zweck der Artefakte.",
+            "en": "Speed is not the purpose of the artifacts."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Transparenz wichtiger Informationen",
+          "en": "The transparency of key information",
+          "correct": true,
+          "explanation": {
+            "de": "So haben alle, die sie prüfen, dieselbe Grundlage für Anpassungen.",
+            "en": "Everyone who inspects them then has the same basis for adaptation."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-09",
+      "type": "single_choice",
+      "question": {
+        "de": "Das Product Backlog ist „emergent“. Was bedeutet das?",
+        "en": "The Product Backlog is \"emergent\". What does this mean?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es ändert sich laufend, wenn man mehr lernt",
+          "en": "It keeps changing as more is learned",
+          "correct": true,
+          "explanation": {
+            "de": "Es besteht so lange wie das Produkt und ist nie vollständig.",
+            "en": "It exists as long as the product does and is never complete."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es enthält nur dringende Arbeit",
+          "en": "It only contains urgent work",
+          "correct": false,
+          "explanation": {
+            "de": "Emergent bedeutet nicht dringend.",
+            "en": "Emergent does not mean urgent."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es wird einmal am Anfang geschrieben",
+          "en": "It is written once at the start",
+          "correct": false,
+          "explanation": {
+            "de": "Das wäre das Gegenteil von emergent.",
+            "en": "That would be the opposite of emergent."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es wird vom Management erstellt",
+          "en": "It is created by the management",
+          "correct": false,
+          "explanation": {
+            "de": "Für das Product Backlog ist der Product Owner verantwortlich.",
+            "en": "The Product Owner is accountable for the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T17-10",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Weil jedes Artefakt ein Commitment hat, gibt es in Scrum sechs Artefakte.",
+        "en": "True or false: Because each artifact has a commitment, Scrum has six artifacts."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": false,
+          "explanation": {
+            "de": "Es gibt drei Artefakte. Ein Commitment ist Teil seines Artefakts und kein eigenes Artefakt.",
+            "en": "There are three artifacts. A commitment is part of its artifact and not an artifact of its own."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": true,
+          "explanation": {
+            "de": "Es gibt drei Artefakte. Ein Commitment ist Teil seines Artefakts und kein eigenes Artefakt.",
+            "en": "There are three artifacts. A commitment is part of its artifact and not an artifact of its own."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Zwei Stakeholder sehen sich dasselbe Product Backlog an und ziehen völlig verschiedene Schlüsse, was als Nächstes kommt. Was muss besser werden?",
+        "en": "Two stakeholders look at the same Product Backlog and come to completely different conclusions about what comes next. What needs to improve?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Seine Vollständigkeit",
+          "en": "Its completeness",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Product Backlog ist nie vollständig, und mehr Einträge machen es nicht klarer.",
+            "en": "A Product Backlog is never complete, and more items would not make it clearer."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Seine Vertraulichkeit",
+          "en": "Its confidentiality",
+          "correct": false,
+          "explanation": {
+            "de": "Das Artefakt zu verbergen würde das Problem verschärfen.",
+            "en": "Hiding the artifact would make the problem worse."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Seine Schätzungen in Story Points",
+          "en": "Its estimates in Story Points",
+          "correct": false,
+          "explanation": {
+            "de": "Story Points sagen nicht, was als Nächstes kommt.",
+            "en": "Story Points do not say what comes next."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Seine Transparenz",
+          "en": "Its transparency",
+          "correct": true,
+          "explanation": {
+            "de": "Sichtbar zu sein genügt nicht. Das Product Backlog muss auch verstanden werden.",
+            "en": "Being visible is not enough. The Product Backlog must also be understood."
+          }
+        }
+      ],
+      "source_section": "Scrum Artifacts"
+    },
+    {
+      "id": "T17-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Das Product Backlog hat 400 Einträge, viele davon über zwei Jahre alt. Der Product Owner behält alle, „damit die Liste vollständig ist“. Was wird dabei übersehen?",
+        "en": "The Product Backlog has 400 items, many of them over two years old. The Product Owner keeps them all \"so that the list is complete\". What does this overlook?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ein Product Backlog ändert sich laufend und ist nie vollständig",
+          "en": "A Product Backlog keeps changing and is never complete",
+          "correct": true,
+          "explanation": {
+            "de": "Veraltete Einträge dürfen weg. Sie verdecken die wirklich wichtige Arbeit.",
+            "en": "Outdated items can be removed. They make the really important work harder to see."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ein Product Backlog darf höchstens 100 Einträge haben",
+          "en": "A Product Backlog may have at most 100 items",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide nennt keine Höchstzahl.",
+            "en": "The Scrum Guide sets no maximum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Alte Einträge gehören nach oben, weil sie am längsten warten",
+          "en": "Old items belong at the top, because they have waited longest",
+          "correct": false,
+          "explanation": {
+            "de": "Das Alter sagt nichts über den Wert.",
+            "en": "Age says nothing about value."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur der Scrum Master darf alte Einträge löschen",
+          "en": "Only the Scrum Master may delete old items",
+          "correct": false,
+          "explanation": {
+            "de": "Für das Product Backlog ist der Product Owner verantwortlich.",
+            "en": "The Product Owner is accountable for the Product Backlog."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
     }
   ]
 }

@@ -295,6 +295,296 @@
         }
       ],
       "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wann entsteht das Sprint Goal?",
+        "en": "When is the Sprint Goal created?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Im Sprint Review",
+          "en": "In the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Dort wird das Ergebnis des Sprints überprüft.",
+            "en": "There the outcome of the Sprint is inspected."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Im ersten Daily Scrum",
+          "en": "In the first Daily Scrum",
+          "correct": false,
+          "explanation": {
+            "de": "Das Daily Scrum braucht das Sprint Goal bereits als Grundlage.",
+            "en": "The Daily Scrum needs the Sprint Goal as its basis."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Während des Sprint Plannings",
+          "en": "During Sprint Planning",
+          "correct": true,
+          "explanation": {
+            "de": "Es wird dann Teil des Sprint Backlogs.",
+            "en": "It is then added to the Sprint Backlog."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Einmal für alle Sprints zu Beginn des Produkts",
+          "en": "Once for all Sprints at the start of the product",
+          "correct": false,
+          "explanation": {
+            "de": "Jeder Sprint hat sein eigenes Sprint Goal.",
+            "en": "Every Sprint has its own Sprint Goal."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Worauf verpflichten sich die Developers im Sprint?",
+        "en": "What do the Developers commit to in the Sprint?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Darauf, jeden ausgewählten Eintrag fertigzustellen",
+          "en": "To finishing every selected item",
+          "correct": false,
+          "explanation": {
+            "de": "Die Auswahl ist eine Prognose und darf sich ändern.",
+            "en": "The selection is a forecast and may change."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Auf eine feste Zahl von Story Points",
+          "en": "To a fixed number of Story Points",
+          "correct": false,
+          "explanation": {
+            "de": "Story Points sind kein Teil von Scrum.",
+            "en": "Story Points are not part of Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Auf Überstunden, falls nötig",
+          "en": "To working overtime if needed",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum setzt auf ein dauerhaft durchhaltbares Tempo.",
+            "en": "Scrum aims at a sustainable pace."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Auf das Sprint Goal",
+          "en": "To the Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Das lässt Spielraum bei der genauen Arbeit.",
+            "en": "This leaves room for changes in the exact work."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-09",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Das Sprint Goal ermutigt das Scrum Team, zusammenzuarbeiten statt an getrennten Initiativen.",
+        "en": "True or false: The Sprint Goal encourages the Scrum Team to work together instead of on separate initiatives."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Ein einziges Ziel schafft Zusammenhalt und Fokus.",
+            "en": "A single objective creates coherence and focus."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Ein einziges Ziel schafft Zusammenhalt und Fokus.",
+            "en": "A single objective creates coherence and focus."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Vier Developers arbeiten an vier Themen ohne Zusammenhang, und niemand kann sagen, wofür der Sprint da ist. Was fehlt am deutlichsten?",
+        "en": "Four Developers work on four unrelated topics, and nobody can say what the Sprint is for. What is missing most clearly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Eine Teamleitung",
+          "en": "A team lead",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Scrum Team hat keine Hierarchie.",
+            "en": "A Scrum Team has no hierarchy."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ein gemeinsames Sprint Goal",
+          "en": "A common Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Es würde allen sagen, warum der Sprint wertvoll ist.",
+            "en": "It would tell everyone why the Sprint is valuable."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ein längerer Sprint",
+          "en": "A longer Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Mehr Zeit schafft keine gemeinsame Richtung.",
+            "en": "More time does not create a common direction."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine genauere Aufgabenliste",
+          "en": "A more detailed task list",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Aufgabenliste erklärt nicht den Zweck.",
+            "en": "A list of tasks does not explain the purpose."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Am Ende des Sprints sind drei von acht ausgewählten Einträgen nicht fertig, aber das Sprint Goal ist erreicht. Wie beurteilst du das?",
+        "en": "At the end of the Sprint, three of eight selected items are not done, but the Sprint Goal has been reached. How do you judge this?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Sprint ist gescheitert, weil die Prognose falsch war",
+          "en": "The Sprint failed, because the forecast was wrong",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Prognose darf anders ausgehen. Sie ist kein Versprechen.",
+            "en": "A forecast may turn out differently. It is not a promise."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Sprint wird verlängert, bis alle acht Einträge fertig sind",
+          "en": "The Sprint is extended until all eight items are done",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints werden nicht verlängert.",
+            "en": "Sprints are not extended."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die drei Einträge gehen automatisch in den nächsten Sprint über",
+          "en": "The three items automatically move into the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Sie kommen zurück ins Product Backlog und werden neu betrachtet.",
+            "en": "They return to the Product Backlog and are considered again."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Developers haben ihr Commitment erfüllt",
+          "en": "The Developers have met their commitment",
+          "correct": true,
+          "explanation": {
+            "de": "Sie verpflichten sich auf das Sprint Goal und nicht auf die Liste der Einträge.",
+            "en": "They commit to the Sprint Goal and not to the list of items."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
+    },
+    {
+      "id": "T20-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Zur Hälfte des Sprints hat der Product Owner eine Idee, die mehr Wert verspricht als das aktuelle, weiterhin sinnvolle Sprint Goal. Was gilt?",
+        "en": "Halfway through the Sprint, the Product Owner has an idea that promises more value than the current Sprint Goal, which is still useful. What applies?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Sprint Goal wird geändert, wenn alle Developers zustimmen",
+          "en": "The Sprint Goal is changed if all Developers agree",
+          "correct": false,
+          "explanation": {
+            "de": "Das Sprint Goal steht für den Sprint fest, auch wenn allen die neue Idee gefällt.",
+            "en": "The Sprint Goal is fixed for the Sprint, even if everyone likes the new idea."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Das Sprint Goal bleibt, und die Idee kommt ins Product Backlog",
+          "en": "The Sprint Goal stays, and the idea goes into the Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Sie kann im Mittelpunkt des nächsten Sprints stehen.",
+            "en": "It can be the focus of the next Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Team verfolgt für den Rest des Sprints beide Ziele",
+          "en": "The team pursues both goals for the rest of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Sprint hat nur ein Ziel.",
+            "en": "A Sprint has a single objective."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Der Product Owner muss den Sprint abbrechen",
+          "en": "The Product Owner must cancel the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Abbruch ist möglich, wenn das Ziel hinfällig ist. Hier ist es weiterhin sinnvoll.",
+            "en": "Cancelling is possible if the goal is obsolete. Here it is still useful."
+          }
+        }
+      ],
+      "source_section": "Sprint Goal"
     }
   ]
 }

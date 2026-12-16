@@ -295,6 +295,349 @@
         }
       ],
       "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wem stellt das Scrum Team die Ergebnisse seiner Arbeit vor?",
+        "en": "To whom does the Scrum Team present the results of its work?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den wichtigsten Stakeholdern",
+          "en": "To the key stakeholders",
+          "correct": true,
+          "explanation": {
+            "de": "Sie kennen Bedarf und Markt und helfen zu entscheiden, was als Nächstes kommt.",
+            "en": "They know the needs and the market and help decide what to do next."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur dem Product Owner",
+          "en": "Only to the Product Owner",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner gehört zum Scrum Team und stellt mit vor.",
+            "en": "The Product Owner is part of the Scrum Team and presents with it."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Allen Mitarbeitenden des Unternehmens",
+          "en": "To all employees of the company",
+          "correct": false,
+          "explanation": {
+            "de": "Wichtig sind die Personen, die ein Interesse am Produkt haben.",
+            "en": "The people who matter are those with a stake in the product."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Einem Freigabegremium",
+          "en": "To an approval board",
+          "correct": false,
+          "explanation": {
+            "de": "Eine formelle Freigabe des Increments gibt es in Scrum nicht.",
+            "en": "Scrum has no formal approval of the Increment."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Über den Fortschritt zu welchem Ziel wird im Sprint Review gesprochen?",
+        "en": "Toward which goal is progress discussed at the Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Zu den persönlichen Zielen der Developers",
+          "en": "The personal goals of the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Im Event geht es um das Produkt, nicht um einzelne Personen.",
+            "en": "The event is about the product, not about individuals."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Zur angestrebten Velocity",
+          "en": "The target velocity",
+          "correct": false,
+          "explanation": {
+            "de": "Velocity ist in Scrum kein Ziel.",
+            "en": "Velocity is not a goal in Scrum."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zum Product Goal",
+          "en": "The Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Die Teilnehmenden sehen, wie weit das Produkt ist und was als Nächstes geschehen sollte.",
+            "en": "The participants see how far the product has come and what should happen next."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Zum jährlichen Umsatzziel",
+          "en": "The annual sales target",
+          "correct": false,
+          "explanation": {
+            "de": "Geschäftszahlen können nützlich sein, der Scrum Guide nennt aber das Product Goal.",
+            "en": "Business figures can be useful information, but the Scrum Guide names the Product Goal."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-09",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Im Sprint Review arbeiten Scrum Team und Stakeholder gemeinsam daran, was als Nächstes zu tun ist.",
+        "en": "True or false: At the Sprint Review, the Scrum Team and the stakeholders work together on what to do next."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Grundlage sind das Erreichte und die Veränderungen im Umfeld.",
+            "en": "They use what was accomplished and what has changed in the environment as a basis."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Grundlage sind das Erreichte und die Veränderungen im Umfeld.",
+            "en": "They use what was accomplished and what has changed in the environment as a basis."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Ein Team zeigt eine Stunde lang Folien und lässt keine Fragen zu. Was fehlt diesem Sprint Review?",
+        "en": "A team shows slides for an hour and takes no questions. What is missing in this Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die formelle Abnahme des Increments",
+          "en": "The formal approval of the Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Abnahme gehört nicht zum Sprint Review.",
+            "en": "Approval is not part of the Sprint Review."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Zusammenarbeit mit den Stakeholdern",
+          "en": "Collaboration with the stakeholders",
+          "correct": true,
+          "explanation": {
+            "de": "Das Sprint Review ist ein Arbeitstermin und sollte sich nicht auf eine Präsentation beschränken.",
+            "en": "The Sprint Review is a working session and should not be limited to a presentation."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Bewertung jedes einzelnen Developers",
+          "en": "An evaluation of each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Überprüft wird das Ergebnis des Sprints, nicht die Personen.",
+            "en": "The outcome of the Sprint is inspected, not the people."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ein fester Zeitplan für das ganze Jahr",
+          "en": "A fixed schedule for the whole year",
+          "correct": false,
+          "explanation": {
+            "de": "Bei komplexer Arbeit wird der Plan immer wieder angepasst.",
+            "en": "In complex work, the plan is adapted again and again."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Am Ende des Sprints erfüllt kein einziger Eintrag die Definition of Done. Sollte das Sprint Review stattfinden?",
+        "en": "At the end of the Sprint, not a single item meets the Definition of Done. Should the Sprint Review take place?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Ja, denn Ergebnis und nächste Schritte müssen trotzdem besprochen werden",
+          "en": "Yes, because the outcome and the next steps still need to be discussed",
+          "correct": true,
+          "explanation": {
+            "de": "Auch ein Sprint ohne Increment ist ein wichtiges Ergebnis. Die unfertige Arbeit selbst wird nicht präsentiert.",
+            "en": "A Sprint without an Increment is an important result, too. The unfinished work itself is not presented."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ja, und die unfertigen Einträge werden als Vorschau gezeigt",
+          "en": "Yes, and the unfinished items are shown as a preview",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit, die die Definition of Done nicht erfüllt, wird nicht präsentiert.",
+            "en": "Work that does not meet the Definition of Done is not presented."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nein, es wird verschoben, bis etwas fertig ist",
+          "en": "No, it is postponed until something is done",
+          "correct": false,
+          "explanation": {
+            "de": "Zu jedem Sprint gehört ein Sprint Review, und der Sprint endet pünktlich.",
+            "en": "Every Sprint includes a Sprint Review, and the Sprint ends on time."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nein, in diesem Fall genügt die Sprint Retrospective",
+          "en": "No, the Sprint Retrospective is enough in this case",
+          "correct": false,
+          "explanation": {
+            "de": "Die Stakeholder würden von der Lage nichts erfahren.",
+            "en": "The stakeholders would not learn about the situation."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Im Sprint Review gefällt den Stakeholdern eine Funktion nicht, die die Definition of Done erfüllt. Was ist richtig?",
+        "en": "At the Sprint Review, stakeholders do not like a feature that meets the Definition of Done. What is right?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Funktion verliert ihren Status und gehört nicht mehr zum Increment",
+          "en": "The feature loses its status and is no longer part of the Increment",
+          "correct": false,
+          "explanation": {
+            "de": "Ob Arbeit fertig ist, hängt von der Definition of Done ab, nicht von Zustimmung.",
+            "en": "Whether work is done depends on the Definition of Done, not on approval."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers müssen sie vor der Sprint Retrospective umbauen",
+          "en": "The Developers must rebuild it before the Sprint Retrospective",
+          "correct": false,
+          "explanation": {
+            "de": "Neue Arbeit wird zuerst im Product Backlog eingeordnet.",
+            "en": "New work is ordered in the Product Backlog first."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Sprint gilt als gescheitert und wird wiederholt",
+          "en": "The Sprint counts as failed and is repeated",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints werden in Scrum nicht wiederholt.",
+            "en": "Scrum does not repeat Sprints."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Feedback kann zu Änderungen im Product Backlog führen",
+          "en": "The feedback may lead to changes in the Product Backlog",
+          "correct": true,
+          "explanation": {
+            "de": "Die Funktion bleibt fertig, und der Product Owner entscheidet, wie es weitergeht.",
+            "en": "The feature remains done, and the Product Owner decides what happens next."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
+    },
+    {
+      "id": "T15-13",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Der Product Owner sieht die Ergebnisse zum ersten Mal im Sprint Review und nimmt dann jeden Eintrag an oder lehnt ihn ab. Was ist das Hauptproblem?",
+        "en": "The Product Owner sees the results for the first time at the Sprint Review and then accepts or rejects each item. What is the main problem?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Stattdessen sollte der Scrum Master die Einträge abnehmen",
+          "en": "The Scrum Master should accept the items instead",
+          "correct": false,
+          "explanation": {
+            "de": "Es bliebe ein Abnahmetermin, nur mit einer anderen Person.",
+            "en": "It would still be an approval meeting, just with another person."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Product Owner darf nicht am Sprint Review teilnehmen",
+          "en": "The Product Owner must not attend the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Das ganze Scrum Team nimmt teil.",
+            "en": "The whole Scrum Team takes part."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Event wird als Abnahmetermin missbraucht",
+          "en": "The event is misused as an approval meeting",
+          "correct": true,
+          "explanation": {
+            "de": "Es ist ein Arbeitstermin. Der Product Owner gehört zum Team und kann jeden Tag Feedback geben.",
+            "en": "It is a working session. The Product Owner is part of the team and can give feedback every day."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Entscheidung gehört in die Sprint Retrospective",
+          "en": "The decision should be made in the Sprint Retrospective",
+          "correct": false,
+          "explanation": {
+            "de": "In der Retrospective geht es um die Arbeitsweise.",
+            "en": "The Retrospective is about the way of working."
+          }
+        }
+      ],
+      "source_section": "Sprint Review"
     }
   ]
 }

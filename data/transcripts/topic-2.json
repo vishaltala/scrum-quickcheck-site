@@ -3,26 +3,26 @@
   [
    [
     0.0,
-    1.56,
+    1.5,
     "Meet Team Waterfall."
    ],
    [
-    1.56,
-    7.84,
+    1.5,
+    7.8,
     "They plan everything in month one, build for twelve months, and show the product in month thirteen."
    ],
    [
-    7.84,
-    10.96,
+    7.8,
+    10.62,
     "The customer says: this is not what we wanted."
    ],
    [
-    10.96,
-    12.45,
+    10.62,
+    12.66,
     "Twelve months lost."
    ],
    [
-    12.45,
+    12.66,
     14.25,
     "Scrum works differently."
    ]
@@ -30,16 +30,16 @@
   [
    [
     14.6,
-    18.39,
+    18.42,
     "Scrum is founded on empiricism and lean thinking."
    ],
    [
-    18.39,
-    21.7,
+    18.42,
+    22.08,
     "Exam tip: the 2020 Scrum Guide names both."
    ],
    [
-    21.7,
+    22.08,
     24.81,
     "Older guides only mentioned empiricism."
    ]
@@ -47,36 +47,36 @@
   [
    [
     25.16,
-    32.59,
+    32.52,
     "Empiricism asserts that knowledge comes from experience and making decisions based on what is observed."
    ],
    [
-    32.59,
-    35.04,
+    32.52,
+    35.4,
     "In simple words: do not guess."
    ],
    [
-    35.04,
-    38.99,
+    35.4,
+    39.48,
     "Try something, look at the real result, then decide."
    ],
    [
-    38.99,
-    40.63,
+    39.48,
+    40.92,
     "Aylin is a tester."
    ],
    [
-    40.63,
-    46.22,
+    40.92,
+    46.14,
     "She does not assume the control unit works because the design looks correct."
    ],
    [
-    46.22,
-    52.15,
+    46.14,
+    52.68,
     "She runs the test, observes the real signals, and decides based on what she sees."
    ],
    [
-    52.15,
+    52.68,
     55.9,
     "Scrum applies this thinking to the whole product."
    ]
@@ -84,21 +84,21 @@
   [
    [
     56.25,
-    60.36,
+    60.54,
     "Lean thinking reduces waste and focuses on the essentials."
    ],
    [
-    60.36,
-    63.95,
+    60.54,
+    63.84,
     "Our car key team planned fifteen settings screens."
    ],
    [
-    63.95,
-    65.62,
+    63.84,
+    65.64,
     "Users need only two."
    ],
    [
-    65.62,
+    65.64,
     71.21,
     "Lean thinking says: build the two, and do not waste effort on the other thirteen."
    ]
@@ -106,16 +106,16 @@
   [
    [
     71.56,
-    78.69,
+    78.48,
     "Scrum employs an iterative, incremental approach to optimize predictability and to control risk."
    ],
    [
-    78.69,
-    88.28,
+    78.48,
+    88.14,
     "Iterative means repeating in cycles and improving each time: Sprint one, Sprint two, Sprint three, each one learning from the last."
    ],
    [
-    88.28,
+    88.14,
     96.18,
     "Incremental means building small usable pieces that add up: first unlock, then key sharing, then auto lock."
    ]
@@ -123,21 +123,21 @@
   [
    [
     96.53,
-    98.57,
+    98.46,
     "Why does this control risk?"
    ],
    [
-    98.57,
-    104.94,
+    98.46,
+    104.82,
     "If the team goes in the wrong direction, they find out after one Sprint, not after twelve months."
    ],
    [
-    104.94,
-    107.79,
+    104.82,
+    107.22,
     "And why does it optimize predictability?"
    ],
    [
-    107.79,
+    107.22,
     114.16,
     "After a few Sprints, there is real data about what the team can deliver, so forecasts get better."
    ]
@@ -152,11 +152,11 @@
   [
    [
     126.52,
-    137.76,
+    137.22,
     "To run empiricism, Scrum has five events: the Sprint, which is the container, with Sprint Planning, Daily Scrum, Sprint Review and Sprint Retrospective inside it."
    ],
    [
-    137.76,
+    137.22,
     143.11,
     "And it has three artifacts: Product Backlog, Sprint Backlog and Increment."
    ]
@@ -164,26 +164,26 @@
   [
    [
     143.46,
-    144.64,
+    144.12,
     "Quick check."
    ],
    [
-    144.64,
-    148.65,
+    144.12,
+    148.62,
     "Scrum is founded on empiricism and lean thinking: true."
    ],
    [
-    148.65,
-    153.39,
+    148.62,
+    153.72,
     "Empiricism means deciding based on a detailed upfront plan: false."
    ],
    [
-    153.39,
-    155.89,
+    153.72,
+    155.82,
     "That is the predictive approach."
    ],
    [
-    155.89,
+    155.82,
     159.57,
     "Next: the three pillars that make empiricism work."
    ]
@@ -193,26 +193,26 @@
   [
    [
     0.0,
-    1.94,
+    2.02,
     "Lerne Team Waterfall kennen."
    ],
    [
-    1.94,
-    7.81,
+    2.02,
+    8.35,
     "Sie planen alles in Monat eins, bauen zwölf Monate lang und zeigen das Produkt in Monat dreizehn."
    ],
    [
-    7.81,
-    10.83,
+    8.35,
+    10.96,
     "Der Kunde sagt: Das ist nicht, was wir wollten."
    ],
    [
-    10.83,
-    12.43,
+    10.96,
+    12.69,
     "Zwölf Monate verloren."
    ],
    [
-    12.43,
+    12.69,
     14.25,
     "Scrum funktioniert anders."
    ]
@@ -220,16 +220,16 @@
   [
    [
     14.6,
-    18.1,
+    17.99,
     "Scrum basiert auf Empirie und Lean Thinking."
    ],
    [
-    18.1,
-    21.87,
+    17.99,
+    22.21,
     "Prüfungstipp: Der Scrum Guide 2020 nennt beides."
    ],
    [
-    21.87,
+    22.21,
     24.81,
     "Ältere Guides erwähnten nur Empirie."
    ]
@@ -237,36 +237,36 @@
   [
    [
     25.16,
-    32.82,
+    32.73,
     "Empirie bedeutet, dass Wissen aus Erfahrung gewonnen wird und Entscheidungen auf der Grundlage von Beobachtungen getroffen werden."
    ],
    [
-    32.82,
-    34.95,
+    32.73,
+    35.11,
     "In einfachen Worten: Rate nicht."
    ],
    [
-    34.95,
-    39.4,
+    35.11,
+    39.95,
     "Probiere etwas aus, schaue dir das echte Ergebnis an und entscheide dann."
    ],
    [
-    39.4,
-    40.81,
+    39.95,
+    41.56,
     "Aylin ist Testerin."
    ],
    [
-    40.81,
-    46.1,
+    41.56,
+    46.54,
     "Sie nimmt nicht an, dass das Steuergerät funktioniert, weil das Design korrekt aussieht."
    ],
    [
-    46.1,
-    52.63,
+    46.54,
+    52.77,
     "Sie führt den Test aus, beobachtet die echten Signale und entscheidet auf der Grundlage dessen, was sie sieht."
    ],
    [
-    52.63,
+    52.77,
     55.9,
     "Scrum wendet dieses Denken auf das ganze Produkt an."
    ]
@@ -274,21 +274,21 @@
   [
    [
     56.25,
-    60.67,
+    60.75,
     "Lean Thinking reduziert Verschwendung und fokussiert auf das Wesentliche."
    ],
    [
-    60.67,
-    64.32,
+    60.75,
+    64.46,
     "Unser Car-Key-Team plante fünfzehn Einstellungsbildschirme."
    ],
    [
-    64.32,
-    66.05,
+    64.46,
+    66.31,
     "Nutzer brauchen nur zwei."
    ],
    [
-    66.05,
+    66.31,
     71.21,
     "Lean Thinking sagt: Baue die zwei und verschwende keine Mühe auf die anderen dreizehn."
    ]
@@ -296,16 +296,16 @@
   [
    [
     71.56,
-    78.7,
+    79.12,
     "Scrum verwendet einen iterativen, inkrementellen Ansatz zur Optimierung der Vorhersagbarkeit und zur Risikokontrolle."
    ],
    [
-    78.7,
-    87.41,
+    79.12,
+    88.01,
     "Iterativ bedeutet, in Zyklen zu wiederholen und sich jedes Mal zu verbessern: Sprint eins, Sprint zwei, Sprint drei, jeder lernt vom vorherigen."
    ],
    [
-    87.41,
+    88.01,
     96.18,
     "Inkrementell bedeutet, kleine nutzbare Stücke zu bauen, die sich addieren: zuerst Entsperren, dann Schlüssel teilen, dann automatisch verriegeln."
    ]
@@ -313,21 +313,21 @@
   [
    [
     96.53,
-    98.6,
+    98.62,
     "Warum kontrolliert das Risiken?"
    ],
    [
-    98.6,
-    105.04,
+    98.62,
+    104.59,
     "Wenn das Team in die falsche Richtung geht, findet es das nach einem Sprint heraus, nicht nach zwölf Monaten."
    ],
    [
-    105.04,
-    107.83,
+    104.59,
+    107.79,
     "Und warum optimiert es die Vorhersagbarkeit?"
    ],
    [
-    107.83,
+    107.79,
     114.16,
     "Nach ein paar Sprints gibt es echte Daten darüber, was das Team liefern kann, also werden Prognosen besser."
    ]
@@ -342,11 +342,11 @@
   [
    [
     126.52,
-    137.76,
+    138.0,
     "Um Empirie umzusetzen, hat Scrum fünf Events: den Sprint, der der Container ist, mit Sprint Planning, Daily Scrum, Sprint Review und Sprint Retrospective darin."
    ],
    [
-    137.76,
+    138.0,
     143.11,
     "Und es hat drei Artefakte: Product Backlog, Sprint Backlog und Increment."
    ]
@@ -354,26 +354,26 @@
   [
    [
     143.46,
-    144.42,
+    144.48,
     "QuickCheck."
    ],
    [
-    144.42,
-    147.61,
+    144.48,
+    147.92,
     "Scrum basiert auf Empirie und Lean Thinking: wahr."
    ],
    [
-    147.61,
-    153.36,
+    147.92,
+    153.44,
     "Empirie bedeutet, auf der Grundlage eines detaillierten Plans im Voraus zu entscheiden: falsch."
    ],
    [
-    153.36,
-    155.58,
+    153.44,
+    155.73,
     "Das ist der vorhersagende Ansatz."
    ],
    [
-    155.58,
+    155.73,
     159.57,
     "Als Nächstes: die drei Säulen, die Empirie funktionieren lassen."
    ]

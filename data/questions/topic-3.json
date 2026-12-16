@@ -110,7 +110,8 @@
           }
         }
       ],
-      "source_section": "Scrum Theory"
+      "source_section": "Scrum Theory",
+      "use": "exam"
     },
     {
       "id": "T3-03",
@@ -263,7 +264,8 @@
           }
         }
       ],
-      "source_section": "Transparency"
+      "source_section": "Transparency",
+      "use": "exam"
     },
     {
       "id": "T3-06",
@@ -498,7 +500,8 @@
           }
         }
       ],
-      "source_section": "Inspection"
+      "source_section": "Inspection",
+      "use": "exam"
     },
     {
       "id": "T3-11",
@@ -529,7 +532,8 @@
           }
         }
       ],
-      "source_section": "Scrum Team"
+      "source_section": "Scrum Team",
+      "use": "exam"
     },
     {
       "id": "T3-12",
@@ -580,7 +584,8 @@
           }
         }
       ],
-      "source_section": "Transparency"
+      "source_section": "Transparency",
+      "use": "exam"
     },
     {
       "id": "T3-13",
@@ -631,7 +636,8 @@
           }
         }
       ],
-      "source_section": "Adaptation"
+      "source_section": "Adaptation",
+      "use": "exam"
     },
     {
       "id": "T3-14",
@@ -683,6 +689,112 @@
         }
       ],
       "source_section": "Transparency"
+    },
+    {
+      "id": "T3-15",
+      "type": "multiple_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Welche zwei Situationen zeigen Überprüfung ohne Anpassung?",
+        "en": "Which two situations show inspection without adaptation?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Team sieht jeden Tag dieselben fehlgeschlagenen Tests und ändert nichts",
+          "en": "The team looks at the same failing tests every day and changes nothing",
+          "correct": true,
+          "explanation": {
+            "de": "Das Problem ist sichtbar und wird überprüft, aber es folgt nichts daraus.",
+            "en": "The problem is visible and inspected, but nothing follows."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Der Product Owner ordnet das Product Backlog nach dem Sprint Review neu",
+          "en": "The Product Owner reorders the Product Backlog after the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist eine Anpassung auf Grundlage einer Überprüfung.",
+            "en": "This is an adaptation based on an inspection."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das Team weiß nicht, dass die Tests fehlschlagen",
+          "en": "The team does not know that the tests are failing",
+          "correct": false,
+          "explanation": {
+            "de": "Hier fehlt Transparenz, eine Überprüfung ist also gar nicht möglich.",
+            "en": "Here transparency is missing, so inspection is not even possible."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Retrospective liefert eine Liste, die niemand mehr ansieht",
+          "en": "The Retrospective produces a list that nobody looks at again",
+          "correct": true,
+          "explanation": {
+            "de": "Überprüfung ohne Anpassung gilt als sinnlos.",
+            "en": "Inspection without adaptation is considered pointless."
+          }
+        }
+      ],
+      "source_section": "Adaptation"
+    },
+    {
+      "id": "T3-16",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Team darf jederzeit überprüfen und anpassen. Warum schreibt Scrum trotzdem formelle Events vor?",
+        "en": "A team may inspect and adapt at any time. Why does Scrum still prescribe formal events?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Weil Anpassungen nur gültig sind, wenn sie in einem Event erfolgen",
+          "en": "Because adaptations are only valid if made in an event",
+          "correct": false,
+          "explanation": {
+            "de": "Anpassungen müssen so bald wie möglich erfolgen, auch außerhalb von Events.",
+            "en": "Adaptation must happen as soon as possible, also outside events."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Weil das Management jede Anpassung freigeben muss",
+          "en": "Because management has to approve every adaptation",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Freigabe gibt es in Scrum nicht.",
+            "en": "Scrum does not contain such an approval."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Weil sie Regelmäßigkeit schaffen und weniger andere Termine nötig machen",
+          "en": "Because they create regularity and reduce the need for other meetings",
+          "correct": true,
+          "explanation": {
+            "de": "Sie geben den Rhythmus für Überprüfung und Anpassung vor.",
+            "en": "They provide the rhythm for inspection and adaptation."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Weil die Artefakte nur während der Events sichtbar sein dürfen",
+          "en": "Because the artifacts may only be visible during events",
+          "correct": false,
+          "explanation": {
+            "de": "Artefakte sollen immer transparent sein.",
+            "en": "Artifacts should always be transparent."
+          }
+        }
+      ],
+      "source_section": "Inspection"
     }
   ]
 }

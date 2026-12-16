@@ -212,7 +212,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-05",
@@ -355,7 +356,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-08",
@@ -508,7 +510,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-11",
@@ -559,7 +562,8 @@
           }
         }
       ],
-      "source_section": "Adaptation"
+      "source_section": "Adaptation",
+      "use": "exam"
     },
     {
       "id": "T5-12",
@@ -692,7 +696,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-15",
@@ -743,7 +748,8 @@
           }
         }
       ],
-      "source_section": "Scrum Values"
+      "source_section": "Scrum Values",
+      "use": "exam"
     },
     {
       "id": "T5-16",
@@ -791,6 +797,112 @@
           "explanation": {
             "de": "Kosten allein sagen nichts über Wert oder Verhalten aus.",
             "en": "Cost alone says nothing about value or behavior."
+          }
+        }
+      ],
+      "source_section": "Scrum Values"
+    },
+    {
+      "id": "T5-17",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Das Management veröffentlicht eine Rangliste aller Scrum Teams nach Velocity. Bald schätzen die Teams ihre Einträge höher. Was ist die direkteste Folge?",
+        "en": "Management publishes a ranking of all Scrum Teams by velocity. Soon the teams estimate their items higher. What is the most direct consequence?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Teams lassen sich jetzt fair vergleichen",
+          "en": "The teams can now be compared fairly",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Team schätzt auf eigene Weise, und nun sind die Zahlen auch noch aufgebläht.",
+            "en": "Teams size items in their own way, and now the numbers are inflated as well."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Teams managen sich stärker selbst",
+          "en": "The teams become more self-managing",
+          "correct": false,
+          "explanation": {
+            "de": "Sie reagieren auf Druck von außen, das ist das Gegenteil.",
+            "en": "They react to outside pressure, which is the opposite."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Sprint Goals werden häufiger erreicht",
+          "en": "The Sprint Goals are reached more often",
+          "correct": false,
+          "explanation": {
+            "de": "Höhere Schätzungen ändern weder die Arbeit noch das Ziel.",
+            "en": "Higher estimates do not change the work or the goal."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Zahlen zeigen nicht mehr die tatsächliche Lage",
+          "en": "The numbers no longer show the real situation",
+          "correct": true,
+          "explanation": {
+            "de": "Die Transparenz geht verloren, und Entscheidungen auf dieser Grundlage werden riskanter.",
+            "en": "Transparency is lost, and decisions based on these numbers become riskier."
+          }
+        }
+      ],
+      "source_section": "Transparency"
+    },
+    {
+      "id": "T5-18",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Team hält alle Regeln von Scrum ein, trotzdem kommen ernste Probleme erst nach der Veröffentlichung ans Licht. Welche Erklärung passt am besten zum Scrum Guide?",
+        "en": "A team follows all rules of Scrum, yet serious problems only come to light after the release. Which explanation fits the Scrum Guide best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Scrum-Werte werden nicht gelebt",
+          "en": "The Scrum values are not lived",
+          "correct": true,
+          "explanation": {
+            "de": "Die Säulen werden erst lebendig und schaffen Vertrauen, wenn Menschen die Werte verkörpern.",
+            "en": "The pillars only come to life and build trust when people embody the values."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Events sind zu kurz für komplexe Produkte",
+          "en": "The events are too short for complex products",
+          "correct": false,
+          "explanation": {
+            "de": "Längere Events helfen nicht, wenn niemand offen spricht.",
+            "en": "Longer events do not help if nobody speaks openly."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Scrum eignet sich nicht für Produkte mit einer Veröffentlichung",
+          "en": "Scrum is not suitable for products with a release",
+          "correct": false,
+          "explanation": {
+            "de": "Increments können in Scrum jederzeit veröffentlicht werden.",
+            "en": "Increments can be released at any time in Scrum."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine Projektleitung sollte die Ergebnisse prüfen",
+          "en": "A project manager should check the results",
+          "correct": false,
+          "explanation": {
+            "de": "Mehr Kontrolle von außen schafft keine Offenheit.",
+            "en": "More outside control would not create openness."
           }
         }
       ],

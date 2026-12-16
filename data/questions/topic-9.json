@@ -295,6 +295,296 @@
         }
       ],
       "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie beschreibt der Scrum Guide 2020 Scrum Masters?",
+        "en": "How does the 2020 Scrum Guide describe Scrum Masters?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Als Projektleiter des Scrum Teams",
+          "en": "As project managers of the Scrum Team",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Projektleitung gibt es in Scrum nicht.",
+            "en": "Scrum has no project manager role."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Als Assistenz, die Termine organisiert",
+          "en": "As assistants who organize the meetings",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum Masters sind für die Effektivität des Teams verantwortlich, nicht für Büroaufgaben.",
+            "en": "Scrum Masters are accountable for the team's effectiveness, not for office tasks."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Als Teamleitung, die die Arbeit verteilt",
+          "en": "As team leads who distribute the work",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team steuert sich selbst.",
+            "en": "The team manages itself."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Als echte Führungskräfte, die dienen",
+          "en": "As true leaders who serve",
+          "correct": true,
+          "explanation": {
+            "de": "Sie dienen dem Scrum Team und der gesamten Organisation.",
+            "en": "They serve the Scrum Team and the larger organization."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-08",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Auf welche zwei Arten dient der Scrum Master dem Scrum Team?",
+        "en": "In which two ways does the Scrum Master serve the Scrum Team?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die Einträge für die Developers schätzen",
+          "en": "Estimating the items for the Developers",
+          "correct": false,
+          "explanation": {
+            "de": "Die Größe bestimmen die Developers, die die Arbeit erledigen.",
+            "en": "Sizing is done by the Developers who will do the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Mitglieder im Selbstmanagement coachen",
+          "en": "Coaching the members in self-management",
+          "correct": true,
+          "explanation": {
+            "de": "Auch die Interdisziplinarität gehört zu diesem Coaching.",
+            "en": "Cross-functionality is also part of this coaching."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Dafür sorgen, dass alle Scrum Events stattfinden",
+          "en": "Ensuring that all Scrum events take place",
+          "correct": true,
+          "explanation": {
+            "de": "Sie sollen außerdem positiv und produktiv sein und in der Timebox bleiben.",
+            "en": "They should also be positive, productive and within the timebox."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Kontrollieren, wie viele Stunden jeder Developer arbeitet",
+          "en": "Checking how many hours each Developer works",
+          "correct": false,
+          "explanation": {
+            "de": "Die Kontrolle von Arbeitsstunden gehört nicht zu Scrum.",
+            "en": "Control of working hours is not part of Scrum."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-09",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Der Scrum Master hilft auch Menschen außerhalb des Scrum Teams, Scrum zu verstehen.",
+        "en": "True or false: The Scrum Master also helps people outside the Scrum Team understand Scrum."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Scrum einzuführen heißt, allen zu helfen, Theorie und Praxis zu verstehen, im Team und in der Organisation.",
+            "en": "Establishing Scrum means helping everyone understand its theory and practice, in the team and in the organization."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Scrum einzuführen heißt, allen zu helfen, Theorie und Praxis zu verstehen, im Team und in der Organisation.",
+            "en": "Establishing Scrum means helping everyone understand its theory and practice, in the team and in the organization."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Das Sprint Review dauert regelmäßig eine Stunde länger als seine Timebox. Was sollte der Scrum Master tun?",
+        "en": "The Sprint Review regularly runs an hour over its timebox. What should the Scrum Master do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Den Teilnehmenden helfen, die Timebox einzuhalten",
+          "en": "Help the participants keep to the timebox",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Master sorgt dafür, dass Events produktiv sind und in der Timebox bleiben.",
+            "en": "The Scrum Master ensures that events are productive and stay within the timebox."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Timebox um eine Stunde verlängern",
+          "en": "Make the timebox one hour longer",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Timebox ist ein Höchstwert und wird nicht an lange Diskussionen angepasst.",
+            "en": "A timebox is a maximum and is not adjusted to fit long discussions."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das nächste Sprint Review streichen, um Zeit zu sparen",
+          "en": "Cancel the next Sprint Review to save time",
+          "correct": false,
+          "explanation": {
+            "de": "Zu jedem Sprint gehört ein Sprint Review.",
+            "en": "Every Sprint includes a Sprint Review."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Keine Stakeholder mehr einladen",
+          "en": "Stop inviting stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Ihr Feedback ist ein wesentlicher Teil des Events.",
+            "en": "Their feedback is an essential part of the event."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Im Daily Scrum sagen alle nur „alles gut“, und nach zwei Minuten ist es vorbei. Das Sprint Goal wurde zweimal verfehlt. Was sollte der Scrum Master zuerst tun?",
+        "en": "In the Daily Scrum, everyone just says \"all fine\", and it is over after two minutes. The Sprint Goal was missed twice. What should the Scrum Master do first?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Daily Scrum ab jetzt selbst leiten",
+          "en": "Take over and lead the Daily Scrum from now on",
+          "correct": false,
+          "explanation": {
+            "de": "Dann wären die Developers vom Scrum Master abhängig.",
+            "en": "Then the Developers would depend on the Scrum Master."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die drei klassischen Fragen zur Pflicht machen",
+          "en": "Make the three classic questions mandatory",
+          "correct": false,
+          "explanation": {
+            "de": "Den Aufbau wählen die Developers selbst.",
+            "en": "The Developers choose the structure themselves."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Darauf bestehen, dass das Event immer 15 Minuten dauert",
+          "en": "Insist that the event always lasts 15 minutes",
+          "correct": false,
+          "explanation": {
+            "de": "Eine Timebox ist ein Höchstwert. Dauer allein macht die Überprüfung nicht besser.",
+            "en": "A timebox is a maximum. Length alone does not create a better inspection."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Den Developers zeigen, wie das Event ihrem Sprint Goal dienen kann",
+          "en": "Help the Developers see how the event can serve their Sprint Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Coaching hilft ihnen, den Fortschritt ehrlich zu prüfen und den Plan anzupassen.",
+            "en": "Coaching helps them inspect their progress honestly and adapt the plan."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
+    },
+    {
+      "id": "T9-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Die Developers könnten ein Hindernis selbst lösen, bitten aber den Scrum Master, sich darum zu kümmern. Was passt am besten?",
+        "en": "The Developers could solve an impediment themselves but ask the Scrum Master to take care of it. What fits best?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie dabei unterstützen, es selbst zu lösen",
+          "en": "Support them in solving it themselves",
+          "correct": true,
+          "explanation": {
+            "de": "„Die Beseitigung bewirken“ heißt nicht, alles selbst zu tun. Selbstmanagement wächst mit der Übung.",
+            "en": "\"Causing the removal\" does not mean doing everything personally. Self-management grows with practice."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es schnell lösen, weil das die Aufgabe des Scrum Masters ist",
+          "en": "Solve it quickly, because this is the Scrum Master's job",
+          "correct": false,
+          "explanation": {
+            "de": "Auf Dauer macht das das Team weniger selbstständig.",
+            "en": "In the long run this makes the team less independent."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ablehnen, weil Hindernisse das Problem des Teams sind",
+          "en": "Refuse, because impediments are the team's problem",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Master dient dem Team auch in dieser Sache.",
+            "en": "The Scrum Master does serve the team in this matter."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Es an das Management weitergeben",
+          "en": "Pass it on to the management",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist nicht nötig, wenn das Team es lösen kann.",
+            "en": "This is not necessary if the team can solve it."
+          }
+        }
+      ],
+      "source_section": "Scrum Master"
     }
   ]
 }

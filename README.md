@@ -15,6 +15,7 @@ Die Website braucht einen lokalen Server. Es gibt zwei Möglichkeiten:
 | `index.html` | Kursseite |
 | `learning.html` | Video, Transkript, Lesetext und Fragen zu einem Video, links die Kapitelliste |
 | `training.html` | Üben nach Kapiteln mit direkter Rückmeldung |
+| `catalog.html` | Fragenkatalog: alle Fragen mit Suche, Filtern und Lösungen |
 | `exam.html` | Prüfungsmodus |
 | `data/course.json` | Kapitel, Videos, Lesetexte und Prüfungsregeln (Anzahl, Minuten, Bestehensgrenze) |
 | `data/questions/` | Fragen je Thema |
@@ -28,7 +29,12 @@ Die Kapitel stehen in `data/course.json` unter `chapters`. Ein Kapitel ohne Vide
 
 ## Fragen ergänzen
 
-Neue Fragen kommen in die passende Datei in `data/questions/`, im selben Format wie die vorhandenen. Sind mehr als 80 Fragen vorhanden, zieht der Prüfungsmodus zufällig 80 davon, gleichmäßig verteilt auf die Videos. Danach in `data/course.json` die Gesamtzahl `questionCount` anpassen, sie wird auf der Kursseite angezeigt.
+Neue Fragen kommen in die passende Datei in `data/questions/`, im selben Format wie die vorhandenen. Sie erscheinen dann automatisch im Fragenkatalog (`catalog.html`) und können im Prüfungsmodus gezogen werden, denn die Prüfung nutzt denselben Katalog und verteilt die Fragen gleichmäßig auf die Videos.
+
+- `"use": "exam"`: Die Frage steht nur im Katalog und in der Prüfung. Ohne dieses Feld gehört sie auch zu den Übungsfragen des Videos. Jedes Video hat genau 10 Übungsfragen.
+- `"level": "hard"`: Die Frage ist im Katalog als „Schwierig“ gekennzeichnet.
+
+`questionCount` in `data/course.json` ist die Zahl der Übungsfragen (22 × 10) und wird auf der Kursseite angezeigt.
 
 ## Quelle
 

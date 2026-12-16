@@ -295,6 +295,349 @@
         }
       ],
       "source_section": "Product Goal"
+    },
+    {
+      "id": "T18-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Der Eintrag „Schlüssel teilen“ ist viel zu groß für einen Sprint. Was sollte das Team tun?",
+        "en": "The item \"key sharing\" is far too big for one Sprint. What should the team do?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Einen langen Sprint dafür planen",
+          "en": "Plan one long Sprint for it",
+          "correct": false,
+          "explanation": {
+            "de": "Die Länge des Sprints richtet sich nicht nach einzelnen Einträgen.",
+            "en": "The length of the Sprint is not adjusted to single items."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ihn aus dem Product Backlog streichen",
+          "en": "Remove it from the Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Die Größe allein ist kein Grund, eine wertvolle Idee zu streichen.",
+            "en": "Size alone is no reason to drop a valuable idea."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Ihn in kleinere Einträge aufteilen",
+          "en": "Break it down into smaller items",
+          "correct": true,
+          "explanation": {
+            "de": "Genau dafür ist das Refinement da.",
+            "en": "This is what refinement is for."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Trotzdem anfangen und schauen, wie weit es kommt",
+          "en": "Start it anyway and see how far it gets",
+          "correct": false,
+          "explanation": {
+            "de": "Dann ist am Ende des Sprints womöglich nichts fertig.",
+            "en": "Then nothing might be done at the end of the Sprint."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie viel Zeit legt der Scrum Guide 2020 für das Refinement fest?",
+        "en": "How much time does the 2020 Scrum Guide set for refinement?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Höchstens 10 Prozent der Kapazität der Developers",
+          "en": "At most 10 percent of the Developers' capacity",
+          "correct": false,
+          "explanation": {
+            "de": "Diese Zahl stammt aus einer älteren Fassung des Guides.",
+            "en": "This number comes from an older version of the guide."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Keine, es ist eine fortlaufende Aktivität",
+          "en": "None, it is an ongoing activity",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team verfeinert Einträge, wann immer es sinnvoll ist.",
+            "en": "The team refines items whenever it makes sense."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Zwei Stunden pro Woche",
+          "en": "Two hours per week",
+          "correct": false,
+          "explanation": {
+            "de": "Feste Stunden nennt der Guide nicht.",
+            "en": "The guide names no fixed hours."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Eine Stunde vor jedem Sprint Planning",
+          "en": "One hour before every Sprint Planning",
+          "correct": false,
+          "explanation": {
+            "de": "Das Refinement ist an keinen festen Termin gebunden.",
+            "en": "Refinement is not tied to a fixed date."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-09",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie darf der Product Owner die Größenbestimmung von Einträgen beeinflussen?",
+        "en": "How may the Product Owner influence the sizing of items?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Indem er zu hohe Schätzungen senkt",
+          "en": "By reducing estimates that are too high",
+          "correct": false,
+          "explanation": {
+            "de": "Die Größe zu bestimmen ist Aufgabe der Developers.",
+            "en": "The sizing is the responsibility of the Developers."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Indem er die Größe mit den Stakeholdern festlegt",
+          "en": "By setting the size together with the stakeholders",
+          "correct": false,
+          "explanation": {
+            "de": "Über die Größe entscheiden die, die die Arbeit erledigen.",
+            "en": "The people who do the work decide on the size."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Gar nicht, darüber zu sprechen ist verboten",
+          "en": "Not at all, talking about it is forbidden",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Gespräch darüber ist erwünscht.",
+            "en": "A conversation about it is welcome."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Indem er den Developers hilft, Abwägungen zu verstehen",
+          "en": "By helping the Developers understand trade-offs",
+          "correct": true,
+          "explanation": {
+            "de": "Zum Beispiel bringt eine einfachere Version vielleicht fast denselben Wert.",
+            "en": "For example, a simpler version may bring almost the same value."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-10",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Das Product Goal steht im Product Backlog. Der Rest des Product Backlogs entsteht, um zu beschreiben, was dieses Ziel erfüllt.",
+        "en": "True or false: The Product Goal is in the Product Backlog. The rest of the Product Backlog emerges to define what will fulfill it."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Das Product Goal gibt dem Product Backlog die Richtung. Es ist dessen Commitment.",
+            "en": "The Product Goal gives the Product Backlog its direction. It is its commitment."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Goal gibt dem Product Backlog die Richtung. Es ist dessen Commitment.",
+            "en": "The Product Goal gives the Product Backlog its direction. It is its commitment."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
+    },
+    {
+      "id": "T18-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Das Scrum Team hat sein Product Goal früher als erwartet erreicht. Was passt zu Scrum?",
+        "en": "The Scrum Team has reached its Product Goal earlier than expected. What fits Scrum?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es arbeitet bis Jahresende ohne Product Goal",
+          "en": "It works without a Product Goal until the end of the year",
+          "correct": false,
+          "explanation": {
+            "de": "Das Product Backlog würde seine Richtung verlieren.",
+            "en": "The Product Backlog would lose its direction."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ab jetzt ersetzen die Sprint Goals das Product Goal",
+          "en": "The Sprint Goals replace the Product Goal from now on",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Sprint Goal gilt nur für einen Sprint.",
+            "en": "A Sprint Goal only covers one Sprint."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es nimmt sich das nächste Product Goal vor",
+          "en": "It takes on the next Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Das Team muss ein Product Goal erfüllen oder aufgeben, bevor es das nächste angeht.",
+            "en": "The team must fulfill or abandon one Product Goal before taking on the next."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Team wird aufgelöst, weil seine Arbeit beendet ist",
+          "en": "The team is dissolved, because its work is finished",
+          "correct": false,
+          "explanation": {
+            "de": "Solange das Produkt weiterentwickelt wird, können neue Ziele folgen.",
+            "en": "As long as the product is developed further, new goals can follow."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
+    },
+    {
+      "id": "T18-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Wie genau muss ein Eintrag beschrieben sein, an dem wahrscheinlich erst in einigen Monaten gearbeitet wird?",
+        "en": "How much detail does an item need that will probably not be worked on for several months?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "So genau wie alle anderen, damit die Liste einheitlich ist",
+          "en": "As much as all the other items, so that the list is consistent",
+          "correct": false,
+          "explanation": {
+            "de": "Alles früh auszuarbeiten ist Verschwendung, weil sich vieles noch ändert.",
+            "en": "Detailing everything early creates waste, because much will change."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Nur grob, Details kommen dazu, wenn er nach oben rückt",
+          "en": "Only a little, details are added when it moves up",
+          "correct": true,
+          "explanation": {
+            "de": "Refinement läuft fortlaufend, und später weiß das Team mehr.",
+            "en": "Refinement is ongoing, and the team will know more later."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Vollständige Akzeptanzkriterien und eine Schätzung in Stunden",
+          "en": "Complete acceptance criteria and an estimate in hours",
+          "correct": false,
+          "explanation": {
+            "de": "Beides schreibt Scrum nicht vor, und beides wäre bald veraltet.",
+            "en": "Neither is prescribed by Scrum, and both would soon be outdated."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Gar nicht, solche Einträge dürfen nicht im Product Backlog stehen",
+          "en": "None, such items must not be in the Product Backlog",
+          "correct": false,
+          "explanation": {
+            "de": "Grobe Ideen für später dürfen dort stehen.",
+            "en": "Rough ideas for later are allowed there."
+          }
+        }
+      ],
+      "source_section": "Product Backlog"
+    },
+    {
+      "id": "T18-13",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein neues Gesetz macht das aktuelle Product Goal unerreichbar. Darf das Team ein anderes Product Goal angehen?",
+        "en": "A new law makes the current Product Goal impossible to reach. May the team take on another Product Goal?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nein, ein Product Goal lässt sich nie ändern",
+          "en": "No, a Product Goal can never be changed",
+          "correct": false,
+          "explanation": {
+            "de": "Der Scrum Guide erlaubt ausdrücklich, ein Ziel aufzugeben.",
+            "en": "The Scrum Guide explicitly allows a goal to be abandoned."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Ja, und es verfolgt das alte gleichzeitig weiter",
+          "en": "Yes, and it keeps pursuing the old one at the same time",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Scrum Team arbeitet immer nur an einem Product Goal.",
+            "en": "A Scrum Team works on one Product Goal at a time."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Erst, wenn alle Einträge für das alte Ziel fertig sind",
+          "en": "Only after all items for the old goal are finished",
+          "correct": false,
+          "explanation": {
+            "de": "Arbeit für ein unerreichbares Ziel wäre Verschwendung.",
+            "en": "Work toward an impossible goal would be waste."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Ja, wenn es das aktuelle aufgibt",
+          "en": "Yes, if it abandons the current one",
+          "correct": true,
+          "explanation": {
+            "de": "Ein Ziel wird entweder erfüllt oder aufgegeben, bevor das nächste folgt.",
+            "en": "A goal is either fulfilled or abandoned before the next one follows."
+          }
+        }
+      ],
+      "source_section": "Product Goal"
     }
   ]
 }

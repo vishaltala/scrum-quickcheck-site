@@ -3,16 +3,16 @@
   [
    [
     0.0,
-    8.71,
+    7.8,
     "Most Scrum Master questions in the exam are scenarios: something goes wrong, what should the Scrum Master do?"
    ],
    [
-    8.71,
-    13.34,
+    7.8,
+    13.14,
     "The key: the Scrum Master teaches, coaches and enables."
    ],
    [
-    13.34,
+    13.14,
     19.17,
     "The Scrum Master does not command, decide, or do the work for the team."
    ]
@@ -20,31 +20,31 @@
   [
    [
     19.52,
-    23.64,
+    23.16,
     "The Scrum Master has two big accountabilities."
    ],
    [
-    23.64,
-    36.64,
+    23.16,
+    36.0,
     "First: establishing Scrum as defined in the Scrum Guide, by helping everyone understand Scrum theory and practice, within the Scrum Team and the organization."
    ],
    [
-    36.64,
-    46.07,
+    36.0,
+    45.9,
     "Second: the Scrum Team's effectiveness, by enabling the team to improve its practices within the Scrum framework."
    ],
    [
-    46.07,
-    48.68,
+    45.9,
+    48.48,
     "Look at the verb: enabling."
    ],
    [
-    48.68,
-    55.02,
+    48.48,
+    54.9,
     "Exam trap: the Scrum Master is accountable for the team's velocity: false."
    ],
    [
-    55.02,
+    54.9,
     57.08,
     "It is effectiveness."
    ]
@@ -52,21 +52,21 @@
   [
    [
     57.43,
-    59.47,
+    59.34,
     "Think of a football coach."
    ],
    [
-    59.47,
-    61.77,
+    59.34,
+    61.44,
     "He does not play on the field."
    ],
    [
-    61.77,
-    65.03,
+    61.44,
+    64.02,
     "He trains the players and helps them improve."
    ],
    [
-    65.03,
+    64.02,
     67.77,
     "During the match, the players decide."
    ]
@@ -74,16 +74,16 @@
   [
    [
     68.12,
-    74.9,
+    74.7,
     "Scrum Masters are true leaders who serve the Scrum Team and the larger organization."
    ],
    [
-    74.9,
-    81.08,
+    74.7,
+    81.3,
     "They lead by helping, teaching and removing obstacles, not by giving orders."
    ],
    [
-    81.08,
+    81.3,
     93.88,
     "The Scrum Master is not a project manager, not the team boss, does not assign tasks, does not order the Product Backlog, and does not update the board for the team."
    ]
@@ -91,31 +91,31 @@
   [
    [
     94.23,
-    98.1,
+    97.14,
     "How does the Scrum Master serve the Scrum Team?"
    ],
    [
-    98.1,
-    99.27,
+    97.14,
+    99.0,
     "Four ways."
    ],
    [
-    99.27,
-    105.12,
+    99.0,
+    103.92,
     "One: coaching the team members in self-management and cross-functionality."
    ],
    [
-    105.12,
-    109.21,
+    103.92,
+    109.02,
     "The Developers ask Max: who should take this task?"
    ],
    [
-    109.21,
-    111.11,
+    109.02,
+    110.64,
     "Max does not answer."
    ],
    [
-    111.11,
+    110.64,
     115.21,
     "He asks back: how could you decide this as a team?"
    ]
@@ -123,11 +123,11 @@
   [
    [
     115.56,
-    123.36,
+    123.12,
     "Two: helping the team focus on creating high-value Increments that meet the Definition of Done."
    ],
    [
-    123.36,
+    123.12,
     129.7,
     "A half-tested feature is not part of the Increment, even if it almost works."
    ]
@@ -135,31 +135,31 @@
   [
    [
     130.05,
-    135.79,
+    135.12,
     "Three: causing the removal of impediments to the Scrum Team's progress."
    ],
    [
-    135.79,
-    139.51,
+    135.12,
+    139.62,
     "Causing, not removing everything personally."
    ],
    [
-    139.51,
-    144.72,
+    139.62,
+    144.96,
     "The team needs access to the test bench, but IT needs six weeks."
    ],
    [
-    144.72,
-    149.56,
+    144.96,
+    149.82,
     "Max talks with IT management, and access comes in two days."
    ],
    [
-    149.56,
-    156.93,
+    149.82,
+    157.02,
     "But if two Developers disagree about a technical solution, that is not an impediment for Max."
    ],
    [
-    156.93,
+    157.02,
     159.47,
     "The team self-manages first."
    ]
@@ -167,31 +167,31 @@
   [
    [
     159.82,
-    168.36,
+    168.78,
     "Four: ensuring that all Scrum events take place and are positive, productive, and kept within the timebox."
    ],
    [
-    168.36,
-    172.33,
+    168.78,
+    171.6,
     "The Developers want to skip the Retrospective."
    ],
    [
-    172.33,
-    176.98,
+    171.6,
+    175.8,
     "Max explains its purpose and helps make it more useful."
    ],
    [
-    176.98,
-    182.55,
+    175.8,
+    183.18,
     "Exam trap: the Scrum Master must facilitate the Daily Scrum: false."
    ],
    [
-    182.55,
-    185.67,
+    183.18,
+    186.18,
     "The Developers own the Daily Scrum."
    ],
    [
-    185.67,
+    186.18,
     189.18,
     "The Scrum Master ensures it takes place."
    ]
@@ -199,11 +199,11 @@
   [
    [
     189.53,
-    195.93,
+    196.32,
     "Two accountabilities, true leaders who serve, and four ways to serve the team."
    ],
    [
-    195.93,
+    196.32,
     201.94,
     "Next: how the Scrum Master serves the Product Owner and the organization."
    ]
@@ -213,16 +213,16 @@
   [
    [
     0.0,
-    8.02,
+    8.42,
     "Die meisten Scrum-Master-Fragen in der Prüfung sind Szenarien: Etwas geht schief, was sollte der Scrum Master tun?"
    ],
    [
-    8.02,
-    12.49,
+    8.42,
+    13.38,
     "Der Schlüssel: Der Scrum Master lehrt, coacht und ermöglicht."
    ],
    [
-    12.49,
+    13.38,
     19.17,
     "Der Scrum Master befiehlt nicht, entscheidet nicht und erledigt die Arbeit nicht für das Team."
    ]
@@ -230,31 +230,31 @@
   [
    [
     19.52,
-    23.36,
+    23.22,
     "Der Scrum Master hat zwei große Verantwortlichkeiten."
    ],
    [
-    23.36,
-    36.84,
+    23.22,
+    37.29,
     "Erstens: Scrum so zu etablieren, wie es im Scrum Guide definiert ist, indem er allen hilft, Scrum-Theorie und -Praxis zu verstehen, sowohl innerhalb des Scrum Teams als auch innerhalb der Organisation."
    ],
    [
-    36.84,
-    46.67,
+    37.29,
+    46.86,
     "Zweitens: die Effektivität des Scrum Teams, indem er es dem Scrum Team ermöglicht, seine Praktiken innerhalb des Scrum-Rahmenwerks zu verbessern."
    ],
    [
-    46.67,
-    49.14,
+    46.86,
+    49.69,
     "Achte auf das Verb: ermöglichen."
    ],
    [
-    49.14,
-    55.13,
+    49.69,
+    55.33,
     "Prüfungsfalle: Der Scrum Master ist für die Velocity des Teams verantwortlich: falsch."
    ],
    [
-    55.13,
+    55.33,
     57.08,
     "Es ist die Effektivität."
    ]
@@ -262,21 +262,21 @@
   [
    [
     57.43,
-    59.44,
+    59.58,
     "Denke an einen Fußballtrainer."
    ],
    [
-    59.44,
-    61.4,
+    59.58,
+    61.41,
     "Er spielt nicht auf dem Feld."
    ],
    [
-    61.4,
-    65.03,
+    61.41,
+    65.21,
     "Er trainiert die Spieler und hilft ihnen, besser zu werden."
    ],
    [
-    65.03,
+    65.21,
     67.77,
     "Während des Spiels entscheiden die Spieler."
    ]
@@ -284,16 +284,16 @@
   [
    [
     68.12,
-    75.62,
+    75.76,
     "Scrum Master sind echte Führungspersönlichkeiten, die dem Scrum Team und der größeren Organisation dienen."
    ],
    [
-    75.62,
-    82.37,
+    75.76,
+    82.8,
     "Sie führen, indem sie helfen, lehren und Hindernisse beseitigen, nicht indem sie Befehle geben."
    ],
    [
-    82.37,
+    82.8,
     93.88,
     "Der Scrum Master ist kein Projektmanager, nicht der Teamchef, weist keine Aufgaben zu, ordnet nicht das Product Backlog und aktualisiert nicht das Board für das Team."
    ]
@@ -301,31 +301,31 @@
   [
    [
     94.23,
-    97.35,
+    97.21,
     "Wie dient der Scrum Master dem Scrum Team?"
    ],
    [
-    97.35,
-    98.71,
+    97.21,
+    98.69,
     "Auf vier Arten."
    ],
    [
-    98.71,
-    104.88,
+    98.69,
+    105.11,
     "Erstens: Coaching der Teammitglieder in Sachen Selbstmanagement und Interdisziplinarität."
    ],
    [
-    104.88,
-    109.36,
+    105.11,
+    109.68,
     "Die Developers fragen Max: Wer sollte diese Aufgabe übernehmen?"
    ],
    [
-    109.36,
-    111.05,
+    109.68,
+    111.11,
     "Max antwortet nicht."
    ],
    [
-    111.05,
+    111.11,
     115.2,
     "Er fragt zurück: Wie könntet ihr das als Team entscheiden?"
    ]
@@ -333,11 +333,11 @@
   [
    [
     115.56,
-    123.67,
+    123.83,
     "Zweitens: Fokussierung des Scrum Teams auf die Erstellung hochwertiger Increments, die der Definition of Done entsprechen."
    ],
    [
-    123.67,
+    123.83,
     129.7,
     "Ein halb getestetes Feature ist kein Teil des Increments, auch wenn es fast funktioniert."
    ]
@@ -345,31 +345,31 @@
   [
    [
     130.05,
-    136.96,
+    136.95,
     "Drittens: Veranlassung der Beseitigung von Hindernissen, die den Fortschritt des Scrum Teams behindern."
    ],
    [
-    136.96,
-    140.32,
+    136.95,
+    140.53,
     "Veranlassen, nicht alles persönlich beseitigen."
    ],
    [
-    140.32,
-    145.27,
+    140.53,
+    145.51,
     "Das Team braucht Zugang zum Prüfstand, aber die IT braucht sechs Wochen."
    ],
    [
-    145.27,
-    149.89,
+    145.51,
+    150.17,
     "Max spricht mit der IT-Leitung, und der Zugang kommt in zwei Tagen."
    ],
    [
-    149.89,
-    156.87,
+    150.17,
+    157.28,
     "Aber wenn zwei Developers sich über eine technische Lösung uneinig sind, ist das kein Hindernis für Max."
    ],
    [
-    156.87,
+    157.28,
     159.47,
     "Das Team managt sich zuerst selbst."
    ]
@@ -377,31 +377,31 @@
   [
    [
     159.82,
-    168.75,
+    169.25,
     "Viertens: Sicherstellung, dass alle Scrum Events stattfinden und positiv, produktiv und innerhalb der Timebox gehalten werden."
    ],
    [
-    168.75,
-    172.54,
+    169.25,
+    172.74,
     "Die Developers wollen die Retrospective auslassen."
    ],
    [
-    172.54,
-    177.0,
+    172.74,
+    177.21,
     "Max erklärt ihren Zweck und hilft, sie nützlicher zu machen."
    ],
    [
-    177.0,
-    182.28,
+    177.21,
+    183.09,
     "Prüfungsfalle: Der Scrum Master muss das Daily Scrum moderieren: falsch."
    ],
    [
-    182.28,
-    185.26,
+    183.09,
+    185.85,
     "Den Developers gehört das Daily Scrum."
    ],
    [
-    185.26,
+    185.85,
     189.18,
     "Der Scrum Master stellt sicher, dass es stattfindet."
    ]
@@ -409,11 +409,11 @@
   [
    [
     189.53,
-    196.55,
+    196.78,
     "Zwei Verantwortlichkeiten, echte Führungspersönlichkeiten, die dienen, und vier Arten, dem Team zu dienen."
    ],
    [
-    196.55,
+    196.78,
     201.94,
     "Als Nächstes: wie der Scrum Master dem Product Owner und der Organisation dient."
    ]

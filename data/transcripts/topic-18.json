@@ -3,11 +3,11 @@
   [
    [
     0.0,
-    11.63,
+    11.82,
     "Product Backlog refinement is the act of breaking down and further defining Product Backlog items into smaller, more precise items."
    ],
    [
-    11.63,
+    11.82,
     19.01,
     "It is an ongoing activity to add details, such as a description, order, and size."
    ]
@@ -15,11 +15,11 @@
   [
    [
     19.36,
-    22.5,
+    22.62,
     "Key sharing is too big and unclear."
    ],
    [
-    22.5,
+    22.62,
     36.26,
     "It is refined into: share the key with one person for twenty-four hours, revoke a shared key at any time, see the remaining time, and get a notification when the key is used."
    ]
@@ -27,21 +27,21 @@
   [
    [
     36.61,
-    39.26,
+    38.82,
     "Refinement is not an event."
    ],
    [
-    39.26,
-    48.73,
+    38.82,
+    48.3,
     "It has no timebox in the 2020 Guide, and it happens all the time, also during the Sprint and in Sprint Planning."
    ],
    [
-    48.73,
-    54.27,
+    48.3,
+    54.24,
     "Exam trap: refinement is a Scrum event with a two-hour timebox?"
    ],
    [
-    54.27,
+    54.24,
     55.23,
     "False."
    ]
@@ -49,41 +49,41 @@
   [
    [
     55.58,
-    57.52,
+    57.6,
     "Who sizes the items?"
    ],
    [
-    57.52,
-    63.42,
+    57.6,
+    62.76,
     "The Developers who will be doing the work are responsible for the sizing."
    ],
    [
-    63.42,
-    70.29,
+    62.76,
+    69.6,
     "The Product Owner may influence them by helping them understand and select trade-offs."
    ],
    [
-    70.29,
-    75.66,
+    69.6,
+    75.54,
     "The Developers size key sharing as large because of security work."
    ],
    [
-    75.66,
-    82.91,
+    75.54,
+    82.86,
     "Lena asks: what if the first version only allows sharing within the same household account?"
    ],
    [
-    82.91,
-    86.34,
+    82.86,
+    86.28,
     "The Developers size the smaller version."
    ],
    [
-    86.34,
-    89.78,
+    86.28,
+    89.16,
     "Lena influenced, the Developers decided."
    ],
    [
-    89.78,
+    89.16,
     92.47,
     "And story points are optional."
    ]
@@ -91,41 +91,41 @@
   [
    [
     92.82,
-    95.83,
+    95.88,
     "Who creates Product Backlog items?"
    ],
    [
-    95.83,
-    98.77,
+    95.88,
+    98.04,
     "The Product Owner is accountable."
    ],
    [
-    98.77,
-    107.14,
+    98.04,
+    106.86,
     "She may delegate the writing, for example technical items to the Developers, but she remains accountable."
    ],
    [
-    107.14,
-    110.69,
+    106.86,
+    109.98,
     "Stakeholders do not add items themselves."
    ],
    [
-    110.69,
-    113.55,
+    109.98,
+    112.5,
     "They convince the Product Owner."
    ],
    [
-    113.55,
-    114.68,
+    112.5,
+    113.89,
     "And when?"
    ],
    [
-    114.68,
-    115.81,
+    113.89,
+    115.2,
     "Any time."
    ],
    [
-    115.81,
+    115.2,
     126.59,
     "The Product Backlog is emergent: after a Sprint Review, during refinement, during the Sprint, or when a new law or a hotline bug appears."
    ]
@@ -138,16 +138,16 @@
    ],
    [
     131.82,
-    141.14,
+    140.4,
     "The Product Goal describes a future state of the product which can serve as a target for the Scrum Team to plan against."
    ],
    [
-    141.14,
-    147.57,
+    140.4,
+    147.72,
     "Our Product Goal: by the end of next year, drivers no longer need a physical key."
    ],
    [
-    147.57,
+    147.72,
     153.26,
     "The rest of the Product Backlog emerges to define what will fulfill it."
    ]
@@ -155,16 +155,16 @@
   [
    [
     153.62,
-    155.74,
+    155.88,
     "And what is a product?"
    ],
    [
-    155.74,
-    164.31,
+    155.88,
+    165.24,
     "A vehicle to deliver value, with a clear boundary, known stakeholders, and well-defined users or customers."
    ],
    [
-    164.31,
+    165.24,
     172.88,
     "It can be a service, a physical product like an e-bike, or something more abstract like a training program."
    ]
@@ -172,36 +172,36 @@
   [
    [
     173.22,
-    178.32,
+    177.9,
     "The Product Goal is the long-term objective for the Scrum Team."
    ],
    [
-    178.32,
-    183.86,
+    177.9,
+    183.72,
     "They must fulfill or abandon one objective before taking on the next."
    ],
    [
-    183.86,
-    188.81,
+    183.72,
+    188.64,
     "Exam traps: a team can work on several Product Goals at once?"
    ],
    [
-    188.81,
-    189.69,
+    188.64,
+    190.38,
     "False."
    ],
    [
-    189.69,
-    194.42,
+    190.38,
+    194.16,
     "The Product Goal is a short-term objective for one Sprint?"
    ],
    [
-    194.42,
-    195.31,
+    194.16,
+    195.72,
     "False."
    ],
    [
-    195.31,
+    195.72,
     197.52,
     "That is the Sprint Goal."
    ]
@@ -218,11 +218,11 @@
   [
    [
     0.0,
-    10.2,
+    10.68,
     "Product Backlog Refinement ist die Aktivität, Product Backlog Items in kleinere, präzisere Items zu zerlegen und weiter zu definieren."
    ],
    [
-    10.2,
+    10.68,
     19.01,
     "Dies ist eine fortlaufende Aktivität, um Details wie eine Beschreibung, eine Anordnung und eine Größe hinzuzufügen."
    ]
@@ -230,11 +230,11 @@
   [
    [
     19.36,
-    21.84,
+    22.01,
     "Key Sharing ist zu groß und unklar."
    ],
    [
-    21.84,
+    22.01,
     36.26,
     "Es wird verfeinert zu: den Schlüssel für vierundzwanzig Stunden mit einer Person teilen, einen geteilten Schlüssel jederzeit widerrufen, die verbleibende Zeit sehen und eine Benachrichtigung erhalten, wenn der Schlüssel benutzt wird."
    ]
@@ -242,21 +242,21 @@
   [
    [
     36.61,
-    38.98,
+    39.01,
     "Refinement ist kein Event."
    ],
    [
-    38.98,
-    47.81,
+    39.01,
+    48.09,
     "Es hat im Guide von 2020 keine Timebox und findet ständig statt, auch während des Sprints und im Sprint Planning."
    ],
    [
-    47.81,
-    54.26,
+    48.09,
+    54.54,
     "Prüfungsfalle: Refinement ist ein Scrum Event mit einer Timebox von zwei Stunden?"
    ],
    [
-    54.26,
+    54.54,
     55.23,
     "Falsch."
    ]
@@ -264,41 +264,41 @@
   [
    [
     55.58,
-    57.38,
+    57.34,
     "Wer schätzt die Items?"
    ],
    [
-    57.38,
-    63.37,
+    57.34,
+    62.94,
     "Die Developers, die die Arbeit erledigen werden, sind für die Schätzung verantwortlich."
    ],
    [
-    63.37,
-    70.45,
+    62.94,
+    69.85,
     "Der Product Owner kann sie beeinflussen, indem er ihnen hilft, Kompromisse zu verstehen und auszuwählen."
    ],
    [
-    70.45,
-    75.79,
+    69.85,
+    75.45,
     "Die Developers schätzen Key Sharing wegen der Sicherheitsarbeit als groß ein."
    ],
    [
-    75.79,
-    82.87,
+    75.45,
+    83.08,
     "Lena fragt: Was wäre, wenn die erste Version nur das Teilen innerhalb desselben Haushaltskontos erlaubt?"
    ],
    [
-    82.87,
-    86.16,
+    83.08,
+    86.17,
     "Die Developers schätzen die kleinere Version."
    ],
    [
-    86.16,
-    90.08,
+    86.17,
+    89.9,
     "Lena hat beeinflusst, die Developers haben entschieden."
    ],
    [
-    90.08,
+    89.9,
     92.47,
     "Und Story Points sind optional."
    ]
@@ -306,41 +306,41 @@
   [
    [
     92.82,
-    95.63,
+    95.59,
     "Wer erstellt Product Backlog Items?"
    ],
    [
-    95.63,
-    98.57,
+    95.59,
+    98.62,
     "Der Product Owner ist verantwortlich."
    ],
    [
-    98.57,
-    106.86,
+    98.62,
+    106.79,
     "Sie darf das Schreiben delegieren, zum Beispiel technische Items an die Developers, aber sie bleibt verantwortlich."
    ],
    [
-    106.86,
-    110.22,
+    106.79,
+    110.01,
     "Stakeholder fügen Items nicht selbst hinzu."
    ],
    [
-    110.22,
-    112.89,
+    110.01,
+    112.66,
     "Sie überzeugen den Product Owner."
    ],
    [
-    112.89,
-    113.92,
+    112.66,
+    113.75,
     "Und wann?"
    ],
    [
-    113.92,
-    115.01,
+    113.75,
+    114.75,
     "Jederzeit."
    ],
    [
-    115.01,
+    114.75,
     126.59,
     "Das Product Backlog ist emergent: nach einem Sprint Review, während des Refinements, während des Sprints oder wenn ein neues Gesetz oder ein Hotline-Bug auftaucht."
    ]
@@ -348,21 +348,21 @@
   [
    [
     126.94,
-    131.37,
+    131.52,
     "Jetzt die Verpflichtung des Product Backlogs: das Product Goal."
    ],
    [
-    131.37,
-    140.49,
+    131.52,
+    140.63,
     "Das Product Goal beschreibt einen zukünftigen Zustand des Produkts, der dem Scrum Team als Ziel dienen kann, auf das es sich ausrichtet."
    ],
    [
-    140.49,
-    146.91,
+    140.63,
+    147.18,
     "Unser Product Goal: Bis Ende nächsten Jahres brauchen Fahrer keinen physischen Schlüssel mehr."
    ],
    [
-    146.91,
+    147.18,
     153.26,
     "Der Rest des Product Backlogs entsteht, um zu definieren, was das Product Goal erfüllen wird."
    ]
@@ -370,16 +370,16 @@
   [
    [
     153.62,
-    155.64,
+    155.89,
     "Und was ist ein Produkt?"
    ],
    [
-    155.64,
-    164.22,
+    155.89,
+    164.37,
     "Ein Mittel, um Wert zu liefern, mit einer klaren Grenze, bekannten Stakeholdern und klar definierten Nutzern oder Kunden."
    ],
    [
-    164.22,
+    164.37,
     172.88,
     "Es kann eine Dienstleistung sein, ein physisches Produkt wie ein E-Bike oder etwas Abstrakteres wie ein Trainingsprogramm."
    ]
@@ -387,36 +387,36 @@
   [
    [
     173.22,
-    177.75,
+    178.0,
     "Das Product Goal ist das langfristige Ziel für das Scrum Team."
    ],
    [
-    177.75,
-    183.74,
+    178.0,
+    183.76,
     "Sie müssen ein Ziel erfüllen oder aufgeben, bevor sie das nächste in Angriff nehmen."
    ],
    [
-    183.74,
-    189.33,
+    183.76,
+    189.74,
     "Prüfungsfallen: Ein Team kann an mehreren Product Goals gleichzeitig arbeiten?"
    ],
    [
-    189.33,
-    190.2,
+    189.74,
+    190.8,
     "Falsch."
    ],
    [
-    190.2,
-    194.66,
+    190.8,
+    194.94,
     "Das Product Goal ist ein kurzfristiges Ziel für einen Sprint?"
    ],
    [
-    194.66,
-    195.52,
+    194.94,
+    195.61,
     "Falsch."
    ],
    [
-    195.52,
+    195.61,
     197.52,
     "Das ist das Sprint Goal."
    ]

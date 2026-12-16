@@ -3,26 +3,26 @@
   [
    [
     0.0,
-    2.87,
+    2.7,
     "How big should a Scrum Team be?"
    ],
    [
-    2.87,
-    14.04,
+    2.7,
+    13.68,
     "The Guide says: small enough to remain nimble and large enough to complete significant work within a Sprint, typically 10 or fewer people."
    ],
    [
-    14.04,
-    18.93,
+    13.68,
+    18.24,
     "Smaller teams communicate better and are more productive."
    ],
    [
-    18.93,
-    25.68,
+    18.24,
+    24.72,
     "Two details for the exam: the 10 includes the Product Owner and the Scrum Master."
    ],
    [
-    25.68,
+    24.72,
     29.95,
     "And typically means a guideline, not a hard rule."
    ]
@@ -30,21 +30,21 @@
   [
    [
     30.3,
-    31.43,
+    31.56,
     "Why small?"
    ],
    [
-    31.43,
-    33.97,
+    31.56,
+    33.78,
     "Count the communication lines."
    ],
    [
-    33.97,
-    37.22,
+    33.78,
+    37.02,
     "Four people have six lines between them."
    ],
    [
-    37.22,
+    37.02,
     40.55,
     "Fifteen people have one hundred and five."
    ]
@@ -52,11 +52,11 @@
   [
    [
     40.9,
-    46.2,
+    46.86,
     "Exam trap: the 2017 Guide said three to nine Developers."
    ],
    [
-    46.2,
+    46.86,
     53.04,
     "The 2020 Guide says typically 10 or fewer people for the whole Scrum Team."
    ]
@@ -64,26 +64,26 @@
   [
    [
     53.39,
-    64.66,
+    65.34,
     "If Scrum Teams become too large, they should consider reorganizing into multiple cohesive Scrum Teams, each focused on the same product."
    ],
    [
-    64.66,
-    67.84,
+    65.34,
+    67.44,
     "Twenty people work on the car key."
    ],
    [
-    67.84,
-    70.93,
+    67.44,
+    70.74,
     "They split into teams A, B and C."
    ],
    [
-    70.93,
-    78.63,
+    70.74,
+    78.78,
     "All three share the same Product Goal, the same Product Backlog and the same Product Owner."
    ],
    [
-    78.63,
+    78.78,
     85.54,
     "Each team has its own Developers, its own Sprint Backlog and its own Daily Scrum."
    ]
@@ -91,21 +91,21 @@
   [
    [
     85.89,
-    99.8,
+    99.3,
     "The Scrum Team is responsible for all product-related activities: stakeholder collaboration, verification, maintenance, operation, experimentation, research and development."
    ],
    [
-    99.8,
-    102.99,
+    99.3,
+    103.56,
     "In short: you build it, you run it."
    ],
    [
-    102.99,
-    106.26,
+    103.56,
+    106.8,
     "And they work at a sustainable pace."
    ],
    [
-    106.26,
+    106.8,
     110.38,
     "No nights and weekends before every Sprint end."
    ]
@@ -113,16 +113,16 @@
   [
    [
     110.73,
-    116.89,
+    117.3,
     "Who is accountable for creating a valuable, useful Increment every Sprint?"
    ],
    [
-    116.89,
-    119.05,
+    117.3,
+    119.34,
     "The entire Scrum Team."
    ],
    [
-    119.05,
+    119.34,
     121.36,
     "Not only the Developers."
    ]
@@ -130,46 +130,46 @@
   [
    [
     121.71,
-    123.73,
+    123.78,
     "Now the Developers."
    ],
    [
-    123.73,
-    133.91,
+    123.78,
+    132.84,
     "Developers are the people in the Scrum Team that are committed to creating any aspect of a usable Increment each Sprint."
    ],
    [
-    133.91,
-    139.57,
+    132.84,
+    139.08,
     "Programmers, testers, designers and analysts are all Developers."
    ],
    [
-    139.57,
-    143.61,
+    139.08,
+    142.44,
     "They are always accountable for four things."
    ],
    [
-    143.61,
-    148.62,
+    142.44,
+    147.0,
     "One: creating a plan for the Sprint, the Sprint Backlog."
    ],
    [
-    148.62,
-    153.96,
+    147.0,
+    153.9,
     "Two: instilling quality by adhering to a Definition of Done."
    ],
    [
-    153.96,
-    159.21,
+    153.9,
+    158.4,
     "Three: adapting their plan each day toward the Sprint Goal."
    ],
    [
-    159.21,
-    164.06,
+    158.4,
+    163.86,
     "Four: holding each other accountable as professionals."
    ],
    [
-    164.06,
+    163.86,
     168.34,
     "Memory trick: plan, quality, adapt, each other."
    ]
@@ -177,21 +177,21 @@
   [
    [
     168.69,
-    171.6,
+    171.06,
     "What does the fourth one look like?"
    ],
    [
-    171.6,
-    175.5,
+    171.06,
+    175.8,
     "Aylin says: Jonas, your review was due yesterday."
    ],
    [
-    175.5,
-    177.41,
+    175.8,
+    177.3,
     "What is blocking you?"
    ],
    [
-    177.41,
+    177.3,
     178.62,
     "Can I help?"
    ],
@@ -204,21 +204,21 @@
   [
    [
     180.46,
-    183.13,
+    183.36,
     "Typically 10 or fewer people."
    ],
    [
-    183.13,
-    189.53,
+    183.36,
+    189.54,
     "One product means one Product Goal, one Product Backlog and one Product Owner."
    ],
    [
-    189.53,
-    193.2,
+    189.54,
+    193.5,
     "And the Developers own the Sprint Backlog."
    ],
    [
-    193.2,
+    193.5,
     195.48,
     "Next: the Product Owner."
    ]
@@ -228,31 +228,31 @@
   [
    [
     0.0,
-    2.67,
+    2.66,
     "Wie groß sollte ein Scrum Team sein?"
    ],
    [
-    2.67,
-    12.34,
+    2.66,
+    12.18,
     "Der Guide sagt: Das Scrum Team ist klein genug, um flexibel zu bleiben, und groß genug, um innerhalb eines Sprints bedeutende Arbeit zu erledigen."
    ],
    [
-    12.34,
-    15.83,
+    12.18,
+    15.61,
     "Typischerweise hat es 10 oder weniger Mitglieder."
    ],
    [
-    15.83,
-    19.84,
+    15.61,
+    19.46,
     "Kleinere Teams kommunizieren besser und sind produktiver."
    ],
    [
-    19.84,
-    25.56,
+    19.46,
+    25.4,
     "Zwei Details für die Prüfung: Die 10 umfasst den Product Owner und den Scrum Master."
    ],
    [
-    25.56,
+    25.4,
     29.95,
     "Und typischerweise bedeutet eine Richtlinie, keine harte Regel."
    ]
@@ -260,21 +260,21 @@
   [
    [
     30.3,
-    31.51,
+    31.89,
     "Warum klein?"
    ],
    [
-    31.51,
-    33.98,
+    31.89,
+    34.44,
     "Zähle die Kommunikationslinien."
    ],
    [
-    33.98,
-    37.53,
+    34.44,
+    37.65,
     "Vier Personen haben sechs Linien zwischen sich."
    ],
    [
-    37.53,
+    37.65,
     40.55,
     "Fünfzehn Personen haben einhundertfünf."
    ]
@@ -282,11 +282,11 @@
   [
    [
     40.9,
-    46.09,
+    46.74,
     "Prüfungsfalle: Der Guide von 2017 sagte drei bis neun Developers."
    ],
    [
-    46.09,
+    46.74,
     53.04,
     "Der Guide von 2020 sagt typischerweise 10 oder weniger Personen für das ganze Scrum Team."
    ]
@@ -294,26 +294,26 @@
   [
    [
     53.39,
-    65.57,
+    65.47,
     "Wenn Scrum Teams zu groß werden, sollten sie eine Reorganisation in mehrere zusammenhängende Scrum Teams in Betracht ziehen, die sich jeweils auf dasselbe Produkt konzentrieren."
    ],
    [
-    65.57,
-    68.97,
+    65.47,
+    68.81,
     "Zwanzig Personen arbeiten am Digital Car Key."
    ],
    [
-    68.97,
-    72.03,
+    68.81,
+    72.07,
     "Sie teilen sich in die Teams A, B und C."
    ],
    [
-    72.03,
-    78.62,
+    72.07,
+    78.83,
     "Alle drei teilen dasselbe Product Goal, dasselbe Product Backlog und denselben Product Owner."
    ],
    [
-    78.62,
+    78.83,
     85.54,
     "Jedes Team hat seine eigenen Developers, sein eigenes Sprint Backlog und sein eigenes Daily Scrum."
    ]
@@ -321,21 +321,21 @@
   [
    [
     85.89,
-    99.34,
+    100.17,
     "Das Scrum Team ist für alle produktbezogenen Aktivitäten verantwortlich: Zusammenarbeit mit Stakeholdern, Verifizierung, Wartung, Betrieb, Experimente, Forschung und Entwicklung."
    ],
    [
-    99.34,
-    102.55,
+    100.17,
+    103.65,
     "Kurz gesagt: You build it, you run it."
    ],
    [
-    102.55,
-    106.28,
+    103.65,
+    106.81,
     "Und sie arbeiten in einem nachhaltigen Tempo."
    ],
    [
-    106.28,
+    106.81,
     110.38,
     "Keine Nächte und Wochenenden vor jedem Sprintende."
    ]
@@ -343,16 +343,16 @@
   [
    [
     110.73,
-    117.4,
+    118.24,
     "Wer ist dafür verantwortlich, in jedem Sprint ein wertvolles, nützliches Increment zu schaffen?"
    ],
    [
-    117.4,
-    119.31,
+    118.24,
+    119.98,
     "Das gesamte Scrum Team."
    ],
    [
-    119.31,
+    119.98,
     121.36,
     "Nicht nur die Developers."
    ]
@@ -360,51 +360,51 @@
   [
    [
     121.71,
-    123.48,
+    123.45,
     "Jetzt die Developers."
    ],
    [
-    123.48,
-    133.38,
+    123.45,
+    133.25,
     "Die Developers sind die Personen im Scrum Team, die sich verpflichtet haben, in jedem Sprint jeden Aspekt eines nutzbaren Increments zu schaffen."
    ],
    [
-    133.38,
-    138.17,
+    133.25,
+    138.72,
     "Programmierer, Tester, Designer und Analysten sind alle Developers."
    ],
    [
-    138.17,
+    138.72,
     141.52,
     "Sie sind immer für vier Dinge verantwortlich."
    ],
    [
     141.52,
-    146.37,
+    146.51,
     "Erstens: einen Plan für den Sprint zu erstellen, das Sprint Backlog."
    ],
    [
-    146.37,
-    151.88,
+    146.51,
+    152.1,
     "Zweitens: Qualität durch die Einhaltung einer Definition of Done zu verankern."
    ],
    [
-    151.88,
-    156.28,
+    152.1,
+    156.67,
     "Drittens: ihren Plan jeden Tag an das Sprint Goal anzupassen."
    ],
    [
-    156.28,
-    161.13,
+    156.67,
+    161.19,
     "Viertens: sich gegenseitig als Fachleute zur Rechenschaft zu ziehen."
    ],
    [
-    161.13,
-    164.34,
+    161.19,
+    164.41,
     "Merksatz: Plan, Quality, Adapt, Each other."
    ],
    [
-    164.34,
+    164.41,
     168.34,
     "Das sind die Anfangsbuchstaben der englischen Begriffe."
    ]
@@ -412,26 +412,26 @@
   [
    [
     168.69,
-    171.3,
+    171.15,
     "Wie sieht der vierte Punkt aus?"
    ],
    [
-    171.3,
-    175.25,
+    171.15,
+    175.94,
     "Aylin sagt: Jonas, dein Review war gestern fällig."
    ],
    [
-    175.25,
-    177.01,
+    175.94,
+    177.04,
     "Was blockiert dich?"
    ],
    [
-    177.01,
-    178.56,
+    177.04,
+    178.19,
     "Kann ich helfen?"
    ],
    [
-    178.56,
+    178.19,
     180.11,
     "Kein Chef nötig."
    ]
@@ -439,21 +439,21 @@
   [
    [
     180.46,
-    183.57,
+    183.47,
     "Typischerweise 10 oder weniger Personen."
    ],
    [
-    183.57,
-    189.46,
+    183.47,
+    189.61,
     "Ein Produkt bedeutet ein Product Goal, ein Product Backlog und ein Product Owner."
    ],
    [
-    189.46,
-    192.91,
+    189.61,
+    193.1,
     "Und den Developers gehört das Sprint Backlog."
    ],
    [
-    192.91,
+    193.1,
     195.48,
     "Als Nächstes: der Product Owner."
    ]

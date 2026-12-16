@@ -295,6 +295,349 @@
         }
       ],
       "source_section": "Definition of Done"
+    },
+    {
+      "id": "T21-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Wie beschreibt der Scrum Guide ein Increment?",
+        "en": "How does the Scrum Guide describe an Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Als genauen Plan für den nächsten Sprint",
+          "en": "As a detailed plan for the next Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Der Plan für einen Sprint steht im Sprint Backlog.",
+            "en": "The plan for a Sprint is in the Sprint Backlog."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Als Prototyp, den man später wegwirft",
+          "en": "As a prototype that is thrown away later",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Increment ist nutzbar und baut auf früheren auf.",
+            "en": "An Increment is usable and builds on earlier ones."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Als Bericht über die Arbeit im Sprint",
+          "en": "As a report about the work of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Increment ist ein Teil des Produkts selbst.",
+            "en": "An Increment is part of the product itself."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Als konkreten Schritt in Richtung Product Goal",
+          "en": "As a concrete stepping stone toward the Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Schritt für Schritt kommt das Produkt seinem Ziel näher.",
+            "en": "Step by step, the product gets closer to its goal."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-08",
+      "type": "single_choice",
+      "question": {
+        "de": "Das Team hat im Sprint drei Increments erstellt. Was stellt es im Sprint Review vor?",
+        "en": "The team created three Increments during the Sprint. What does it present at the Sprint Review?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur das letzte",
+          "en": "Only the last one",
+          "correct": false,
+          "explanation": {
+            "de": "Alle Ergebnisse des Sprints zählen.",
+            "en": "All results of the Sprint count."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Summe der Increments",
+          "en": "The sum of the Increments",
+          "correct": true,
+          "explanation": {
+            "de": "Einige davon wurden vielleicht schon vorher ausgeliefert.",
+            "en": "Some of them may already have been delivered before."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Das, das dem Product Owner am besten gefällt",
+          "en": "The one the Product Owner likes best",
+          "correct": false,
+          "explanation": {
+            "de": "Überprüft wird das ganze Ergebnis des Sprints.",
+            "en": "The whole outcome of the Sprint is inspected."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Keines, weil pro Sprint nur eines erlaubt ist",
+          "en": "None, because only one is allowed per Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Team darf in einem Sprint mehrere Increments erstellen.",
+            "en": "A team may create several Increments in a Sprint."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-09",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Ein neues Increment muss mit allen früheren Increments zusammen funktionieren.",
+        "en": "True or false: A new Increment has to work together with all earlier Increments."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Jedes Increment kommt zu allen früheren hinzu und wird gründlich geprüft.",
+            "en": "Each Increment is added to all prior ones and thoroughly verified."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Jedes Increment kommt zu allen früheren hinzu und wird gründlich geprüft.",
+            "en": "Each Increment is added to all prior ones and thoroughly verified."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-10",
+      "type": "single_choice",
+      "question": {
+        "de": "Was beschreibt die Definition of Done?",
+        "en": "What does the Definition of Done describe?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die geforderte Qualität des Increments",
+          "en": "The required quality of the Increment",
+          "correct": true,
+          "explanation": {
+            "de": "Sie ist eine formale Beschreibung des Zustands, den das Increment erreichen muss.",
+            "en": "It is a formal description of the state the Increment must reach."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Reihenfolge der Product-Backlog-Einträge",
+          "en": "The order of the Product Backlog items",
+          "correct": false,
+          "explanation": {
+            "de": "Über die Reihenfolge entscheidet der Product Owner.",
+            "en": "The Product Owner decides on the order."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Aufgaben jedes einzelnen Developers",
+          "en": "The tasks of each Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Ihre Aufgaben organisieren die Developers selbst.",
+            "en": "The Developers organize their tasks themselves."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Ziel des Sprints",
+          "en": "The objective of the Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Das ist das Sprint Goal.",
+            "en": "This is the Sprint Goal."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
+    },
+    {
+      "id": "T21-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Drei neue Funktionen bestehen jeweils ihre eigenen Tests, zusammen bringen sie die App aber zum Absturz. Was bedeutet das für das Increment?",
+        "en": "Three new features each pass their own tests, but together they make the app crash. What does this mean for the Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Es gibt drei Increments, weil jede Funktion getestet wurde",
+          "en": "There are three Increments, because each feature was tested",
+          "correct": false,
+          "explanation": {
+            "de": "Einzelne Tests zeigen nicht, dass alles zusammen funktioniert.",
+            "en": "Separate tests do not show that everything works together."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Es ist in Ordnung, solange der Product Owner davon weiß",
+          "en": "It is fine as long as the Product Owner knows about it",
+          "correct": false,
+          "explanation": {
+            "de": "Vom Absturz zu wissen macht das Ergebnis nicht nutzbar.",
+            "en": "Knowing about the crash does not make the result usable."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Es ist erst nutzbar, wenn alle Teile zusammen funktionieren",
+          "en": "It is not usable until all parts work together",
+          "correct": true,
+          "explanation": {
+            "de": "Increments werden gründlich geprüft, damit alle zusammen funktionieren.",
+            "en": "Increments are thoroughly verified so that they all work together."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das Problem gehört in einen späteren Integrations-Sprint",
+          "en": "The problem belongs to a later integration Sprint",
+          "correct": false,
+          "explanation": {
+            "de": "Einen eigenen Sprint für die Integration gibt es in Scrum nicht.",
+            "en": "Scrum has no special Sprint for integration."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Am letzten Tag erfüllen fünf von sechs Einträgen die Definition of Done. Was gehört zum Increment?",
+        "en": "On the last day, five of six items meet the Definition of Done. What belongs to the Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Die fünf fertigen Einträge, zusätzlich zu allen früheren Increments",
+          "en": "The five done items, in addition to all earlier Increments",
+          "correct": true,
+          "explanation": {
+            "de": "Nur fertige Arbeit zählt, und jedes Increment baut auf den früheren auf.",
+            "en": "Only done work counts, and each Increment builds on the prior ones."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Alle sechs Einträge, weil der sechste fast fertig ist",
+          "en": "All six items, because the sixth is almost done",
+          "correct": false,
+          "explanation": {
+            "de": "„Fast fertig“ erfüllt die Definition of Done nicht.",
+            "en": "\"Almost done\" does not meet the Definition of Done."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nichts, weil das Sprint Backlog nicht abgearbeitet wurde",
+          "en": "Nothing, because the Sprint Backlog was not completed",
+          "correct": false,
+          "explanation": {
+            "de": "Für ein Increment müssen nicht alle Einträge fertig sein.",
+            "en": "An Increment does not require all items to be done."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur die Einträge, die die Stakeholder freigeben",
+          "en": "Only the items that the stakeholders approve",
+          "correct": false,
+          "explanation": {
+            "de": "Eine solche Freigabe gibt es in Scrum nicht.",
+            "en": "Scrum has no approval of this kind."
+          }
+        }
+      ],
+      "source_section": "Increment"
+    },
+    {
+      "id": "T21-13",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Ein Team liefert innerhalb eines Sprints mehrere Increments. Was gilt für die Definition of Done?",
+        "en": "A team delivers several Increments within one Sprint. What applies to the Definition of Done?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Sie wird einmal kurz vor dem Sprint Review geprüft",
+          "en": "It is checked once, shortly before the Sprint Review",
+          "correct": false,
+          "explanation": {
+            "de": "Dann könnte vorher unfertige Arbeit ausgeliefert werden.",
+            "en": "Then unfinished work could be delivered earlier."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Jedes dieser Increments muss sie erfüllen",
+          "en": "Every one of these Increments must meet it",
+          "correct": true,
+          "explanation": {
+            "de": "Ohne sie gibt es kein Increment, egal, wann geliefert wird.",
+            "en": "Without it, there is no Increment, no matter when it is delivered."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Nur das letzte Increment muss sie erfüllen",
+          "en": "Only the last Increment must meet it",
+          "correct": false,
+          "explanation": {
+            "de": "Frühere Lieferungen brauchen dieselbe Qualität.",
+            "en": "Earlier deliveries need the same quality."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Jedes Increment braucht eine eigene Definition of Done",
+          "en": "Each Increment needs its own Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Der Qualitätsmaßstab ist für alle derselbe.",
+            "en": "The quality standard is the same for all of them."
+          }
+        }
+      ],
+      "source_section": "Definition of Done"
     }
   ]
 }

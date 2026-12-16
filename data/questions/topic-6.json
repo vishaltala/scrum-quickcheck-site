@@ -295,6 +295,296 @@
         }
       ],
       "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-07",
+      "type": "single_choice",
+      "question": {
+        "de": "Worauf konzentriert sich ein Scrum Team zu jedem Zeitpunkt?",
+        "en": "What does a Scrum Team focus on at any one time?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Auf ein Projekt pro Developer",
+          "en": "One project per Developer",
+          "correct": false,
+          "explanation": {
+            "de": "Das ganze Team arbeitet auf dasselbe Ziel hin.",
+            "en": "The whole team works toward the same objective."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Auf ein einziges Ziel, das Product Goal",
+          "en": "One objective, the Product Goal",
+          "correct": true,
+          "explanation": {
+            "de": "Der Scrum Guide beschreibt das Team als geschlossene Einheit, die sich auf jeweils ein Ziel konzentriert.",
+            "en": "The Scrum Guide describes the team as a cohesive unit focused on one objective at a time."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Auf möglichst viele Wünsche der Stakeholder",
+          "en": "As many stakeholder requests as possible",
+          "correct": false,
+          "explanation": {
+            "de": "Wünsche ordnet der Product Owner. Das Team verfolgt nicht alle gleichzeitig.",
+            "en": "Requests are ordered by the Product Owner. The team does not chase all of them at once."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Auf die volle Auslastung jedes Teammitglieds",
+          "en": "Keeping every team member fully busy",
+          "correct": false,
+          "explanation": {
+            "de": "Beschäftigt zu sein ist nicht dasselbe, wie Wert zu schaffen.",
+            "en": "Being busy is not the same as creating value."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-08",
+      "type": "true_false",
+      "question": {
+        "de": "Richtig oder falsch: Innerhalb eines Scrum Teams gibt es keine Teilteams und keine Hierarchien.",
+        "en": "True or false: There are no sub-teams or hierarchies within a Scrum Team."
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Richtig",
+          "en": "True",
+          "correct": true,
+          "explanation": {
+            "de": "Ein Scrum Team ist eine geschlossene Einheit von Fachleuten. Spezialwissen ist willkommen, eigene Gruppen und Vorgesetzte im Team gibt es nicht.",
+            "en": "A Scrum Team is one cohesive unit of professionals. Special skills are welcome, separate groups and bosses are not."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Falsch",
+          "en": "False",
+          "correct": false,
+          "explanation": {
+            "de": "Ein Scrum Team ist eine geschlossene Einheit von Fachleuten. Spezialwissen ist willkommen, eigene Gruppen und Vorgesetzte im Team gibt es nicht.",
+            "en": "A Scrum Team is one cohesive unit of professionals. Special skills are welcome, separate groups and bosses are not."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-09",
+      "type": "single_choice",
+      "question": {
+        "de": "Für welche produktbezogenen Aktivitäten ist das Scrum Team verantwortlich?",
+        "en": "For which product-related activities is the Scrum Team responsible?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Nur für das Programmieren",
+          "en": "Only for programming",
+          "correct": false,
+          "explanation": {
+            "de": "Programmieren ist nur ein Teil der Arbeit.",
+            "en": "Programming is only one part of the work."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Für Programmieren und Testen, aber nicht für die Wartung",
+          "en": "For programming and testing, but not for maintenance",
+          "correct": false,
+          "explanation": {
+            "de": "Auch die Wartung gehört zur Verantwortung des Teams.",
+            "en": "Maintenance is also part of the team's responsibility."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Für alle",
+          "en": "For all of them",
+          "correct": true,
+          "explanation": {
+            "de": "Dazu gehören die Zusammenarbeit mit Stakeholdern, Tests, Wartung, Betrieb und Forschung.",
+            "en": "This includes working with stakeholders, testing, maintenance, operation and research."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Nur für die, die das Management zuweist",
+          "en": "Only for those the management assigns",
+          "correct": false,
+          "explanation": {
+            "de": "Das Team ist von der Organisation befähigt, seine Arbeit selbst zu steuern.",
+            "en": "The team is empowered by the organization to manage its own work."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-10",
+      "type": "multiple_choice",
+      "question": {
+        "de": "Welche zwei Aussagen beschreiben ein interdisziplinäres Scrum Team richtig?",
+        "en": "Which two statements describe a cross-functional Scrum Team correctly?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Zusammen haben die Mitglieder alle Fähigkeiten, um in jedem Sprint Wert zu schaffen",
+          "en": "Together, the members have all the skills needed to create value each Sprint",
+          "correct": true,
+          "explanation": {
+            "de": "So beschreibt der Scrum Guide interdisziplinäre Teams.",
+            "en": "This is how the Scrum Guide describes cross-functional teams."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Jedes Mitglied kann jede Aufgabe gleich gut erledigen",
+          "en": "Every member can do every task equally well",
+          "correct": false,
+          "explanation": {
+            "de": "Die Fähigkeiten braucht das Team als Ganzes, nicht jede einzelne Person.",
+            "en": "The skills are needed in the team as a whole, not in each person."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die Mitglieder dürfen verschiedene Schwerpunkte haben",
+          "en": "Members may have different specialties",
+          "correct": true,
+          "explanation": {
+            "de": "Spezialisten passen gut, solange sie als ein Team arbeiten.",
+            "en": "Specialists are fine as long as they work as one team."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Getestet wird immer in einer anderen Abteilung",
+          "en": "Testing is always done by another department",
+          "correct": false,
+          "explanation": {
+            "de": "Dann würde dem Team eine nötige Fähigkeit fehlen.",
+            "en": "Then a needed skill would be missing in the team."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-11",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Jede Funktion wartet auf eine externe Agentur, die das Design freigibt, weil im Scrum Team niemand UX beherrscht. Was ist langfristig der beste Schritt?",
+        "en": "Every feature waits for an external agency to approve the design, because nobody in the Scrum Team knows UX. What is the best step in the long run?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Das Design als eigene Phase einen Sprint vorher planen",
+          "en": "Plan the design one Sprint ahead as a separate phase",
+          "correct": false,
+          "explanation": {
+            "de": "Das schafft Übergaben, und die Abhängigkeit bleibt.",
+            "en": "This creates handovers, and the dependency remains."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Sprints verlängern, bis die Agentur so weit ist",
+          "en": "Extend the Sprints until the agency is ready",
+          "correct": false,
+          "explanation": {
+            "de": "Sprints haben eine feste Länge, und die Ursache bliebe bestehen.",
+            "en": "Sprints have a fixed length, and the cause would remain."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Die fehlende Fähigkeit im Team aufbauen",
+          "en": "Build up the missing skill within the team",
+          "correct": true,
+          "explanation": {
+            "de": "Ein interdisziplinäres Team hat alle Fähigkeiten, um in jedem Sprint Wert zu schaffen.",
+            "en": "A cross-functional team has all the skills needed to create value each Sprint."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Die Designarbeit aus der Definition of Done streichen",
+          "en": "Remove design work from the Definition of Done",
+          "correct": false,
+          "explanation": {
+            "de": "Das senkt die Qualität, statt das Problem zu lösen.",
+            "en": "That lowers the quality instead of solving the problem."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
+    },
+    {
+      "id": "T6-12",
+      "type": "single_choice",
+      "use": "exam",
+      "level": "hard",
+      "question": {
+        "de": "Das Increment eines Sprints erfüllt die Definition of Done, erweist sich aber als wenig nützlich. Wer ist für ein nützliches Increment verantwortlich?",
+        "en": "The Increment of a Sprint meets the Definition of Done but turns out to be of little use. Who is accountable for creating a useful Increment?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "de": "Der Product Owner, der für den Wert verantwortlich ist",
+          "en": "The Product Owner, who is accountable for value",
+          "correct": false,
+          "explanation": {
+            "de": "Der Product Owner maximiert den Wert des Produkts, das Increment ist aber eine gemeinsame Verantwortung.",
+            "en": "The Product Owner maximizes the value of the product, but the Increment is a shared accountability."
+          }
+        },
+        {
+          "id": "B",
+          "de": "Die Developers, die es gebaut haben",
+          "en": "The Developers, who built it",
+          "correct": false,
+          "explanation": {
+            "de": "Sie erstellen es, sind aber nicht allein verantwortlich.",
+            "en": "They create it, but they are not accountable alone."
+          }
+        },
+        {
+          "id": "C",
+          "de": "Der Scrum Master, der für die Effektivität verantwortlich ist",
+          "en": "The Scrum Master, who is accountable for effectiveness",
+          "correct": false,
+          "explanation": {
+            "de": "Effektivität heißt, die Arbeitsweise zu verbessern, nicht, allein für das Ergebnis einzustehen.",
+            "en": "Effectiveness means improving the way of working, not owning the result alone."
+          }
+        },
+        {
+          "id": "D",
+          "de": "Das gesamte Scrum Team",
+          "en": "The entire Scrum Team",
+          "correct": true,
+          "explanation": {
+            "de": "Das ganze Team ist in jedem Sprint für ein wertvolles, nützliches Increment verantwortlich.",
+            "en": "The whole team is accountable for a valuable, useful Increment every Sprint."
+          }
+        }
+      ],
+      "source_section": "Scrum Team"
     }
   ]
 }

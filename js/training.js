@@ -15,7 +15,7 @@ start("training", async course => {
         return () => [h("h1", { class: "page-title small" }, `${t("video")} ${lesson.id}: ${tx(lesson.title)}`), h("section", { class: "panel narrow" }, quiz.view())];
     }
 
-    const counts = (await Promise.all(course.lessons.map(loadQuestions))).map(q => q.length);
+    const counts = (await Promise.all(course.lessons.map(lesson => loadQuestions(lesson)))).map(q => q.length);
 
     return () => [
         h("h1", { class: "page-title" }, t("trainingTitle")),
