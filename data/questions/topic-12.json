@@ -126,8 +126,8 @@
           "en": "True",
           "correct": false,
           "explanation": {
-            "de": "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden. Nur das Sprint Goal darf nicht gefährdet werden.",
-            "en": "Scope may be clarified and renegotiated with the Product Owner. Only the Sprint Goal must not be endangered."
+            "de": "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden. Das Sprint Goal darf dabei nicht gefährdet werden; die Qualität nimmt nicht ab.",
+            "en": "Scope may be clarified and renegotiated with the Product Owner. The Sprint Goal must not be endangered and quality does not decrease."
           }
         },
         {
@@ -136,8 +136,8 @@
           "en": "False",
           "correct": true,
           "explanation": {
-            "de": "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden. Nur das Sprint Goal darf nicht gefährdet werden.",
-            "en": "Scope may be clarified and renegotiated with the Product Owner. Only the Sprint Goal must not be endangered."
+            "de": "Der Umfang darf mit dem Product Owner geklärt und neu verhandelt werden. Das Sprint Goal darf dabei nicht gefährdet werden; die Qualität nimmt nicht ab.",
+            "en": "Scope may be clarified and renegotiated with the Product Owner. The Sprint Goal must not be endangered and quality does not decrease."
           }
         }
       ],
@@ -157,8 +157,8 @@
           "en": "Quality does not decrease",
           "correct": true,
           "explanation": {
-            "de": "Tests wegzulassen, um einen Termin zu halten, ist nicht erlaubt.",
-            "en": "Skipping tests to meet a date is not allowed."
+            "de": "Für die Definition of Done und Qualität erforderliche Tests dürfen nicht weggelassen werden, um einen Termin zu halten.",
+            "en": "Tests required for the Definition of Done and quality must not be skipped to meet a deadline."
           }
         },
         {
@@ -234,8 +234,8 @@
         },
         {
           "id": "D",
-          "de": "Das Sprint Goal wird ungültig, und das Risiko steigt",
-          "en": "The Sprint Goal becomes invalid and risk increases",
+          "de": "Das Sprint Goal kann ungültig werden, und das Risiko kann steigen",
+          "en": "The Sprint Goal may become invalid, and risk may increase",
           "correct": true,
           "explanation": {
             "de": "Auch die Komplexität kann steigen. Kürzere Sprints bringen mehr Lernzyklen.",
@@ -412,8 +412,8 @@
           "en": "True",
           "correct": true,
           "explanation": {
-            "de": "Eine falsche Richtung fällt früher auf, dadurch gehen weniger Kosten und Aufwand verloren.",
-            "en": "A wrong direction is noticed earlier, so less cost and effort is lost."
+            "de": "Eine falsche Richtung kann früher auffallen. Das Risiko von Kosten und Aufwand lässt sich dadurch auf einen kürzeren Zeitraum begrenzen.",
+            "en": "A wrong direction may be noticed earlier. This can limit the risk of cost and effort to a shorter period."
           }
         },
         {
@@ -422,8 +422,8 @@
           "en": "False",
           "correct": false,
           "explanation": {
-            "de": "Eine falsche Richtung fällt früher auf, dadurch gehen weniger Kosten und Aufwand verloren.",
-            "en": "A wrong direction is noticed earlier, so less cost and effort is lost."
+            "de": "Eine falsche Richtung kann früher auffallen. Das Risiko von Kosten und Aufwand lässt sich dadurch auf einen kürzeren Zeitraum begrenzen.",
+            "en": "A wrong direction may be noticed earlier. This can limit the risk of cost and effort to a shorter period."
           }
         }
       ],
@@ -433,8 +433,8 @@
       "id": "T12-10",
       "type": "single_choice",
       "question": {
-        "de": "Die Zeit wird knapp. Jemand schlägt vor, die automatisierten Tests in diesem Sprint wegzulassen. Welche Regel spricht dagegen?",
-        "en": "Time is running out. Someone suggests leaving out the automated tests for this Sprint. Which rule speaks against it?"
+        "de": "Die Zeit wird knapp. Jemand schlägt vor, die laut Definition of Done erforderlichen automatisierten Tests in diesem Sprint wegzulassen. Welche Regel spricht unmittelbar dagegen?",
+        "en": "Time is running out. Someone suggests skipping automated tests required by the Definition of Done in this Sprint. Which rule directly speaks against it?"
       },
       "options": [
         {

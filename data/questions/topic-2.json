@@ -44,8 +44,8 @@
           "en": "Knowledge comes from documentation that is kept up to date.",
           "correct": false,
           "explanation": {
-            "de": "Dokumentation kann helfen, ist aber nicht die Quelle empirischen Wissens.",
-            "en": "Documentation can help, but it is not the source of empirical knowledge."
+            "de": "Dokumentation kann Beobachtungen festhalten. Empirie beruht jedoch auf Erfahrung und beobachteten Tatsachen, nicht allein auf aktueller Dokumentation.",
+            "en": "Documentation can record observations. Empiricism, however, relies on experience and observed facts, not merely on up-to-date documentation."
           }
         },
         {
@@ -54,8 +54,8 @@
           "en": "Knowledge comes from comparing yourself with other companies.",
           "correct": false,
           "explanation": {
-            "de": "Entscheidend ist, was man in der eigenen Arbeit beobachtet.",
-            "en": "What counts is what you observe in your own work."
+            "de": "Vergleiche können empirische Erkenntnisse liefern. Sie allein definieren Empirie jedoch nicht.",
+            "en": "Comparisons can provide empirical insights, but they alone do not define empiricism."
           }
         }
       ],
@@ -405,18 +405,18 @@
           "en": "Because no errors occur in short Sprints",
           "correct": false,
           "explanation": {
-            "de": "Fehler passieren weiterhin, werden aber früher sichtbar.",
-            "en": "Errors still happen, but they become visible earlier."
+            "de": "Kurze Sprints verhindern keine Fehler, schaffen aber häufigere Gelegenheiten, sie zu erkennen.",
+            "en": "Short Sprints do not prevent errors, but create more frequent opportunities to detect them."
           }
         },
         {
           "id": "B",
-          "de": "Weil eine falsche Richtung nach kurzer Zeit sichtbar wird",
-          "en": "Because a wrong direction becomes visible after a short time",
+          "de": "Weil eine falsche Richtung früher erkannt werden kann",
+          "en": "Because a wrong direction can be detected sooner",
           "correct": true,
           "explanation": {
-            "de": "Das Risiko bleibt auf einen kurzen Zeitraum und weniger Aufwand begrenzt.",
-            "en": "The risk is limited to a small time frame and less effort."
+            "de": "Kürzere Sprints ermöglichen mehr Lernzyklen und begrenzen das Risiko hinsichtlich Kosten und Aufwand auf einen kleineren Zeitraum.",
+            "en": "Shorter Sprints enable more learning cycles and limit the risk of cost and effort to a smaller time frame."
           }
         },
         {
@@ -524,12 +524,12 @@
         },
         {
           "id": "C",
-          "de": "Eine Führungskraft entscheidet aufgrund langer Erfahrung in einer anderen Branche.",
-          "en": "A manager decides because of long experience in another industry.",
+          "de": "Eine Führungskraft überträgt Erfahrungen aus einer anderen Branche ungeprüft auf die aktuelle Situation.",
+          "en": "A manager applies experience from another industry to the current situation without checking its relevance.",
           "correct": false,
           "explanation": {
-            "de": "Das tatsächliche Ergebnis dieser Arbeit wurde nicht beobachtet.",
-            "en": "The actual result of this work has not been observed."
+            "de": "Erfahrungen aus anderen Branchen können hilfreich sein. Hier wird ihre Übertragbarkeit jedoch nicht überprüft.",
+            "en": "Experience from other industries can be helpful, but here its applicability is not checked."
           }
         },
         {
@@ -739,8 +739,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Ein Team baut in Sprint 1 die ganze Datenbank, in Sprint 2 das ganze Backend und in Sprint 3 die Oberfläche. Was ist das Hauptproblem?",
-        "en": "A team builds the whole database in Sprint 1, the whole backend in Sprint 2 and the user interface in Sprint 3. What is the main problem?"
+        "de": "Ein Team baut in Sprint 1 die ganze Datenbank, in Sprint 2 das ganze Backend und in Sprint 3 die Oberfläche. Erst nach der Integration in Sprint 3 entsteht ein nutzbares Increment. Was ist das Hauptproblem?",
+        "en": "A team builds the whole database in Sprint 1, the whole backend in Sprint 2 and the user interface in Sprint 3. A usable Increment is created only after integration in Sprint 3. What is the main problem?"
       },
       "options": [
         {
@@ -749,8 +749,8 @@
           "en": "The order is wrong, the interface should come first",
           "correct": false,
           "explanation": {
-            "de": "Jede Reihenfolge kompletter Schichten hat dasselbe Problem.",
-            "en": "Any order of complete layers has the same problem."
+            "de": "Die Reihenfolge allein löst das Problem nicht. Entscheidend ist, dass in jedem Sprint ein wertvolles, nutzbares Increment entsteht.",
+            "en": "Changing the order alone does not solve the problem. What matters is creating a valuable, usable Increment every Sprint."
           }
         },
         {
@@ -775,12 +775,12 @@
         },
         {
           "id": "D",
-          "de": "Zwei Sprints lang gibt es nichts Nutzbares, aus dem man lernen kann",
-          "en": "For two Sprints there is nothing usable to learn from",
+          "de": "In den ersten beiden Sprints entsteht kein nutzbares Increment.",
+          "en": "No usable Increment is created in the first two Sprints.",
           "correct": true,
           "explanation": {
-            "de": "Jeder Sprint sollte ein nutzbares Increment schaffen, zum Beispiel eine kleine Funktion durch alle Schichten.",
-            "en": "Every Sprint should create a usable Increment, for example one small feature through all layers."
+            "de": "Das Scrum Team ist dafür verantwortlich, in jedem Sprint ein wertvolles, nutzbares Increment zu schaffen. Eine kleine integrierte Funktion über alle Schichten hinweg ist eine mögliche Umsetzung.",
+            "en": "The Scrum Team is accountable for creating a valuable, useful Increment every Sprint. A small integrated feature across all layers is one possible approach."
           }
         }
       ],

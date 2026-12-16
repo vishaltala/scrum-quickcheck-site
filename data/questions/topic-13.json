@@ -126,8 +126,8 @@
           "en": "Their Definition of Done",
           "correct": true,
           "explanation": {
-            "de": "Sie zeigt, wie viel Arbeit bis zum fertigen Eintrag nötig ist.",
-            "en": "It shows how much work is needed until an item is done."
+            "de": "Die Definition of Done macht sichtbar, welche Qualitätsanforderungen erfüllt werden müssen, und hilft so bei der Prognose.",
+            "en": "The Definition of Done makes the quality requirements visible and thus helps inform the forecast."
           }
         },
         {
@@ -187,8 +187,8 @@
           "en": "The Scrum Master",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Master entscheidet keine technischen Fragen.",
-            "en": "The Scrum Master does not decide technical questions."
+            "de": "Kraft seiner Scrum-Master-Verantwortlichkeit bestimmt er nicht, wie die Developers die ausgewählte Arbeit erledigen.",
+            "en": "The Scrum Master does not dictate how Developers carry out selected work by virtue of the Scrum Master accountability."
           }
         },
         {
@@ -228,8 +228,8 @@
           "en": "Yes, and she then decides on the plan",
           "correct": false,
           "explanation": {
-            "de": "Den Plan macht das Scrum Team.",
-            "en": "The plan is made by the Scrum Team."
+            "de": "Die Developers erstellen den Umsetzungsplan selbst; die Expertin berät.",
+            "en": "The Developers create their implementation plan themselves; the expert advises."
           }
         },
         {
@@ -238,8 +238,8 @@
           "en": "Yes, to give advice",
           "correct": true,
           "explanation": {
-            "de": "Sie kann beraten, und das Team macht den Plan trotzdem selbst.",
-            "en": "She can advise, and the team still makes the plan itself."
+            "de": "Sie kann beraten; die Developers entscheiden weiterhin selbst, wie sie arbeiten.",
+            "en": "She can advise; the Developers still decide for themselves how to perform the work."
           }
         },
         {
@@ -506,8 +506,8 @@
           "en": "Extend the event until every task is planned",
           "correct": false,
           "explanation": {
-            "de": "Die Timebox ist erreicht, und ein vollständiger Plan ist nicht nötig.",
-            "en": "The timebox has been reached, and a complete plan is not required."
+            "de": "Die Timebox ist erreicht. Ein umsetzbarer Plan ist nötig, aber nicht jede spätere Aufgabe muss schon im Detail geplant sein.",
+            "en": "The timebox has been reached. An actionable plan is needed, but not every later task needs to be planned in detail yet."
           }
         },
         {
@@ -612,8 +612,8 @@
           "en": "Select it anyway and finish it in the next Sprint",
           "correct": false,
           "explanation": {
-            "de": "Am Ende dieses Sprints wäre nichts fertig.",
-            "en": "At the end of this Sprint nothing would be done."
+            "de": "Ein Eintrag, der nicht innerhalb eines Sprints Done werden kann, ist noch nicht bereit für die Auswahl. Andere Einträge können dennoch Done werden.",
+            "en": "An item that cannot be Done within one Sprint is not ready for selection. Other items may still become Done."
           }
         },
         {

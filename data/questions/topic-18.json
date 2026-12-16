@@ -24,8 +24,8 @@
           "en": "An event with a two-hour timebox",
           "correct": false,
           "explanation": {
-            "de": "Refinement ist kein Event und hat keine Timebox.",
-            "en": "Refinement is not an event and has no timebox."
+            "de": "Refinement ist eine fortlaufende Aktivität, kein definiertes Scrum Event. Der Guide schreibt keine Timebox dafür vor.",
+            "en": "Refinement is an ongoing activity, not a defined Scrum event. The Guide does not prescribe a timebox for it."
           }
         },
         {
@@ -44,8 +44,8 @@
           "en": "Approval of items by the stakeholders",
           "correct": false,
           "explanation": {
-            "de": "Stakeholder geben keine Einträge frei.",
-            "en": "Stakeholders do not approve items."
+            "de": "Refinement bedeutet Detaillierung und Zerlegung, nicht eine im Guide vorgeschriebene Freigabe durch Stakeholder.",
+            "en": "Refinement means defining and breaking down items, not stakeholder approval prescribed by the Guide."
           }
         },
         {
@@ -75,8 +75,8 @@
           "en": "The Product Owner",
           "correct": false,
           "explanation": {
-            "de": "Der Product Owner darf die Developers beeinflussen, schätzt aber nicht selbst.",
-            "en": "The Product Owner may influence the Developers but does not size the items."
+            "de": "Der Product Owner hilft, Abwägungen zu verstehen; für die Größenbestimmung sind die Developers verantwortlich, die die Arbeit erledigen.",
+            "en": "The Product Owner helps understand trade-offs; the Developers doing the work are responsible for sizing."
           }
         },
         {
@@ -85,8 +85,8 @@
           "en": "The Scrum Master",
           "correct": false,
           "explanation": {
-            "de": "Der Scrum Master kann Techniken vermitteln, schätzt aber nicht selbst.",
-            "en": "The Scrum Master can coach techniques but does not size the items."
+            "de": "Der Scrum Master kann Techniken vermitteln; die Verantwortung für das Sizing liegt bei den Developers, die die Arbeit erledigen.",
+            "en": "The Scrum Master can coach techniques; sizing is the responsibility of the Developers doing the work."
           }
         },
         {
@@ -259,8 +259,8 @@
           "en": "A service, a physical object or something more abstract",
           "correct": true,
           "explanation": {
-            "de": "Entscheidend ist, dass es Wert liefert und eine klare Grenze hat.",
-            "en": "What matters is that it delivers value and has a clear boundary."
+            "de": "Ein Produkt ist ein Mittel zur Wertlieferung mit klarer Grenze, bekannten Stakeholdern und eindeutig definierten Benutzern oder Kunden.",
+            "en": "A product is a vehicle to deliver value with a clear boundary, known stakeholders and well-defined users or customers."
           }
         },
         {
@@ -361,8 +361,8 @@
           "en": "At most 10 percent of the Developers' capacity",
           "correct": false,
           "explanation": {
-            "de": "Diese Zahl stammt aus einer älteren Fassung des Guides.",
-            "en": "This number comes from an older version of the guide."
+            "de": "Der Guide 2020 schreibt für Refinement keinen prozentualen Anteil der Kapazität vor.",
+            "en": "The 2020 Guide does not prescribe a percentage of capacity for refinement."
           }
         },
         {
@@ -486,8 +486,8 @@
       "use": "exam",
       "level": "hard",
       "question": {
-        "de": "Das Scrum Team hat sein Product Goal früher als erwartet erreicht. Was passt zu Scrum?",
-        "en": "The Scrum Team has reached its Product Goal earlier than expected. What fits Scrum?"
+        "de": "Ein Scrum Team hat sein Product Goal früher als erwartet erreicht und soll das Produkt weiterentwickeln. Was passt zu Scrum?",
+        "en": "A Scrum Team has reached its Product Goal earlier than expected and will continue developing the product. What fits Scrum?"
       },
       "options": [
         {
@@ -549,14 +549,14 @@
           "en": "As much as all the other items, so that the list is consistent",
           "correct": false,
           "explanation": {
-            "de": "Alles früh auszuarbeiten ist Verschwendung, weil sich vieles noch ändert.",
-            "en": "Detailing everything early creates waste, because much will change."
+            "de": "Der Guide verlangt keine einheitliche Detailtiefe: Attribute variieren je nach Arbeitsgebiet, und Einträge werden fortlaufend verfeinert.",
+            "en": "The Guide requires no uniform level of detail: attributes vary with the domain of work and items are refined on an ongoing basis."
           }
         },
         {
           "id": "B",
-          "de": "Nur grob, Details kommen dazu, wenn er nach oben rückt",
-          "en": "Only a little, details are added when it moves up",
+          "de": "So detailliert wie sinnvoll; bei Bedarf wird er im Refinement weiter konkretisiert",
+          "en": "As detailed as useful; refinement adds detail as needed",
           "correct": true,
           "explanation": {
             "de": "Refinement läuft fortlaufend, und später weiß das Team mehr.",
@@ -569,8 +569,8 @@
           "en": "Complete acceptance criteria and an estimate in hours",
           "correct": false,
           "explanation": {
-            "de": "Beides schreibt Scrum nicht vor, und beides wäre bald veraltet.",
-            "en": "Neither is prescribed by Scrum, and both would soon be outdated."
+            "de": "Weder vollständige Akzeptanzkriterien noch Schätzungen in Stunden sind im Guide vorgeschrieben.",
+            "en": "Neither complete acceptance criteria nor estimates in hours are prescribed by the Guide."
           }
         },
         {

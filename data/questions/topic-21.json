@@ -34,8 +34,8 @@
           "en": "When the Product Owner approves it",
           "correct": false,
           "explanation": {
-            "de": "Einen solchen Abnahmeschritt gibt es in Scrum nicht.",
-            "en": "Scrum has no such approval step."
+            "de": "Ein Increment entsteht bei Erfüllung der Definition of Done. Eine Abnahme durch den Product Owner ist dafür keine im Guide genannte Voraussetzung.",
+            "en": "An Increment is born when the Definition of Done is met. Product Owner approval is not a prerequisite named by the Guide."
           }
         },
         {
@@ -132,12 +132,12 @@
         },
         {
           "id": "D",
-          "de": "Er wird als fast fertig gezeigt",
-          "en": "It is presented as almost done",
+          "de": "Er wird im Sprint Review als fast fertig präsentiert",
+          "en": "It is presented at the Sprint Review as almost done",
           "correct": false,
           "explanation": {
-            "de": "Arbeit ist entweder fertig oder nicht fertig.",
-            "en": "Work is either done or not done."
+            "de": "Ohne erfüllte Definition of Done darf der Eintrag nicht im Sprint Review präsentiert werden; er geht ins Product Backlog zurück.",
+            "en": "An item that does not meet the Definition of Done cannot be presented at the Sprint Review; it returns to the Product Backlog."
           }
         }
       ],
@@ -198,18 +198,18 @@
       "id": "T21-05",
       "type": "single_choice",
       "question": {
-        "de": "Worin unterscheiden sich Akzeptanzkriterien und Definition of Done?",
-        "en": "What is the difference between acceptance criteria and the Definition of Done?"
+        "de": "Worin unterscheiden sich eintragsspezifische Akzeptanzkriterien als ergänzende Praxis und die im Scrum Guide 2020 definierte Definition of Done?",
+        "en": "What is the difference between item-specific acceptance criteria as a complementary practice and the Definition of Done defined in the Scrum Guide 2020?"
       },
       "options": [
         {
           "id": "A",
-          "de": "Akzeptanzkriterien gelten für einen Eintrag, die Definition of Done für alle",
-          "en": "Acceptance criteria apply to one item, the Definition of Done to every item",
+          "de": "Akzeptanzkriterien beschreiben Anforderungen eines Eintrags; die Definition of Done den gemeinsamen Qualitätsmaßstab für Increments eines Produkts",
+          "en": "Acceptance criteria describe item-specific requirements; the Definition of Done specifies the shared quality standard for Increments of a product",
           "correct": true,
           "explanation": {
-            "de": "Die Definition of Done ist überall derselbe Qualitätsmaßstab.",
-            "en": "The Definition of Done is the same quality bar everywhere."
+            "de": "Die Definition of Done beschreibt den erforderlichen Qualitätszustand. Teams am selben Produkt müssen dieselbe Definition of Done einhalten; ein Organisationsstandard gilt als Minimum. Eintragsspezifische Akzeptanzkriterien sind keine Guide-Vorgabe.",
+            "en": "The Definition of Done describes the required quality state. Teams working on the same product must comply with the same Definition of Done; an organizational standard is a minimum. Item-specific acceptance criteria are not prescribed by the Guide."
           }
         },
         {
@@ -228,8 +228,8 @@
           "en": "Acceptance criteria are mandatory, the Definition of Done is optional",
           "correct": false,
           "explanation": {
-            "de": "Es ist umgekehrt. Die Definition of Done ist Teil von Scrum.",
-            "en": "It is the other way round. The Definition of Done is part of Scrum."
+            "de": "Die Definition of Done ist in Scrum verbindlich. Akzeptanzkriterien werden im Guide nicht vorgeschrieben, können aber ergänzend genutzt werden.",
+            "en": "The Definition of Done is mandatory in Scrum. Acceptance criteria are not prescribed by the Guide but may be used as a complementary practice."
           }
         },
         {
@@ -526,8 +526,8 @@
           "en": "The problem belongs to a later integration Sprint",
           "correct": false,
           "explanation": {
-            "de": "Einen eigenen Sprint für die Integration gibt es in Scrum nicht.",
-            "en": "Scrum has no special Sprint for integration."
+            "de": "Zusammenwirken und Nutzbarkeit müssen erfüllt sein, bevor diese Arbeit als Increment gilt. Ein späterer Sprint kann die offenen Arbeiten aufnehmen, macht die jetzige Arbeit aber nicht Done.",
+            "en": "Integration and usability must be achieved before this work qualifies as an Increment. A later Sprint can address unfinished work but does not make the current work Done."
           }
         }
       ],
@@ -579,8 +579,8 @@
           "en": "Only the items that the stakeholders approve",
           "correct": false,
           "explanation": {
-            "de": "Eine solche Freigabe gibt es in Scrum nicht.",
-            "en": "Scrum has no approval of this kind."
+            "de": "Die Definition of Done entscheidet, ob ein Eintrag zum Increment beiträgt. Der Guide verlangt dafür keine Stakeholder-Abnahme.",
+            "en": "The Definition of Done determines whether an item contributes to the Increment. The Guide does not require stakeholder approval for that."
           }
         }
       ],

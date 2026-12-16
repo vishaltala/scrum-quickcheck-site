@@ -96,8 +96,8 @@
       "id": "T7-03",
       "type": "multiple_choice",
       "question": {
-        "de": "Ein Produktteam mit 20 Personen teilt sich in drei Scrum Teams auf. Welche drei Dinge haben die Teams gemeinsam?",
-        "en": "A product team of 20 people splits into three Scrum Teams. Which three things do the teams share?"
+        "de": "Ein Produktteam mit 20 Personen teilt sich in drei Scrum Teams auf, die am selben Produkt arbeiten. Welche drei Dinge sollten sie laut Scrum Guide 2020 gemeinsam haben?",
+        "en": "A product team of 20 people reorganizes into three Scrum Teams working on the same product. Which three things should they share according to the Scrum Guide 2020?"
       },
       "options": [
         {
@@ -116,8 +116,8 @@
           "en": "The Product Backlog",
           "correct": true,
           "explanation": {
-            "de": "Ein Produkt hat ein Product Backlog.",
-            "en": "One product has one Product Backlog."
+            "de": "Für dasselbe Produkt sollten die Scrum Teams ein gemeinsames Product Backlog nutzen.",
+            "en": "Scrum Teams working on the same product should share a Product Backlog."
           }
         },
         {
@@ -157,8 +157,8 @@
       "id": "T7-04",
       "type": "multiple_choice",
       "question": {
-        "de": "Für welche drei Dinge sind die Developers immer verantwortlich?",
-        "en": "Which three accountabilities do the Developers always have?"
+        "de": "Welche drei der folgenden Tätigkeiten gehören zu den Accountabilities der Developers?",
+        "en": "Which three of the following activities are among the Developers' accountabilities?"
       },
       "options": [
         {
@@ -234,12 +234,12 @@
         },
         {
           "id": "B",
-          "de": "Alle im Scrum Team, die an einem nutzbaren Increment mitarbeiten",
-          "en": "Anyone in the Scrum Team who helps create a usable Increment",
+          "de": "Die Personen im Scrum Team, die sich zur Erstellung eines Aspekts eines nutzbaren Increments in jedem Sprint verpflichten",
+          "en": "The people in the Scrum Team committed to creating an aspect of a usable Increment each Sprint",
           "correct": true,
           "explanation": {
-            "de": "Entscheidend ist der Beitrag zum Increment, nicht die Berufsbezeichnung.",
-            "en": "What counts is the contribution to the Increment, not the job title."
+            "de": "Entscheidend ist die Verantwortlichkeit für die Erstellung des Increments, nicht der Berufstitel. PO und SM behalten ihre jeweilige Accountability, auch wenn sie aktiv mitarbeiten.",
+            "en": "The accountability for creating the Increment matters, not the job title. The PO and SM retain their respective accountability even when actively contributing."
           }
         },
         {

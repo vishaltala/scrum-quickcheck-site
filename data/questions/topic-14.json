@@ -75,8 +75,8 @@
           "en": "True",
           "correct": false,
           "explanation": {
-            "de": "Die Fragen stammen aus älteren Guides. Die Developers können jede Struktur wählen, die auf das Sprint Goal ausgerichtet ist.",
-            "en": "The questions come from older guides. Developers can choose any structure that focuses on the Sprint Goal."
+            "de": "Der Guide 2020 schreibt diese drei Fragen nicht vor. Die Developers wählen eine Struktur, die den Fortschritt zum Sprint Goal prüft und einen umsetzbaren Plan für den nächsten Arbeitstag liefert.",
+            "en": "The 2020 Guide does not prescribe these three questions. Developers choose a structure that inspects progress toward the Sprint Goal and produces an actionable plan for the next working day."
           }
         },
         {
@@ -85,8 +85,8 @@
           "en": "False",
           "correct": true,
           "explanation": {
-            "de": "Die Fragen stammen aus älteren Guides. Die Developers können jede Struktur wählen, die auf das Sprint Goal ausgerichtet ist.",
-            "en": "The questions come from older guides. Developers can choose any structure that focuses on the Sprint Goal."
+            "de": "Der Guide 2020 schreibt diese drei Fragen nicht vor. Die Developers wählen eine Struktur, die den Fortschritt zum Sprint Goal prüft und einen umsetzbaren Plan für den nächsten Arbeitstag liefert.",
+            "en": "The 2020 Guide does not prescribe these three questions. Developers choose a structure that inspects progress toward the Sprint Goal and produces an actionable plan for the next working day."
           }
         }
       ],
@@ -402,8 +402,8 @@
           "en": "The Developers",
           "correct": true,
           "explanation": {
-            "de": "Sie können jeden Aufbau wählen, der den Fortschritt zum Sprint Goal in den Mittelpunkt stellt.",
-            "en": "They can choose any structure that focuses on progress toward the Sprint Goal."
+            "de": "Sie wählen Struktur und Techniken selbst, solange der Fortschritt zum Sprint Goal im Mittelpunkt steht und ein umsetzbarer Plan für den nächsten Arbeitstag entsteht.",
+            "en": "They choose structure and techniques as long as progress toward the Sprint Goal is the focus and an actionable plan for the next working day results."
           }
         },
         {
@@ -463,8 +463,8 @@
           "en": "A list of hours worked",
           "correct": false,
           "explanation": {
-            "de": "Arbeitsstunden sagen nichts über den Fortschritt zum Ziel aus.",
-            "en": "Working hours say nothing about progress toward the goal."
+            "de": "Geleistete Stunden allein belegen keinen Fortschritt zum Sprint Goal.",
+            "en": "Hours worked alone do not demonstrate progress toward the Sprint Goal."
           }
         },
         {
@@ -549,8 +549,8 @@
           "en": "Wait for the Sprint Review and report it there",
           "correct": false,
           "explanation": {
-            "de": "Dann ist es zu spät, um noch etwas zu ändern.",
-            "en": "By then it is too late to change anything."
+            "de": "Das Warten würde eine notwendige Anpassung unnötig verzögern. Die Developers passen ihren Plan an, sobald sie neue Erkenntnisse gewinnen.",
+            "en": "Waiting would unnecessarily delay needed adaptation. Developers adapt their plan as they learn."
           }
         },
         {

@@ -178,8 +178,8 @@
           "en": "True",
           "correct": false,
           "explanation": {
-            "de": "Das Team committet sich zum Sprint Goal. Die genaue Arbeit dafür kann sich im Sprint ändern.",
-            "en": "The team commits to the Sprint Goal. The exact work needed to reach it can change during the Sprint."
+            "de": "Die Developers committen sich zum Sprint Goal. Die genaue Arbeit zur Erreichung dieses Ziels kann im Sprint angepasst werden.",
+            "en": "The Developers commit to the Sprint Goal. The exact work needed to achieve it may be adapted during the Sprint."
           }
         },
         {
@@ -188,8 +188,8 @@
           "en": "False",
           "correct": true,
           "explanation": {
-            "de": "Das Team committet sich zum Sprint Goal. Die genaue Arbeit dafür kann sich im Sprint ändern.",
-            "en": "The team commits to the Sprint Goal. The exact work needed to reach it can change during the Sprint."
+            "de": "Die Developers committen sich zum Sprint Goal. Die genaue Arbeit zur Erreichung dieses Ziels kann im Sprint angepasst werden.",
+            "en": "The Developers commit to the Sprint Goal. The exact work needed to achieve it may be adapted during the Sprint."
           }
         }
       ],
@@ -271,8 +271,8 @@
           "en": "Openness",
           "correct": false,
           "explanation": {
-            "de": "Der Vorgang ist für alle sichtbar. Offenheit ist nicht das Hauptproblem.",
-            "en": "The action is visible to everyone. Openness is not the main problem."
+            "de": "Offenheit betrifft die Kommunikation über Arbeit und Herausforderungen. Hier steht die Ablenkung von der Sprint-Arbeit im Vordergrund.",
+            "en": "Openness concerns communication about work and challenges. Here the primary issue is distraction from Sprint work."
           }
         },
         {
@@ -524,12 +524,12 @@
         },
         {
           "id": "B",
-          "de": "Ein Produkt ungetestet zu veröffentlichen",
-          "en": "Releasing a product without testing it",
+          "de": "Ein Produkt veröffentlichen, obwohl die erforderlichen Prüfungen der Definition of Done nicht erfolgt sind",
+          "en": "Releasing a product even though checks required by the Definition of Done have not been performed",
           "correct": false,
           "explanation": {
-            "de": "Das ist fahrlässig, nicht mutig.",
-            "en": "That is careless, not courageous."
+            "de": "Arbeit, die die Definition of Done nicht erfüllt, darf nicht veröffentlicht werden.",
+            "en": "Work that does not meet the Definition of Done cannot be released."
           }
         },
         {
@@ -575,8 +575,8 @@
         },
         {
           "id": "B",
-          "de": "Am Tag vor dem Release „nicht fertig“ sagen",
-          "en": "Saying \"not done\" the day before a release",
+          "de": "Am Tag vor dem Release offen sagen, dass die erforderlichen Qualitätskriterien noch nicht erfüllt sind",
+          "en": "Openly stating the day before a release that the required quality criteria have not yet been met",
           "correct": true,
           "explanation": {
             "de": "Es braucht Mut, unter Druck auf der Definition of Done zu bestehen.",
@@ -585,8 +585,8 @@
         },
         {
           "id": "C",
-          "de": "Mitten im Sprint fünf neue Features annehmen, um Streit zu vermeiden",
-          "en": "Accepting five new features mid-Sprint to avoid a conflict",
+          "de": "Mitten im Sprint fünf neue Features annehmen, obwohl sie das Sprint Goal gefährden, nur um Streit zu vermeiden",
+          "en": "Accepting five new features mid-Sprint despite endangering the Sprint Goal, solely to avoid conflict",
           "correct": false,
           "explanation": {
             "de": "Einen Konflikt auf Kosten des Sprint Goals zu vermeiden ist kein Mut.",
@@ -610,8 +610,8 @@
       "id": "T4-13",
       "type": "single_choice",
       "question": {
-        "de": "Ein Team zeigt im Sprint Review nur die funktionierenden Teile und erwähnt die Probleme nicht. Welcher Wert wird am direktesten verletzt?",
-        "en": "At the Sprint Review, a team shows only the parts that work and does not mention the problems. Which value is violated most directly?"
+        "de": "Ein Team präsentiert im Sprint Review seine Done-Ergebnisse, verschweigt aber relevante Herausforderungen, die den Fortschritt zum Product Goal betreffen. Welcher Wert wird am direktesten verletzt?",
+        "en": "A team presents its Done results at the Sprint Review but conceals relevant challenges affecting progress toward the Product Goal. Which value is violated most directly?"
       },
       "options": [
         {
@@ -718,12 +718,12 @@
       "options": [
         {
           "id": "A",
-          "de": "Der Developer beginnt sofort, weil die Anfrage dringend ist.",
-          "en": "The Developer starts immediately because the request is urgent.",
+          "de": "Der Developer beginnt ungeprüft sofort, weil die Anfrage dringend ist.",
+          "en": "The Developer starts immediately without assessing the impact, because the request is urgent.",
           "correct": false,
           "explanation": {
-            "de": "Das würde den Developer vom Sprint Goal abziehen.",
-            "en": "This would pull the Developer away from the Sprint Goal."
+            "de": "Zunächst muss geklärt werden, ob die neue Arbeit zum Sprint Goal passt oder eine Scope-Verhandlung mit dem PO nötig ist.",
+            "en": "First clarify whether the new work supports the Sprint Goal or requires scope negotiation with the PO."
           }
         },
         {
@@ -752,8 +752,8 @@
           "en": "The Scrum Master cancels the Sprint.",
           "correct": false,
           "explanation": {
-            "de": "Nur der Product Owner kann einen Sprint abbrechen, und eine einzelne Anfrage ist kein Grund dafür.",
-            "en": "Only the Product Owner can cancel a Sprint, and a single request is no reason to do so."
+            "de": "Nur der Product Owner darf einen Sprint abbrechen, wenn das Sprint Goal obsolet wird. Dringlichkeit allein ist kein Abbruchgrund.",
+            "en": "Only the Product Owner may cancel a Sprint if the Sprint Goal becomes obsolete. Urgency alone is not a reason to cancel."
           }
         }
       ],
@@ -861,8 +861,8 @@
           "en": "Simplicity",
           "correct": false,
           "explanation": {
-            "de": "Einfachheit ist ein Wert aus Extreme Programming, nicht aus Scrum.",
-            "en": "Simplicity is a value of Extreme Programming, not of Scrum."
+            "de": "Einfachheit gehört nicht zu den fünf im Scrum Guide 2020 definierten Werten.",
+            "en": "Simplicity is not one of the five values defined by the Scrum Guide 2020."
           }
         },
         {

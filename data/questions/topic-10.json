@@ -34,8 +34,8 @@
           "en": "Helping establish empirical product planning",
           "correct": true,
           "explanation": {
-            "de": "Das heißt: planen, liefern, überprüfen und anpassen statt eines festen Langzeitplans.",
-            "en": "This means planning, delivering, inspecting and adapting instead of a fixed long-term plan."
+            "de": "Empirische Produktplanung nutzt Beobachtungen und Ergebnisse, um Pläne regelmäßig zu überprüfen und anzupassen.",
+            "en": "Empirical product planning uses observations and results to inspect and adapt plans regularly."
           }
         },
         {
@@ -44,8 +44,8 @@
           "en": "Ordering the Product Backlog when time is short",
           "correct": false,
           "explanation": {
-            "de": "Die Reihenfolge bleibt Sache des Product Owners.",
-            "en": "The order stays with the Product Owner."
+            "de": "Die Verantwortung für die Reihenfolge bleibt beim Product Owner, auch wenn dieser die Arbeit delegiert. Zeitmangel allein überträgt sie nicht auf den Scrum Master.",
+            "en": "The Product Owner remains accountable for ordering, even if they delegate the work. Being busy alone does not transfer it to the Scrum Master."
           }
         },
         {
@@ -65,8 +65,8 @@
       "id": "T10-02",
       "type": "true_false",
       "question": {
-        "de": "Richtig oder falsch: Wenn der Product Owner keine Zeit hat, ordnet der Scrum Master das Product Backlog.",
-        "en": "True or false: When the Product Owner is busy, the Scrum Master orders the Product Backlog."
+        "de": "Richtig oder falsch: Wenn der Product Owner keine Zeit hat, geht die Verantwortung für das Ordnen des Product Backlogs automatisch auf den Scrum Master über.",
+        "en": "True or false: When the Product Owner is busy, accountability for ordering the Product Backlog automatically transfers to the Scrum Master."
       },
       "options": [
         {
@@ -106,8 +106,8 @@
           "en": "Write the report, because the manager is a stakeholder",
           "correct": false,
           "explanation": {
-            "de": "Solche Berichte arbeiten gegen gemeinsame Verantwortung und Offenheit.",
-            "en": "Such reports work against shared accountability and openness."
+            "de": "Ein individueller Leistungsbericht ist kein vorgeschriebener Scrum-Bericht und kann den Fokus von gemeinsamer Wertschöpfung weglenken.",
+            "en": "Individual performance reporting is not prescribed by Scrum and can shift focus away from shared value creation."
           }
         },
         {
@@ -116,8 +116,8 @@
           "en": "Ask the Product Owner to write it",
           "correct": false,
           "explanation": {
-            "de": "Auch der Product Owner bewertet keine Personen.",
-            "en": "The Product Owner does not rate people either."
+            "de": "Die individuelle Leistungsbeurteilung ist keine im Guide definierte Verantwortlichkeit des Product Owners.",
+            "en": "Individual performance appraisal is not an accountability defined for the Product Owner in the Guide."
           }
         },
         {
@@ -167,8 +167,8 @@
           "en": "By promising the date to keep the peace",
           "correct": false,
           "explanation": {
-            "de": "Bei komplexer Arbeit kann das niemand seriös versprechen.",
-            "en": "In complex work nobody can seriously promise this."
+            "de": "Eine Zusage ohne belastbare Grundlage würde Unsicherheit verschleiern. Empirische Prognosen können anhand neuer Erkenntnisse angepasst werden.",
+            "en": "A promise without sound evidence would hide uncertainty. Empirical forecasts can be adapted as new information emerges."
           }
         },
         {
@@ -351,8 +351,8 @@
       "id": "T10-08",
       "type": "single_choice",
       "question": {
-        "de": "Ein Stakeholder gibt den Developers immer wieder direkt neue Arbeit. Wie sollte der Scrum Master reagieren?",
-        "en": "A stakeholder keeps giving new work directly to the Developers. How should the Scrum Master react?"
+        "de": "Ein Stakeholder weist den Developers wiederholt neue Produktarbeit zu, ohne sie mit dem Product Owner abzustimmen. Wie sollte der Scrum Master reagieren?",
+        "en": "A stakeholder repeatedly assigns new product work to Developers without coordinating it with the Product Owner. How should the Scrum Master respond?"
       },
       "options": [
         {
@@ -367,8 +367,8 @@
         },
         {
           "id": "B",
-          "de": "Erklären, dass solche Wünsche an den Product Owner gehen",
-          "en": "Explain that such wishes go to the Product Owner",
+          "de": "Erklären, wie neue Wünsche mit dem Product Owner und den Developers abgestimmt werden",
+          "en": "Explain how new requests are coordinated with the Product Owner and Developers",
           "correct": true,
           "explanation": {
             "de": "Zu erklären, wie Scrum funktioniert, ist der beste erste Schritt.",
@@ -381,8 +381,8 @@
           "en": "Allow it for tasks that take less than an hour",
           "correct": false,
           "explanation": {
-            "de": "Auch kleine Aufgaben kosten Fokus und gehören ins Product Backlog.",
-            "en": "Small tasks also cost focus and belong in the Product Backlog."
+            "de": "Auch kleine ungeklärte Aufträge können den Fokus stören. Produktarbeit wird über das Product Backlog transparent gemacht; die Developers passen ihren Plan bei Bedarf an.",
+            "en": "Even small uncoordinated requests can disrupt focus. Product work is made transparent through the Product Backlog; Developers adapt their plan as needed."
           }
         },
         {
@@ -422,8 +422,8 @@
           "en": "Approving the vacation of all team members",
           "correct": false,
           "explanation": {
-            "de": "Das ist eine Aufgabe der Führungskräfte und kein Teil von Scrum.",
-            "en": "This is a task for line management, not part of Scrum."
+            "de": "Urlaubsgenehmigung ist keine im Scrum Guide 2020 definierte Scrum-Master-Verantwortlichkeit.",
+            "en": "Vacation approval is not a Scrum Master accountability defined in the Scrum Guide 2020."
           }
         },
         {
@@ -549,8 +549,8 @@
           "en": "Write the Product Goal for the Product Owner",
           "correct": false,
           "explanation": {
-            "de": "Dann würde der Scrum Master eine Entscheidung des Product Owners übernehmen.",
-            "en": "Then the Scrum Master would take over a decision of the Product Owner."
+            "de": "Der Product Owner kann Arbeit am Product Goal delegieren, bleibt aber verantwortlich. Techniken zu vermitteln stärkt seine Fähigkeit, ein Ziel selbst zu entwickeln.",
+            "en": "The Product Owner may delegate work on the Product Goal but remains accountable. Teaching techniques builds their ability to develop a goal themselves."
           }
         },
         {

@@ -75,8 +75,8 @@
           "en": "True",
           "correct": true,
           "explanation": {
-            "de": "Der Standard ist ein Minimum. Strenger ist erlaubt, weniger streng nicht.",
-            "en": "The standard is a minimum. Stricter is allowed, weaker is not."
+            "de": "Der Organisationsstandard gilt als Minimum. Strengere Kriterien sind möglich; bei mehreren Teams am selben Produkt muss die Definition of Done gemeinsam festgelegt und eingehalten werden.",
+            "en": "The organizational standard is a minimum. Stricter criteria are possible; multiple teams working on the same product must jointly define and comply with the same Definition of Done."
           }
         },
         {
@@ -85,8 +85,8 @@
           "en": "False",
           "correct": false,
           "explanation": {
-            "de": "Der Standard ist ein Minimum. Strenger ist erlaubt, weniger streng nicht.",
-            "en": "The standard is a minimum. Stricter is allowed, weaker is not."
+            "de": "Der Organisationsstandard gilt als Minimum. Strengere Kriterien sind möglich; bei mehreren Teams am selben Produkt muss die Definition of Done gemeinsam festgelegt und eingehalten werden.",
+            "en": "The organizational standard is a minimum. Stricter criteria are possible; multiple teams working on the same product must jointly define and comply with the same Definition of Done."
           }
         }
       ],
@@ -136,8 +136,8 @@
           "en": "They define the same one together and all comply with it",
           "correct": true,
           "explanation": {
-            "de": "Nur dann ist das gesamte Produkt wirklich fertig.",
-            "en": "Only then is the combined product really done."
+            "de": "Die gemeinsame Definition of Done schafft ein einheitliches Verständnis der geforderten Qualität für die Increments desselben Produkts. Diese müssen auch zusammen funktionieren.",
+            "en": "The shared Definition of Done creates a common understanding of required quality for Increments of the same product. They must also work together."
           }
         }
       ],
@@ -351,8 +351,8 @@
       "id": "T22-08",
       "type": "single_choice",
       "question": {
-        "de": "„Das Scrum Team muss eine Definition of Done erstellen.“ Wer ist damit gemeint?",
-        "en": "\"The Scrum Team must create a Definition of Done.\" Who is meant by this?"
+        "de": "Wenn kein Organisationsstandard für die Definition of Done besteht, muss das Scrum Team eine für das Produkt geeignete Definition of Done erstellen. Wer ist mit dem Scrum Team gemeint?",
+        "en": "If there is no organizational standard for the Definition of Done, the Scrum Team must create one appropriate for the product. Who is meant by the Scrum Team?"
       },
       "options": [
         {
@@ -412,8 +412,8 @@
           "en": "True",
           "correct": false,
           "explanation": {
-            "de": "Alle Scrum Teams müssen den Standard als Minimum befolgen. Sie dürfen ihn nur ergänzen.",
-            "en": "All Scrum Teams must follow the standard as a minimum. They may only add to it."
+            "de": "Alle Scrum Teams müssen den Organisationsstandard als Minimum einhalten. Bei mehreren Teams an einem Produkt gilt außerdem dieselbe gemeinsam festgelegte Definition of Done.",
+            "en": "All Scrum Teams must conform to the organizational standard as a minimum. Multiple teams working on one product must also comply with the same jointly defined Definition of Done."
           }
         },
         {
@@ -422,8 +422,8 @@
           "en": "False",
           "correct": true,
           "explanation": {
-            "de": "Alle Scrum Teams müssen den Standard als Minimum befolgen. Sie dürfen ihn nur ergänzen.",
-            "en": "All Scrum Teams must follow the standard as a minimum. They may only add to it."
+            "de": "Alle Scrum Teams müssen den Organisationsstandard als Minimum einhalten. Bei mehreren Teams an einem Produkt gilt außerdem dieselbe gemeinsam festgelegte Definition of Done.",
+            "en": "All Scrum Teams must conform to the organizational standard as a minimum. Multiple teams working on one product must also comply with the same jointly defined Definition of Done."
           }
         }
       ],
@@ -433,8 +433,8 @@
       "id": "T22-10",
       "type": "single_choice",
       "question": {
-        "de": "Wie entwickelt sich eine Definition of Done meist, wenn ein Team Erfahrung sammelt?",
-        "en": "How does a Definition of Done usually develop as a team gains experience?"
+        "de": "Wie kann ein Scrum Team seine Definition of Done aufgrund neuer Erfahrungen sinnvoll weiterentwickeln?",
+        "en": "How can a Scrum Team use new experience to evolve its Definition of Done appropriately?"
       },
       "options": [
         {
@@ -469,12 +469,12 @@
         },
         {
           "id": "D",
-          "de": "Sie wird strenger",
-          "en": "It becomes stricter",
+          "de": "Sie wird an neue Erkenntnisse angepasst, ohne Qualitätsanforderungen oder Mindeststandards zu unterlaufen",
+          "en": "It is adapted to new knowledge without undermining quality requirements or minimum standards",
           "correct": true,
           "explanation": {
-            "de": "Das Team ergänzt, was es gelernt hat, zum Beispiel einen neuen Test.",
-            "en": "The team adds what it has learned, for example a new test."
+            "de": "Die Retrospective inspiziert auch die Definition of Done. Das Team kann beispielsweise einen geeigneten Test ergänzen. Ein Organisationsstandard bleibt das Minimum, mehrere Teams am Produkt halten dieselbe DoD ein.",
+            "en": "The Retrospective also inspects the Definition of Done. The team may, for example, add an appropriate test. An organizational standard remains the minimum, and multiple teams on the product comply with the same DoD."
           }
         }
       ],
@@ -516,8 +516,8 @@
           "en": "The team may not change its Definition of Done at all",
           "correct": false,
           "explanation": {
-            "de": "Es darf sie jederzeit strenger machen.",
-            "en": "It may make it stricter at any time."
+            "de": "Die Definition of Done kann weiterentwickelt werden, solange der Organisationsstandard eingehalten wird, die Qualität im Sprint nicht sinkt und Teams am selben Produkt dieselbe DoD einhalten.",
+            "en": "The Definition of Done can evolve as long as the organizational standard is met, quality does not decrease during the Sprint, and teams on the same product comply with the same DoD."
           }
         },
         {
@@ -579,8 +579,8 @@
           "en": "It is renegotiated for each item in Sprint Planning",
           "correct": false,
           "explanation": {
-            "de": "Je Eintrag unterscheiden sich die Akzeptanzkriterien, nicht die Definition of Done.",
-            "en": "The acceptance criteria differ per item, the Definition of Done does not."
+            "de": "Eintragsspezifische Anforderungen können durch optionale Akzeptanzkriterien beschrieben werden. Die Definition of Done ist dagegen der gemeinsame Qualitätsmaßstab des Produkts.",
+            "en": "Item-specific requirements may be described through optional acceptance criteria. The Definition of Done, in contrast, is the product's common quality standard."
           }
         }
       ],

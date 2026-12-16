@@ -106,8 +106,8 @@
           "en": "Add the feature to the Sprint Backlog",
           "correct": false,
           "explanation": {
-            "de": "Das umgeht den Product Owner und kann das Sprint Goal gefährden.",
-            "en": "This bypasses the Product Owner and can endanger the Sprint Goal."
+            "de": "Eine neue Anforderung sollte mit dem Product Owner besprochen werden. Änderungen dürfen das Sprint Goal nicht gefährden.",
+            "en": "A new requirement should be discussed with the Product Owner. Changes must not endanger the Sprint Goal."
           }
         },
         {
@@ -136,8 +136,8 @@
           "en": "Build it if it takes less than a day",
           "correct": false,
           "explanation": {
-            "de": "Die Größe spielt keine Rolle. Versteckte Arbeit verringert die Transparenz.",
-            "en": "The size does not matter. Hidden work reduces transparency."
+            "de": "Auch kleine neue Anforderungen müssen hinsichtlich ihres Nutzens und ihrer Auswirkung auf das Sprint Goal berücksichtigt werden.",
+            "en": "Even small new requirements need consideration of their value and their effect on the Sprint Goal."
           }
         }
       ],
@@ -218,8 +218,8 @@
           "en": "The department with the largest budget",
           "correct": false,
           "explanation": {
-            "de": "Die Reihenfolge richtet sich nach dem Wert, nicht nach dem Budget einer Abteilung.",
-            "en": "The order follows value, not the budget of a department."
+            "de": "Die Größe eines Abteilungsbudgets ist kein automatisches Ordering-Kriterium. Der Product Owner verantwortet die Wertmaximierung.",
+            "en": "A department's budget size is not an automatic ordering criterion. The Product Owner is accountable for maximizing value."
           }
         },
         {
@@ -228,8 +228,8 @@
           "en": "The Developers by majority vote",
           "correct": false,
           "explanation": {
-            "de": "Die Developers entscheiden über das Wie, nicht über die Reihenfolge der Einträge.",
-            "en": "The Developers decide how the work is done, not in which order items are listed."
+            "de": "Die Developers haben nicht allein aufgrund ihrer Accountability die Entscheidungshoheit über die Reihenfolge. Der Product Owner kann die Arbeit delegieren, bleibt aber accountable.",
+            "en": "Developers do not have authority over the ordering merely by virtue of their accountability. The Product Owner may delegate the work but remains accountable."
           }
         },
         {
@@ -330,8 +330,8 @@
           "en": "By collecting the votes of three departments",
           "correct": false,
           "explanation": {
-            "de": "Über das Product Backlog wird nicht abgestimmt.",
-            "en": "The Product Backlog is not decided by vote."
+            "de": "Eine Abstimmung kann Input liefern, ersetzt aber nicht die Accountability des Product Owners.",
+            "en": "Voting may provide input, but it does not replace the Product Owner's accountability."
           }
         },
         {
@@ -443,8 +443,8 @@
           "en": "Which request came in first",
           "correct": false,
           "explanation": {
-            "de": "Das Datum eines Wunsches sagt nichts über seinen Wert aus.",
-            "en": "The date of a request says nothing about its value."
+            "de": "Der Eingangszeitpunkt allein bestimmt nicht den Wert oder die Reihenfolge.",
+            "en": "The arrival date alone does not determine value or ordering."
           }
         },
         {
@@ -506,14 +506,14 @@
           "en": "Let the Developers vote on it",
           "correct": false,
           "explanation": {
-            "de": "Über die Reihenfolge wird nicht abgestimmt.",
-            "en": "The order is not decided by vote."
+            "de": "Die Developers können Feedback und Empfehlungen geben. Eine Mehrheitsabstimmung ersetzt nicht die Accountability des Product Owners.",
+            "en": "Developers can provide feedback and recommendations. A majority vote does not replace the Product Owner's accountability."
           }
         },
         {
           "id": "C",
-          "de": "Zuhören, die Gründe erklären und bei der Entscheidung bleiben",
-          "en": "Listen, explain the reasons and keep the decision",
+          "de": "Zuhören, Gründe und Erkenntnisse abwägen und die Reihenfolge eigenverantwortlich festlegen",
+          "en": "Listen, weigh the reasons and evidence, and determine the order under the Product Owner's accountability",
           "correct": true,
           "explanation": {
             "de": "Jeder darf versuchen, den Product Owner zu überzeugen. Die Entscheidung trifft der Product Owner.",
@@ -555,8 +555,8 @@
         },
         {
           "id": "B",
-          "de": "Die Analystin ist in diesem Monat für die Reihenfolge verantwortlich",
-          "en": "The analyst is accountable for the order this month",
+          "de": "Die Analystin übernimmt in diesem Monat die Accountability des Product Owners für die Reihenfolge.",
+          "en": "The analyst takes over the Product Owner's accountability for ordering this month.",
           "correct": false,
           "explanation": {
             "de": "Arbeit lässt sich delegieren, Verantwortung nicht.",

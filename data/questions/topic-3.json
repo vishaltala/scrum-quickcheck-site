@@ -105,8 +105,8 @@
           "en": "The three pillars are independent of each other.",
           "correct": false,
           "explanation": {
-            "de": "Ohne Transparenz funktionieren die anderen beiden Säulen nicht.",
-            "en": "Without transparency, the other two pillars do not work."
+            "de": "Geringe Transparenz kann die Überprüfung irreführend machen und dadurch sinnvolle Anpassungen erschweren.",
+            "en": "Low transparency can make inspection misleading and thereby hinder meaningful adaptation."
           }
         }
       ],
@@ -219,8 +219,8 @@
       "id": "T3-05",
       "type": "single_choice",
       "question": {
-        "de": "Auf dem Board steht „Bluetooth-Entsperren“ auf fertig, es wurde aber nie auf Android getestet. Das Management kündigt den Release-Termin an. Welche Säule hat zuerst gefehlt?",
-        "en": "The board shows \"Bluetooth unlock\" as done, but it was never tested on Android. Management announces the release date. Which pillar was missing first?"
+        "de": "Auf dem Board steht „Bluetooth-Entsperren“ auf fertig. Der laut Definition of Done erforderliche Android-Test wurde aber nie durchgeführt. Das Management kündigt den Release-Termin an. Welche empirische Säule ist am unmittelbarsten betroffen?",
+        "en": "The board shows \"Bluetooth unlock\" as done. However, the Android test required by the Definition of Done has never been performed. Management announces the release date. Which empirical pillar is most directly affected?"
       },
       "options": [
         {
@@ -229,8 +229,8 @@
           "en": "Transparency",
           "correct": true,
           "explanation": {
-            "de": "Der sichtbare Status entsprach nicht dem tatsächlichen Stand der Arbeit.",
-            "en": "The visible status did not match the real state of the work."
+            "de": "Der Status „fertig“ widerspricht dem tatsächlichen Arbeitsstand, weil ein vorgeschriebenes Qualitätskriterium noch nicht erfüllt ist.",
+            "en": "The status \"done\" contradicts the actual state of the work because a required quality criterion has not yet been met."
           }
         },
         {
@@ -239,8 +239,8 @@
           "en": "Adaptation",
           "correct": false,
           "explanation": {
-            "de": "Niemand konnte anpassen, weil niemand den echten Stand kannte.",
-            "en": "Nobody could adapt because nobody saw the real state."
+            "de": "Die unzutreffende Statusangabe kann notwendige Anpassungen erschweren. Das unmittelbar erkennbare Problem ist jedoch mangelnde Transparenz.",
+            "en": "The inaccurate status may hinder necessary adaptations. However, the most directly evident problem is lack of transparency."
           }
         },
         {
@@ -332,8 +332,8 @@
           "en": "The working hours of each Developer",
           "correct": false,
           "explanation": {
-            "de": "Scrum überprüft keine individuellen Arbeitszeiten.",
-            "en": "Scrum does not inspect individual working hours."
+            "de": "Scrum schreibt keine regelmäßige Überprüfung individueller Arbeitszeiten vor. Der Guide verlangt die Überprüfung der Artefakte und des Fortschritts zu vereinbarten Zielen.",
+            "en": "Scrum does not prescribe regular inspection of individual working hours. The Guide requires inspection of the artifacts and progress toward agreed goals."
           }
         },
         {
@@ -342,8 +342,8 @@
           "en": "The personal performance of the Scrum Master",
           "correct": false,
           "explanation": {
-            "de": "Überprüfung in Scrum betrifft Arbeit und Ziele, nicht die Bewertung von Personen.",
-            "en": "Inspection in Scrum looks at work and goals, not at ranking people."
+            "de": "Die hier geforderte regelmäßige Überprüfung betrifft Artefakte und Zielfortschritt. Die Sprint Retrospective kann auch Aspekte der Zusammenarbeit, einzelner Personen und ihrer Interaktionen betrachten.",
+            "en": "The regular inspection required here concerns artifacts and progress toward goals. The Sprint Retrospective can also examine aspects of collaboration, individuals and their interactions."
           }
         },
         {
@@ -475,8 +475,8 @@
           "en": "The release calendar",
           "correct": false,
           "explanation": {
-            "de": "Releases können jederzeit stattfinden und geben den Überprüfungsrhythmus nicht vor.",
-            "en": "Releases can happen at any time and do not set the rhythm for inspection."
+            "de": "Die Definition of Done muss erfüllt sein, und ein Increment kann schon vor Sprintende ausgeliefert werden. Ein Release-Kalender ist kein vorgegebener Überprüfungsrhythmus von Scrum.",
+            "en": "The Definition of Done must be met, and an Increment can be delivered before the Sprint ends. A release calendar is not the prescribed inspection cadence in Scrum."
           }
         },
         {
@@ -507,8 +507,8 @@
       "id": "T3-11",
       "type": "true_false",
       "question": {
-        "de": "Richtig oder falsch: Weil Developers selbstmanagend sind, dürfen sie das Product Backlog ohne den Product Owner umordnen.",
-        "en": "True or false: Because Developers are self-managing, they may reorder the Product Backlog without the Product Owner."
+        "de": "Richtig oder falsch: Weil Developers selbstmanagend sind, dürfen sie die Reihenfolge des Product Backlogs eigenmächtig entgegen den Entscheidungen des Product Owners ändern.",
+        "en": "True or false: Because Developers are self-managing, they may unilaterally change the order of the Product Backlog contrary to the Product Owner's decisions."
       },
       "options": [
         {
@@ -517,8 +517,8 @@
           "en": "True",
           "correct": false,
           "explanation": {
-            "de": "Der Product Owner ist für die Reihenfolge des Product Backlogs verantwortlich. Die Developers entscheiden, wie sie die Arbeit erledigen.",
-            "en": "The Product Owner is accountable for ordering the Product Backlog. The Developers decide how to do the work."
+            "de": "Der Product Owner verantwortet die Reihenfolge des Product Backlogs. Er kann die Ausführung delegieren, bleibt aber accountable. Selbstmanagement hebt diese Verantwortlichkeit nicht auf.",
+            "en": "The Product Owner is accountable for ordering the Product Backlog. The work may be delegated, but the Product Owner remains accountable. Self-management does not override this accountability."
           }
         },
         {
@@ -527,8 +527,8 @@
           "en": "False",
           "correct": true,
           "explanation": {
-            "de": "Der Product Owner ist für die Reihenfolge des Product Backlogs verantwortlich. Die Developers entscheiden, wie sie die Arbeit erledigen.",
-            "en": "The Product Owner is accountable for ordering the Product Backlog. The Developers decide how to do the work."
+            "de": "Der Product Owner verantwortet die Reihenfolge des Product Backlogs. Er kann die Ausführung delegieren, bleibt aber accountable. Selbstmanagement hebt diese Verantwortlichkeit nicht auf.",
+            "en": "The Product Owner is accountable for ordering the Product Backlog. The work may be delegated, but the Product Owner remains accountable. Self-management does not override this accountability."
           }
         }
       ],
@@ -683,8 +683,8 @@
           "en": "The number of completed tasks",
           "correct": false,
           "explanation": {
-            "de": "Erledigte Aufgaben allein zeigen weder Wert noch Fortschritt zum Ziel.",
-            "en": "Finished tasks alone do not show value or progress toward a goal."
+            "de": "Die Zahl erledigter Aufgaben allein reicht nicht aus, um Wert oder Fortschritt zum Ziel zuverlässig einzuschätzen.",
+            "en": "The number of completed tasks alone is insufficient to assess value or progress toward a goal reliably."
           }
         }
       ],
@@ -712,8 +712,8 @@
         },
         {
           "id": "B",
-          "de": "Der Product Owner ordnet das Product Backlog nach dem Sprint Review neu",
-          "en": "The Product Owner reorders the Product Backlog after the Sprint Review",
+          "de": "Der Product Owner ordnet das Product Backlog aufgrund der Erkenntnisse aus dem Sprint Review neu",
+          "en": "The Product Owner reorders the Product Backlog based on insights from the Sprint Review",
           "correct": false,
           "explanation": {
             "de": "Das ist eine Anpassung auf Grundlage einer Überprüfung.",
@@ -726,14 +726,14 @@
           "en": "The team does not know that the tests are failing",
           "correct": false,
           "explanation": {
-            "de": "Hier fehlt Transparenz, eine Überprüfung ist also gar nicht möglich.",
-            "en": "Here transparency is missing, so inspection is not even possible."
+            "de": "Die fehlende Transparenz verhindert eine zuverlässige Überprüfung der Testergebnisse. Das Szenario beschreibt nicht, dass die Ergebnisse überprüft wurden und anschließend notwendige Anpassungen ausblieben.",
+            "en": "The lack of transparency prevents reliable inspection of the test results. The scenario does not describe the results being inspected and subsequent necessary adaptations being omitted."
           }
         },
         {
           "id": "D",
-          "de": "Die Retrospective liefert eine Liste, die niemand mehr ansieht",
-          "en": "The Retrospective produces a list that nobody looks at again",
+          "de": "Die Retrospective ergibt konkrete Verbesserungsvorschläge, aber das Team setzt keine davon um und nimmt auch sonst keine entsprechende Anpassung vor",
+          "en": "The Retrospective produces concrete improvement proposals, but the team implements none of them and makes no corresponding adaptation",
           "correct": true,
           "explanation": {
             "de": "Überprüfung ohne Anpassung gilt als sinnlos.",
