@@ -75,7 +75,9 @@ let minutes = selectedMode.minutes;
         timedOut = auto;
         onlyWrong = true;
         store.set(LAST_KEY, last);
-        store.set(HISTORY_KEY, [{ date: last.date, right, total: last.total }, ...store.get(HISTORY_KEY, [])].slice(0, 5));
+        store.set(HISTORY_KEY, [
+    { date: last.date, right, total: last.total },
+    ...store.get(HISTORY_KEY, [])]);
         store.remove(RUN_KEY);
         run = null;
         draw(true);

@@ -1,6 +1,7 @@
 /* Course page */
 
 import { start, t, tx, h, icon, clock, progress, videoDone, getLang, learningSuccess, LEARNING_PASS_PERCENT } from "./app.js";
+import { store } from "./app.js";
 
 function achievements(course) {
     const de = getLang() === "de";
@@ -133,6 +134,32 @@ const successPercent = total
     const overall = total
         ? Math.round((watched + read + practiced) / (total * 3) * 100)
         : 0;
+// Exam progress statistics
+const examHistory = store.get("sqc-exam-history", []);
+const examAttempts = examHistory.length;
+const examPassPercent = course.exam.passPercent;
+
+const examScores = examHistory.map(e =>
+    e.total > 0 ? e.right / e.total * 100 : 0
+);
+
+const passedExams = examScores.filter(
+    score => score >= examPassPercent
+).length;
+
+const bestExam = examAttempts
+    ? Math.round(Math.max(...examScores))
+    : 0;
+
+const lastExam = examAttempts
+    ? Math.round(examScores[0])
+    : 0;
+
+const averageExam = examAttempts
+    ? Math.round(examScores.reduce(
+        (sum, score) => sum + score, 0
+    ) / examAttempts)
+    : 0;
 
     function stat(label, value) {
         return h("div", { class: "progress-stat" },
@@ -143,28 +170,79 @@ const successPercent = total
     }
 
     return h("section", { class: "learning-dashboard" },
+h("div", { class: "dual-progress-dashboard" },
+
+    // LEFT SIDE - Learning Progress
+    h("div", { class: "progress-column" },
 
         h("h2", {}, de
             ? "Mein Lernfortschritt"
             : "My Learning Progress"),
 
         h("div", { class: "progress-stats" },
-            stat(de ? "Bearbeitungsfortschritt" : "Completion progress",
-    `${overall}%`),
 
-stat(de ? "Lernerfolg" : "Learning success",
-    `${successPercent}%`),
+            stat(de ? "Bearbeitungsfortschritt"
+                : "Completion progress",
+                `${overall}%`),
 
-stat(de ? `Bestandene Quiz (${LEARNING_PASS_PERCENT}%)`
-        : `Passed quizzes (${LEARNING_PASS_PERCENT}%)`,
-    `${successful} / ${total}`),
-            stat(de ? "Videos angesehen" : "Videos watched",
+            stat(de ? "Lernerfolg"
+                : "Learning success",
+                `${successPercent}%`),
+
+            stat(de
+                ? `Bestandene Quiz (${LEARNING_PASS_PERCENT}%)`
+                : `Passed quizzes (${LEARNING_PASS_PERCENT}%)`,
+                `${successful} / ${total}`),
+
+            stat(de ? "Videos angesehen"
+                : "Videos watched",
                 `${watched} / ${total}`),
-            stat(de ? "Lerntexte gelesen" : "Texts read",
+
+            stat(de ? "Lerntexte gelesen"
+                : "Texts read",
                 `${read} / ${total}`),
-            stat(de ? "Quiz abgeschlossen" : "Quizzes completed",
+
+            stat(de ? "Quiz abgeschlossen"
+                : "Quizzes completed",
                 `${practiced} / ${total}`)
-        ),
+        )
+    ),
+
+    // RIGHT SIDE - Exam Progress
+    h("div", { class: "progress-column" },
+
+        h("h2", {}, de
+            ? "Mein Prüfungsfortschritt"
+            : "My Exam Progress"),
+
+        h("div", { class: "progress-stats" },
+
+            stat(de ? "Prüfungsversuche gesamt"
+                : "Total exam attempts",
+                examAttempts),
+
+            stat(de ? "Bestandene Prüfungen"
+                : "Passed exams",
+                passedExams),
+
+            stat(de ? "Bestes Ergebnis"
+                : "Best exam result",
+                examAttempts ? `${bestExam}%` : "—"),
+
+            stat(de ? "Letztes Ergebnis"
+                : "Last exam result",
+                examAttempts ? `${lastExam}%` : "—"),
+
+            stat(de ? "Durchschnittliches Ergebnis"
+                : "Average exam result",
+                examAttempts ? `${averageExam}%` : "—"),
+
+            stat(de ? "Bestehensgrenze"
+                : "Required to pass",
+                `${examPassPercent}%`)
+        )
+    )
+),
 
         course.chapters.map(chapter => {
             const ids = chapter.lessons;
