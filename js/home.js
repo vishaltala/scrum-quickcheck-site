@@ -169,8 +169,11 @@ const averageExam = examAttempts
         );
     }
 
-    /* Two separate cards: learning progress (with its chapters), then exam progress */
-    return [h("section", { class: "learning-dashboard" },
+    return h("section", { class: "learning-dashboard" },
+h("div", { class: "dual-progress-dashboard" },
+
+    // LEFT SIDE - Learning Progress
+    h("div", { class: "progress-column" },
 
         h("h2", {}, de
             ? "Mein Lernfortschritt"
@@ -202,7 +205,44 @@ const averageExam = examAttempts
             stat(de ? "Quiz abgeschlossen"
                 : "Quizzes completed",
                 `${practiced} / ${total}`)
-        ),
+        )
+    ),
+
+    // RIGHT SIDE - Exam Progress
+    h("div", { class: "progress-column exam-column" },
+
+        h("h2", {}, de
+            ? "Mein Prüfungsfortschritt"
+            : "My Exam Progress"),
+
+        h("div", { class: "progress-stats" },
+
+            stat(de ? "Prüfungsversuche gesamt"
+                : "Total exam attempts",
+                examAttempts),
+
+            stat(de ? "Bestandene Prüfungen"
+                : "Passed exams",
+                passedExams),
+
+            stat(de ? "Bestes Ergebnis"
+                : "Best exam result",
+                examAttempts ? `${bestExam}%` : "—"),
+
+            stat(de ? "Letztes Ergebnis"
+                : "Last exam result",
+                examAttempts ? `${lastExam}%` : "—"),
+
+            stat(de ? "Durchschnittliches Ergebnis"
+                : "Average exam result",
+                examAttempts ? `${averageExam}%` : "—"),
+
+            stat(de ? "Bestehensgrenze"
+                : "Required to pass",
+                `${examPassPercent}%`)
+        )
+    )
+),
 
         course.chapters.map(chapter => {
             const ids = chapter.lessons;
@@ -240,41 +280,7 @@ const averageExam = examAttempts
             de
                 ? "Dein Lernfortschritt wird lokal in diesem Browser gespeichert."
                 : "Your learning progress is saved locally in this browser.")
-    ),
-
-    h("section", { class: "learning-dashboard" },
-
-        h("h2", {}, de
-            ? "Mein Prüfungsfortschritt"
-            : "My Exam Progress"),
-
-        h("div", { class: "progress-stats" },
-
-            stat(de ? "Prüfungsversuche gesamt"
-                : "Total exam attempts",
-                examAttempts),
-
-            stat(de ? "Bestandene Prüfungen"
-                : "Passed exams",
-                passedExams),
-
-            stat(de ? "Bestes Ergebnis"
-                : "Best exam result",
-                examAttempts ? `${bestExam}%` : "—"),
-
-            stat(de ? "Letztes Ergebnis"
-                : "Last exam result",
-                examAttempts ? `${lastExam}%` : "—"),
-
-            stat(de ? "Durchschnittliches Ergebnis"
-                : "Average exam result",
-                examAttempts ? `${averageExam}%` : "—"),
-
-            stat(de ? "Bestehensgrenze"
-                : "Required to pass",
-                `${examPassPercent}%`)
-        )
-    )];
+    );
 }
 function lessonRow(l) {
     const p = progress(l.id);
@@ -308,7 +314,7 @@ start("home", async course => () => {
                 h("img", { src: next.poster, alt: "", width: 1280, height: 720 }),
                 h("span", { class: "play" }, icon("play")),
                 h("span", { class: "preview-title" }, `${t("video")} ${next.id}: ${tx(next.title)}`))),
-        ...learningDashboard(course),
+        learningDashboard(course),
         achievements(course),
         h("section", { class: "course" },
             h("div", { class: "section-head" },
