@@ -41,6 +41,14 @@ let minutes = selectedMode.minutes;
         : item.chosen.length === 1;
 };
 
+    /* item.draft is the current selection, item.chosen the saved answer that counts.
+       A draft is saved only if it is complete, otherwise the question stays as it was. */
+    const draftComplete = item => !!item.draft && isAnswered({ ...item, chosen: item.draft });
+    const settle = item => {
+        if (draftComplete(item)) item.chosen = item.draft;
+        delete item.draft;
+    };
+
     /* Same number of questions from every topic, in random order */
 
     function drawQuestions() {
@@ -61,6 +69,7 @@ let minutes = selectedMode.minutes;
     }
 
     function finish(auto = false) {
+        run.items.forEach(settle);
         const right = run.items.filter(i => isCorrect(pool.get(i.id), i.chosen)).length;
         last = { date: Date.now(), right, total: run.items.length, items: run.items };
         timedOut = auto;
@@ -140,7 +149,11 @@ h("div", {
         const counter = h("span", { class: "answered" });
         const grid = h("ol", { class: "question-grid" });
 
-        const go = index => { run.at = index; save(); draw(true); };
+        const selection = () => item.draft ?? item.chosen;
+        const ready = () => isAnswered({ ...item, chosen: selection() });
+        const go = index => { settle(item); run.at = index; save(); draw(true); };
+        const skip = () => { delete item.draft; go(run.at + 1); };
+        const nextButton = h("button", { class: "button", type: "button", disabled: !ready(), onclick: () => go(run.at + 1) }, t("nextShort"));
 
         const updateStatus = () => {
             counter.textContent = `${answeredCount()} / ${run.items.length} ${t("answered")}`;
@@ -167,6 +180,7 @@ h("div", {
         }, icon("flag"), h("span", {}, item.flagged ? t("flagged") : t("flag")));
 
         const openDialog = () => {
+            if (draftComplete(item)) { settle(item); save(); updateStatus(); }
             const open = run.items.length - answeredCount();
             const dialog = h("dialog", { "aria-labelledby": "submit-title", onclose: () => dialog.remove() },
                 h("h2", { id: "submit-title" }, t("submitTitle")),
@@ -196,16 +210,18 @@ h("div", {
                     h("fieldset", {},
                         h("legend", { tabindex: "-1", "data-focus": true }, tx(q.question)),
                         h("p", { class: "muted" }, answerHint(q)),
-                        optionList({ question: q, order: item.order, chosen: item.chosen, locked: false, name: "exam",
+                        optionList({ question: q, order: item.order, chosen: selection(), locked: false, name: "exam",
                             onchange: (id, checked) => {
-                                item.chosen = toggleAnswer(q, item.chosen, id, checked);
+                                item.draft = toggleAnswer(q, selection(), id, checked);
+                                nextButton.disabled = !ready();
                                 save();
-                                updateStatus();
                             } })),
                     h("div", { class: "actions spread" },
                         h("button", { class: "button secondary", type: "button", disabled: run.at === 0, onclick: () => go(run.at - 1) }, t("previous")),
                         run.at < run.items.length - 1
-                            ? h("button", { class: "button", type: "button", onclick: () => go(run.at + 1) }, t("nextShort"))   // always active: questions may be skipped
+                            ? h("div", { class: "button-pair" },
+                                h("button", { class: "button secondary", type: "button", onclick: skip }, t("skipQuestion")),
+                                nextButton)
                             : h("button", { class: "button", type: "button", onclick: openDialog }, t("submit")))),
                 h("aside", { class: "panel" }, h("h2", {}, t("overview")), grid))
         ];
