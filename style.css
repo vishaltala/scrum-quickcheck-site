@@ -145,6 +145,26 @@ main { width: 100%; max-width: 1240px; margin: 0 auto; padding: 32px 24px 64px; 
 .hero-preview:hover .play { background: var(--blue-dark); }
 .preview-title { display: block; padding: 13px 18px; font-weight: 700; }
 
+/* Learn or practice, motivation and project story */
+
+.ways { margin-top: 40px; }
+.way-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.way { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; background: var(--white); border: 1px solid var(--line); border-top: 5px solid var(--blue); border-radius: var(--radius); padding: 24px 28px 28px; }
+.way-practice { border-top-color: var(--green); }
+.way-name { font-weight: 700; color: var(--blue); }
+.way-practice .way-name { color: var(--green); }
+.way h3 { font-size: 22px; }
+.way .button { margin-top: auto; }
+.way .muted { margin-bottom: 12px; }
+
+.about { margin-top: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px clamp(32px, 5vw, 64px); background: var(--blue-soft); border-radius: 16px; padding: clamp(24px, 4vw, 44px); }
+.about h2 { font-size: 24px; margin-bottom: 12px; }
+.about p + p { margin-top: 12px; }
+.story { border-left: 3px solid var(--blue); padding-left: 20px; display: grid; gap: 16px; }
+.story strong { color: var(--blue-dark); }
+
+.lesson-hint { margin: -12px 0 20px; }
+
 .course { margin-top: 48px; }
 .course-progress { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
 .course-progress progress { max-width: 260px; }
@@ -378,7 +398,7 @@ dialog h2 { margin-bottom: 8px; }
     .site-header nav { order: 3; flex-basis: 100%; gap: 0 4px; margin: 0 -8px; }
     .site-header nav a { padding: 8px 8px; font-size: 15px; }
     .site-header .segmented button { padding: 6px 10px; font-size: 14px; }
-    .hero, .exam-panel { grid-template-columns: minmax(0, 1fr); }
+    .hero, .exam-panel, .way-cards, .about { grid-template-columns: minmax(0, 1fr); }
     .catalog-filters { grid-template-columns: minmax(0, 1fr); gap: 12px; }
     .catalog summary { padding: 14px; gap: 12px; }
     .catalog-body { padding: 0 14px 16px; }

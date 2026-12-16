@@ -19,7 +19,8 @@ start("training", async course => {
 
     return () => [
         h("h1", { class: "page-title" }, t("trainingTitle")),
-        h("p", { class: "lead" }, t("trainingText")),
+        h("p", { class: "lead page-hint" }, t("trainingText"), " ",
+            h("span", {}, t("practiceHint"), " ", h("a", { href: "learning.html" }, t("practiceHintLink")))),
         course.chapters.filter(chapter => chapter.lessons.length).map(chapter => h("section", { class: "chapter-block" },
             h("h2", {}, `${t("chapter")} ${chapter.id}: ${tx(chapter.title)}`),
             h("ul", { class: "practice-list" }, chapter.lessons.map(id => {
