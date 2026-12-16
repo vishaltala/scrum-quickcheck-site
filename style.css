@@ -587,22 +587,23 @@ dialog h2 { margin-bottom: 8px; }
     margin-bottom: 24px;
 }
 
+/* Both boxes are identical, only the colour differs: learning blue, exam yellow */
 .dual-progress-dashboard .progress-column {
     min-width: 0;
-    padding: 20px 0;
+    padding: 20px;
     display: flex;
     flex-direction: column;
+    background: var(--blue-soft);
+    border: 1px solid #9db9ea;
+    border-radius: var(--radius);
 }
 
-/* Own background, so the exam values stand apart from the learning values */
 .dual-progress-dashboard .exam-column {
     background: var(--yellow-soft);
-    border: 1px solid var(--yellow);
-    border-radius: var(--radius);
-    padding: 19px 20px;   /* 20px minus the border, keeps both columns level */
+    border-color: var(--yellow);
 }
 
-.dual-progress-dashboard .exam-column .progress-stat { background: var(--white); }
+.dual-progress-dashboard .progress-stat { background: var(--white); }
 
 .dual-progress-dashboard .progress-stats {
     display: grid;
@@ -622,7 +623,7 @@ dialog h2 { margin-bottom: 8px; }
 }
 
 @media (max-width: 400px) {
-    .dual-progress-dashboard .exam-column { padding: 15px 12px; }
+    .dual-progress-dashboard .progress-column { padding: 15px 12px; }
     .dual-progress-dashboard .progress-stat { padding: 14px 10px; }
     .dual-progress-dashboard .progress-stat strong { font-size: 24px; }
 }
