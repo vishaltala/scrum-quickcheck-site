@@ -37,10 +37,20 @@ export function createQuiz({ lesson, questions, quickCount, resultLink }) {
     const box = h("div", { class: "quiz" });
     let run = null;
 
-    const begin = list => {
-        run = { items: list.map(q => ({ q, order: optionOrder(q), chosen: [], confirmed: false })), at: 0, finished: false };
-        draw(true);
+    const begin = (list, verified = true) => {
+    run = {
+        items: list.map(q => ({
+            q,
+            order: optionOrder(q),
+            chosen: [],
+            confirmed: false
+        })),
+        at: 0,
+        finished: false,
+        verified
     };
+    draw(true);
+};
 
     const draw = focus => {
         box.replaceChildren(...[!run ? intro() : run.finished ? summary() : question()].flat());
@@ -84,13 +94,37 @@ export function createQuiz({ lesson, questions, quickCount, resultLink }) {
     };
 
     const finish = () => {
-        run.finished = true;
-        const right = run.items.filter(i => isCorrect(i.q, i.chosen)).length;
-        const percent = Math.round(right / run.items.length * 100);
-        saveProgress(lesson.id, { best: Math.max(percent, progress(lesson.id).best ?? 0) });
-        box.dispatchEvent(new CustomEvent("quizdone", { bubbles: true }));
-        draw(true);
+    run.finished = true;
+
+    const right = run.items.filter(
+        i => isCorrect(i.q, i.chosen)
+    ).length;
+
+    const percent = Math.round(
+        right / run.items.length * 100
+    );
+
+    const previous = progress(lesson.id);
+
+    const change = {
+        best: Math.max(percent, previous.best ?? 0)
     };
+
+    if (run.verified) {
+        change.verifiedBest = Math.max(
+            percent,
+            previous.verifiedBest ?? 0
+        );
+    }
+
+    saveProgress(lesson.id, change);
+
+    box.dispatchEvent(
+        new CustomEvent("quizdone", { bubbles: true })
+    );
+
+    draw(true);
+};
 
     const summary = () => {
         const wrong = run.items.filter(i => !isCorrect(i.q, i.chosen)).map(i => i.q);
@@ -101,7 +135,7 @@ export function createQuiz({ lesson, questions, quickCount, resultLink }) {
             h("progress", { class: "score", max: run.items.length, value: right, "aria-hidden": "true" }),
             h("p", {}, share >= 0.85 ? t("quizGreat") : share >= 0.5 ? t("quizOk") : t("quizLow")),
             h("div", { class: "actions" },
-                wrong.length > 0 && h("button", { class: "button", type: "button", onclick: () => begin(shuffle(wrong)) }, t("repeatWrong")),
+                wrong.length > 0 && h("button", { class: "button", type: "button", onclick: () => begin(shuffle(wrong), false) }, t("repeatWrong")),
                 h("button", { class: `button${wrong.length ? " secondary" : ""}`, type: "button", onclick: () => { run = null; draw(true); } }, t("again")),
                 resultLink && resultLink())
         ];

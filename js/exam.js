@@ -1,7 +1,7 @@
 /* Exam mode: timed test with questions from all topics, evaluated after submission */
 
 import { start, t, tx, h, icon, store, shuffle, optionOrder, isCorrect, getLang, loadQuestions } from "./app.js";
-import { optionList, toggleAnswer, answerHint } from "./quiz.js";
+import { optionList, toggleAnswer, answerHint, neededCount } from "./quiz.js";
 
 const RUN_KEY = "sqc-exam-run";
 const LAST_KEY = "sqc-exam-last";
@@ -34,7 +34,12 @@ let minutes = selectedMode.minutes;
 
     const save = () => store.set(RUN_KEY, run);
     const secondsLeft = () => Math.max(0, Math.ceil((run.endAt - Date.now()) / 1000));
-    const isAnswered = item => item.chosen.length > 0;
+    const isAnswered = item => {
+    const q = pool.get(item.id);
+    return q.type === "multiple_choice"
+        ? item.chosen.length === neededCount(q)
+        : item.chosen.length === 1;
+};
 
     /* Same number of questions from every topic, in random order */
 
@@ -192,15 +197,20 @@ h("div", {
                         h("legend", { tabindex: "-1", "data-focus": true }, tx(q.question)),
                         h("p", { class: "muted" }, answerHint(q)),
                         optionList({ question: q, order: item.order, chosen: item.chosen, locked: false, name: "exam",
-                            onchange: (id, checked) => {
-                                item.chosen = toggleAnswer(q, item.chosen, id, checked);
-                                save();
-                                updateStatus();
-                            } })),
+                            onchange: (id, checked) => {item.chosen = toggleAnswer(q, item.chosen, id, checked);
+                            save();
+                            updateStatus();
+
+                        const nextButton = document.getElementById("exam-next");
+                        if (nextButton) {
+                        nextButton.disabled = !isAnswered(item);
+                        }
+                        } 
+                        })),
                     h("div", { class: "actions spread" },
                         h("button", { class: "button secondary", type: "button", disabled: run.at === 0, onclick: () => go(run.at - 1) }, t("previous")),
                         run.at < run.items.length - 1
-                            ? h("button", { class: "button", type: "button", onclick: () => go(run.at + 1) }, t("nextShort"))
+                            ? h("button", { id: "exam-next", class: "button", type: "button", disabled: !isAnswered(run.items[run.at]), onclick: () => go(run.at + 1)}, t("nextShort"))
                             : h("button", { class: "button", type: "button", onclick: openDialog }, t("submit")))),
                 h("aside", { class: "panel" }, h("h2", {}, t("overview")), grid))
         ];

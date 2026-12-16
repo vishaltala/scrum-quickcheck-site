@@ -1,6 +1,6 @@
 /* Course page */
 
-import { start, t, tx, h, icon, clock, progress, videoDone, getLang } from "./app.js";
+import { start, t, tx, h, icon, clock, progress, videoDone, getLang, learningSuccess, LEARNING_PASS_PERCENT } from "./app.js";
 
 function achievements(course) {
     const de = getLang() === "de";
@@ -38,7 +38,7 @@ function achievements(course) {
             description: de
                 ? "100 % in einem Quiz erreicht"
                 : "Score 100% in a quiz",
-            unlocked: records.some(p => p.best === 100)
+            unlocked: records.some(p => p.verifiedBest === 100)
         },
         {
             icon: "🎓",
@@ -48,7 +48,9 @@ function achievements(course) {
                 : "Complete one chapter",
             unlocked: course.chapters.some(ch =>
                 ch.lessons.length > 0 &&
-                ch.lessons.every(id => videoDone(id))
+                ch.lessons.every(id =>
+    videoDone(id) && learningSuccess(id)
+)
             )
         },
         {
@@ -58,7 +60,9 @@ function achievements(course) {
                 ? "Alle verfügbaren Lerneinheiten abgeschlossen"
                 : "Complete all available lessons",
             unlocked: lessons.length > 0 &&
-                lessons.every(l => videoDone(l.id))
+                lessons.every(l =>
+    videoDone(l.id) && learningSuccess(l.id)
+)
         }
     ];
 
@@ -119,6 +123,13 @@ function learningDashboard(course) {
     const practiced = records.filter(p => p.best !== null).length;
 
     const total = lessons.length;
+    const successful = lessons.filter(
+    l => learningSuccess(l.id)
+).length;
+
+const successPercent = total
+    ? Math.round(successful / total * 100)
+    : 0;
     const overall = total
         ? Math.round((watched + read + practiced) / (total * 3) * 100)
         : 0;
@@ -138,8 +149,15 @@ function learningDashboard(course) {
             : "My Learning Progress"),
 
         h("div", { class: "progress-stats" },
-            stat(de ? "Gesamtfortschritt" : "Overall progress",
-                `${overall}%`),
+            stat(de ? "Bearbeitungsfortschritt" : "Completion progress",
+    `${overall}%`),
+
+stat(de ? "Lernerfolg" : "Learning success",
+    `${successPercent}%`),
+
+stat(de ? `Bestandene Quiz (${LEARNING_PASS_PERCENT}%)`
+        : `Passed quizzes (${LEARNING_PASS_PERCENT}%)`,
+    `${successful} / ${total}`),
             stat(de ? "Videos angesehen" : "Videos watched",
                 `${watched} / ${total}`),
             stat(de ? "Lerntexte gelesen" : "Texts read",

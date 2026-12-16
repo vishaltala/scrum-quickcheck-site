@@ -203,9 +203,17 @@ export function shuffle(list) {
 
 /* Learning progress, stored only in this browser */
 
+export const LEARNING_PASS_PERCENT = 80;
+
 export function progress(topic) {
     const all = store.get(PROGRESS_KEY, {});
-    return { video: false, read: false, best: null, ...all[topic] };
+    return {
+        video: false,
+        read: false,
+        best: null,
+        verifiedBest: null,
+        ...all[topic]
+    };
 }
 
 export function saveProgress(topic, change) {
@@ -217,6 +225,12 @@ export function saveProgress(topic, change) {
 export const videoDone = topic => {
     const p = progress(topic);
     return p.video && p.read && p.best !== null;
+};
+
+export const learningSuccess = topic => {
+    const p = progress(topic);
+    return p.verifiedBest !== null &&
+        p.verifiedBest >= LEARNING_PASS_PERCENT;
 };
 
 /* Data */
